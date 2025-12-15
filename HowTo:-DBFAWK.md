@@ -7,12 +7,12 @@ procedure for producing new DBFAWK configuration files.
 
 This wiki page has ended up being pretty much the only documentation there is about dbfawk.  If you can't find the answer to your question here, please open an issue report on github at https://github.com/Xastir/Xastir/issues.
 
-### What's a dbfawk file for? 
+## What's a dbfawk file for? 
 
 The basic task of the DBFAWK file is to tell xastir how to display various
 shapes contained in the corresponding shapefile.
 
-### What's in a dbfawk file?
+## What's in a dbfawk file?
 
 A dbfawk file contains pattern matching rules and variable assignments.  When
 a dbf record (the attributes associated with a shapefile) has an attribute that
@@ -20,7 +20,7 @@ matches a pattern in the dbfawk file, the code within braces is executed to
 set variables that xastir uses to determine how (or if) to display the
 associated shape (line, polygon, or point).
 
-### How are dbfawk files located and used? 
+## How are dbfawk files located and used? 
 
 There are two techniques used by xastir to figure out what dbfawk file to use
 with a given shapefile.  The techniques allow Xastir to use a general dbfawk file for all maps that match a certain pattern, but also allow you to specify alternate rendering options for specific maps on a case-by-case basis.
@@ -31,7 +31,7 @@ The dbf signature is the list of all the attribute names in the dbf file concate
 
 If you want to override the default rendering of a map for which Xastir already has an existing signature-matching dbfawk file, simply create a new dbfawk file in the same directory as the shapefile, and give it the same base name as the shapefile, but with a ".dbfawk" suffix.
 
-### What display functions can I tweak with dbfawk?
+## What display functions can I tweak with dbfawk?
 
 <table border=1>
 <tr><th>dbfawk variable</th><th>use</th></tr>
@@ -70,7 +70,7 @@ settings in Map->Configure->Map label fonts menu)</td></tr>
 This table of dbfawk variables above was taken from map_shp.c on 12 Dec 2025.
 I don't guarantee that it'll be accurate for long after that.  Check map_shp.c for the definitive answer.
 
-### I have a new shapefile.  How do I get it to display nicely in Xastir with DBFAWK enabled?
+## I have a new shapefile.  How do I get it to display nicely in Xastir with DBFAWK enabled?
 
 If its signature doesn't match an existing dbfawk file, you pretty much have
 to write your own.  Here are the steps I go through when I need to do this.
@@ -90,7 +90,9 @@ How that works out in detail is described below with an example of how I did it 
 
 Given a shapefile and associated DBF file with attributes:
 
- 1. Use "testdbfawk" that is built in the xastir source tree when you compile xastir with DBFAWK enabled to list the fields.    For example, I have a set of shapefiles converted from
+### Step 1:  
+
+ Use "testdbfawk" that is built in the xastir source tree when you compile xastir with DBFAWK enabled to list the fields.    For example, I have a set of shapefiles converted from
     US Forest Service trails, and testdbfawk told me this: 
 
 ```
@@ -107,12 +109,16 @@ Given a shapefile and associated DBF file with attributes:
 to which the dbfawk file applies.
 
   It is also possible to use "dbfinfo" (it's part of the shapelib install) to reveal the list of attributes in the DBF file. There's no real benefit do doing that, since the fields are not printed in a way that is easily copied into your dbfawk file, but, hey, you do you.
- 
- 2. Copy a dbfawk file for a type of map that is close (e.g. tgrlk.dbfawk
+
+### Step 2: 
+
+ Copy a dbfawk file for a type of map that is close (e.g. tgrlk.dbfawk
     is a reasonable starting point for line type shapefiles, but it is
     fairly complex and handles a lot of feature types).
 
- 3. Replace the contents of the "dbfinfo" variable with the fields you found
+### Step 3:
+
+    Replace the contents of the "dbfinfo" variable with the fields you found
     in step 0.  e.g., for my USFS shapefiles above, the dbfinfo variable
     is:
 
@@ -122,7 +128,9 @@ dbfinfo="FNODE_:TNODE_:LPOLY_:RPOLY_:LENGTH:TRAIL_:TRAIL_ID:TYPE:CODE:CODE_MEMO:
 ```
 It is important to put a semicolon at the end of this.  Xastir will be confused if you don't.
 
- 4. Figure out which of the godzillion attributes you actually need to examine to get your rendering right.  In my case I needed a
+### Step 4:
+
+ Figure out which of the godzillion attributes you actually need to examine to get your rendering right.  In my case I needed a
     concatenation of the "NAME" and "TRAIL_NO" fields to form line lables, and the CFF1 field to determine what type of feature I was dealing with.  You then make
     sure the "dbffields" variable has those fields in it.  It is best to keep this list to the smallest number of fields you really need to get your rendering right;  the rendering code reads only these fields in from the shapefile, so the more fields you put here the more file IO Xastir will be doing for every shape it tries to render.  In my case this minimum set was:
 ```
@@ -137,7 +145,8 @@ the BEGIN block.  This bug is hidden if there *are* no characters between
 the closing quote and brace, but mysteriously shows up if there is a 
 newline.  So just put a semicolon at the end for correctness.
 
- 5. Create rules in your dbfawk file that match various patterns that can show
+### Step 5:
+    Create rules in your dbfawk file that match various patterns that can show
     up in the attributes.  Here's where you set the "name" variable to the 
     appropriate thing you want xastir to display as well as things
     like line type, color, label color, and how far out you can be zoomed
@@ -197,7 +206,9 @@ Some detail to note:
    </ul> </li>
 </ul>
 </li>
-  6. Place your DBFAWK file somewhere where it'll be found.  If you have a
+
+### Step 6:  
+ Place your DBFAWK file somewhere where it'll be found.  If you have a
      dbfawk file that applies to many shapefiles, name it something generic
      and put it in {base}/share/xastir/config.  If it's specific to one 
      shapefile, give it the same base name as the shapefile and a .dbfawk 
@@ -220,7 +231,7 @@ dbfawk files that come with the distribution or at map_shp.c to pick that up.
 There are a few new ones since README.MAPS was updated (font_size, for
 example).
 
-### Where do I find out what number corresponds to what color?
+## Where do I find out what number corresponds to what color?
 
 Sadly, Xastir's color handling is rather old-school, and you can't just specify a color by giving its RGB values.  That's because Xastir still has code designed to work on ancient 8-bit X displays that used a pseudocolor table.  Xastir allocates a number of specific colors from the X server when it starts up by calling "GetPixelByName" from color.c and storing them into a "colors" array, and these colors are accessed when needed by their index into that array.  
 
