@@ -48,7 +48,7 @@ The basic map you get on first running Xastir is probably not the one you'll be 
 
 <img width="396" height="145" alt="map_chooser" src="https://github.com/user-attachments/assets/9e2a321c-ff21-433b-a15e-23d3669ac073" />
 
-The map chooser lists all the maps it has found in the directory that Xastir searches for them (generally, /usr/local/share/xastir/maps or /usr/share/xastir/maps).  
+The map chooser lists all the maps it has found in the directory that Xastir searches for them (generally, /usr/local/share/xastir/maps or /usr/share/xastir/maps).
 
 <img width="508" height="307" alt="map_chooser2" src="https://github.com/user-attachments/assets/11dc83fb-44b5-416c-8abc-c38e7395bc6f" />
 
@@ -58,7 +58,7 @@ When Xastir is installed, it will provide you with several easy-to-access files 
 
   - Online/OSM_tiled_mapnik.geo (an excellent world-wide street-level map from OpenStreetMap)
   - Online/OSM_tiled_fosm.geo   (world wide map also from Open Streetmap data, provided at a different server)
-  - Online/OSM_tiled_cycle.geo 
+  - Online/OSM_tiled_cycle.geo
   - Online/WMS_USGS_*.geo   (several useful maps from the US Geological Survey, worldwide coverage)
   - Online/USTigermap.geo    (A good street-level map from the US Census, but of course only helpful if you're in the US)
   - Online/geogratis.gc.ca/  (a directory of National, regional, sub-national, and sub-regional online maps of Canada)
@@ -66,7 +66,7 @@ When Xastir is installed, it will provide you with several easy-to-access files 
 <details>
 <summary>More on online maps</summary>
 
-Online maps are downloaded using the "cURL" library (libcurl) by posting an http request to some map server.  Thus, use of online maps requires that you have this library linked into Xastir.  
+Online maps are downloaded using the "cURL" library (libcurl) by posting an http request to some map server.  Thus, use of online maps requires that you have this library linked into Xastir.
 
 Online maps downloaded from Open Street Maps sources are downloaded in small tiles which are then cached locally.  These cached map tiles will continue to be available to Xastir even if you go offline.
 
@@ -76,9 +76,9 @@ Online maps downloaded from other sources are also cached, but in a different wa
 ## Offline maps
 You can place maps in any format that Xastir knows how to display in the maps directory it searches or any subdirectory of that maps directory.  This feature allows you to build a library of useful maps specific to your needs.
 
-## Using random map images 
+## Using random map images
 Xastir can take any image you provide and use it as a map.  This can
-be helpful for things like public event support. 
+be helpful for things like public event support.
 
 Doing this requires that you know how pixels in the image relate to
 latitude/longitude coordinates in the real world.  This is done by
@@ -89,7 +89,10 @@ how to do that.
 In the meantime, here's an [example image file](Examples/D109A.bmp)
 and [the ".geo" file needed to register it on Xastir's map
 screen](Examples/D109A.geo).  This is a real-world example, created
-for a ham that was supporting a race event.
+for a ham that was supporting a race event.  The .geo file defines
+"Tie points" for the latitude and longitude for points in the image
+file near the top left and bottom right, and the size of the image in
+pixels.
 
 ## Accessing online map sources other than those we set you up for
 It is possible to use Xastir to access any Web Map Service (WMS) server by constructing a ".geo" file that tells Xastir what URL to use.  This requires that you understand details of the WMS API and how to tell the server what map layers you want.  Xastir will take care of adding to that URL to specify which part of the world it should download for display.  The ".geo" files we provide might help you figure out what to do.  Future documentation efforts on our part might help more, but...
