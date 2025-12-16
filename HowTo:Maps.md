@@ -97,4 +97,7 @@ pixels.
 ## Accessing online map sources other than those we set you up for
 It is possible to use Xastir to access any Web Map Service (WMS) server by constructing a ".geo" file that tells Xastir what URL to use.  This requires that you understand details of the WMS API and how to tell the server what map layers you want.  Xastir will take care of adding to that URL to specify which part of the world it should download for display.  The ".geo" files we provide might help you figure out what to do.  Future documentation efforts on our part might help more, but...
 
+## Finding good offline maps
+That's a challenge, iddnit?  We should say something about it.
+
 # Ooops, this is not finished, really!  Come back later.
