@@ -30,11 +30,17 @@ When you start up Xastir for the very first time, the program will display a wor
 <details>
 <summary>If your Xastir was compiled with no optional libraries</summary>
 The absolute bare-bones build of Xastir is very limited in what map types it can display.  If you fire up Xastir for the first time with such a build, it will select the only map it has that can be displayed:  `worldhi.map`, a low-resolution line map of the world that contains country boundaries and some rivers.  It was created for WinAPRS by Keith Sproul in the early days of APRS, and even when it was new it had outdated country boundaries.  But it's a map and it displays in versions of Xastir that are built without any extra map support libraries.
+
+<img width="1913" height="781" alt="worldhi" src="https://github.com/user-attachments/assets/d7088eb1-d502-4780-b44d-c7099e4d0656" />
+
 </details>
 
 <details>
 <summary>If your Xastir build has shapelib support built in</summary>
 An Xastir built to include shapefile support will, when run for the very first time, select a set of maps taken from the [Natural Earth](https://github.com/nvkelso/natural-earth-vector) collection of public domain shapefiles.  This will provide you with country boundaries, rivers, lakes, and coastlines.  It  is still a fairly low-resolution representation of the world, but it is modern.
+
+<img width="1913" height="781" alt="ne_world" src="https://github.com/user-attachments/assets/f1233373-c1da-4b62-a324-326a7ed62803" />
+
 </details>
 
 ## Choosing non-default maps
