@@ -41,9 +41,6 @@ If you want to override the default rendering of a map for which Xastir already 
 feature</td></tr>
 <tr><td>symbol</td><td>sets the symbol that will be used for point data (using
 group/symbol/overlay specification)</td></tr>
-<tr><td>fill_style</td><td>sets fill style per XSetFillStyle man page.
-0=solid (default), 2=stippled (as used for weather alerts).  1 is "tiled"? and
-3 is "Opaque Stippled"?</td></tr>
 <tr><td>fill_color</td><td>sets color used to fill area features --- uses same
 numbers as color variable (below)</td></tr>
 <tr><td>fill_style</td><td>chooses fill style.  At this time only 0 and 2 are
