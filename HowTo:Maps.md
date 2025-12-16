@@ -145,6 +145,13 @@ for a ham that was supporting a race event.  The .geo file defines
 file near the top left and bottom right, and the size of the image in
 pixels.
 
+[Here's a screenshot of Xastir displaying the scanned map image
+described above on top of the "OSM_tiled_mapnik.geo" base layer](Examples/d107a_inplace.png),
+showing how multiple maps can be mixed together on the display, and
+showing how the image file has been correctly placed in the world so
+that roads of the OSM base layer properly connect to the same roads in
+the image file that's been plopped on top of it.
+
 This feature requires that Xastir be built with GraphicsMagick
 support.
 
