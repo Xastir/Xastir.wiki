@@ -104,20 +104,26 @@ Given a shapefile and associated DBF file with attributes:
 
   This list of attributes will be used in the DBFAWK file to recognize files
 to which the dbfawk file applies.
-
+<details>
+<summary>Other ways to see the signature</summary>
   It is also possible to use "dbfinfo" (it's part of the shapelib install) to reveal the list of attributes in the DBF file. There's no real benefit do doing that, since the fields are not printed in a way that is easily copied into your dbfawk file, but, hey, you do you.
+</details>
+<details>
+<summary>testdbfawk details</summary>
+testdbfawk is a simple program that expects its arguments to be specified in exactly a certain way.  `-D <directory>` is how you tell testdbfawk where to look for signature-based dbfawk files.  `-f <filename>` tells it to take the rules directly from the named file.  `-d <filename>` gives the filename of the dbf file it should check against the dbfawk rules.
+
+The program requires a space between the flag and the file name in all three cases.  It also expects them in a specific order and will not function properly if they are out of order.   Give the `-D` or `-f` flag first, then the `-d`.
+
+You can get usage instructions by running `testdbfawk -h`.
+</details>
 
 ### Step 2: 
 
- Copy a dbfawk file for a type of map that is close (e.g. tgrlk.dbfawk
-    is a reasonable starting point for line type shapefiles, but it is
-    fairly complex and handles a lot of feature types).
+ Copy a dbfawk file for a type of map that is close (e.g. tgrlk.dbfawk is a reasonable starting point for line type shapefiles, but it is fairly complex and handles a lot of feature types).
 
 ### Step 3:
 
-    Replace the contents of the "dbfinfo" variable with the fields you found
-    in step 0.  e.g., for my USFS shapefiles above, the dbfinfo variable
-    is:
+Replace the contents of the "dbfinfo" variable with the fields you found in step 0.  e.g., for my USFS shapefiles above, the dbfinfo variable is:
 
 ```
 dbfinfo="FNODE_:TNODE_:LPOLY_:RPOLY_:LENGTH:TRAIL_:TRAIL_ID:TYPE:CODE:CODE_MEMO:METHOD:MISC:TE_UNIT:EXISTVEG:FS_OWN:TRAIL:ROAD:WATER:STREAM:PLSS:ADM_DIST:ADM_UNIT:PASTURE:SPEC_MGT:HRTGSRVY:RD_RTE_NO:TR_RTE_NO:STRM_NAME:SURVEY_NUM:CFF1:CFF2:CFF3:CFF4:CFF5:CFF6:CFF7:CFF8:CFF9:CFF10:NUMBER:NUMBER0:LEVE:TYPE0:ROAD_TYPE:LANES:SURFACE:PROBLEM:CLOSURE:DATE:TIME:OPERATOR:COMMENTS:MAX_PDOP:GPS_DATE:GPS_TIME:GPS_LENGTH:HORZ_PREC:VERT_PREC:HORZ_PRE0:VERT_PRE0:TRAIL_NO:SOURCE:MAPUSE:NAME:MILES2:COOID:STATUS";
@@ -127,9 +133,8 @@ It is important to put a semicolon at the end of this.  Xastir will be confused 
 
 ### Step 4:
 
- Figure out which of the godzillion attributes you actually need to examine to get your rendering right.  In my case I needed a
-    concatenation of the "NAME" and "TRAIL_NO" fields to form line lables, and the CFF1 field to determine what type of feature I was dealing with.  You then make
-    sure the "dbffields" variable has those fields in it.  It is best to keep this list to the smallest number of fields you really need to get your rendering right;  the rendering code reads only these fields in from the shapefile, so the more fields you put here the more file IO Xastir will be doing for every shape it tries to render.  In my case this minimum set was:
+ Figure out which of the godzillion attributes you actually need to examine to get your rendering right.  In my case I needed a concatenation of the "NAME" and "TRAIL_NO" fields to form line lables, and the CFF1 field to determine what type of feature I was dealing with.  You then make sure the "dbffields" variable has those fields in it.  It is best to keep this list to the smallest number of fields you really need to get your rendering right;  the rendering code reads only these fields in from the shapefile, so the more fields you put here the more file IO Xastir will be doing for every shape it tries to render.  In my case this minimum set was:
+
 ```
        dbffields="CFF1:NAME:TRAIL_NO";
 ```
@@ -143,14 +148,8 @@ the closing quote and brace, but mysteriously shows up if there is a
 newline.  So just put a semicolon at the end for correctness.
 
 ### Step 5:
-    Create rules in your dbfawk file that match various patterns that can show
-    up in the attributes.  Here's where you set the "name" variable to the 
-    appropriate thing you want xastir to display as well as things
-    like line type, color, label color, and how far out you can be zoomed
-    and still see the labels.  In my case, sometimes trails
-    are listed in the dbf file as "UNK" and I don't want that name displayed,
-    other times they're listed with a trail number only and I want it to 
-    show up as "Tr. #".  So I do:
+Create rules in your dbfawk file that match various patterns that can show up in the attributes.  Here's where you set the "name" variable to the appropriate thing you want xastir to display as well as things like line type, color, label color, and how far out you can be zoomed and still see the labels.  In my case, sometimes trails are listed in the dbf file as "UNK" and I don't want that name displayed, other times they're listed with a trail number only and I want it to show up as "Tr. #".  So I do:
+
 ```
   # Use this rule to re-initialize variables between records.
   # These will be your defaults
@@ -187,9 +186,11 @@ show up to 128, the color to 69 (which is mapped to "brown1" in main.c), and 2
 "lanes" that last seems odd, but I found that at zoom level 128 my background
 rasters always seemed to make "one lane" trails invisible.
 
-Some detail to note:
+<details>
+<summary> Some detail to note about how dbfawk files are structured </summary>
 <ul>
-<li> The "BEGIN_RECORD" section initializes variables that will apply to every shape in the file unless overriden by specific rules later </li>
+<li> The `BEGIN` section is really just there for setting dbfinfo and dbffields.  
+<li> The `BEGIN_RECORD` section is executed on every record of the DBF file, before any other rules are processed.  It is used to initialize variables that will apply to every shape in the file unless overriden by specific rules later </li>
 <li> Lines that begin with a pattern starting and ending with "/" are pattern matching rules.  
    <ul> 
       <li>On the left side of the equal sign is a field name in your DBF file, on the right a pattern to match using regular expressions.</li>
@@ -203,6 +204,7 @@ Some detail to note:
    </ul> </li>
 </ul>
 </li>
+</details>
 
 ### Step 6:  
  Place your DBFAWK file somewhere where it'll be found.  If you have a
@@ -213,20 +215,17 @@ Some detail to note:
 
 </ol>
 
-There are one or two cases in the files on this web site where I don't
-properly initialize *all* the dbfawk variables in the BEGIN_RECORD line, and
-sometimes that results in defaults being taken from whatever was used last.
-The code has recently been updated so that each map begins with default values
-in all variables, but you can still wind up with wierd behavior if you fail to
-reinitialize variables in BEGIN_RECORD when some rule changes a value that
-isn't reinitialized --- all subsequent records will then have that changed
-value until another rule changes it again.  I haven't had a chance to go back
-and fix them all.  README.MAPS currently lists most of the DBFAWK variables
-that should be reset in BEGIN_RECORD, but sometimes a new one is added and
-README.MAPS doesn't get updated to reflect it --- you have to look at the
-dbfawk files that come with the distribution or at map_shp.c to pick that up.
-There are a few new ones since README.MAPS was updated (font_size, for
-example).
+<details>
+<summary>Some caveats</summary>
+There are some dbfawk files in the Xastir repo or that you might find along side users' shapefile collections that don't
+properly initialize *all* the dbfawk variables in the BEGIN_RECORD line, and sometimes that results in defaults being taken from whatever was used last.
+
+The shape rendering code is written so that each map begins with default values in all variables, so this is less of a problem than it was in the early days of dbfawk.  Having the code initialize every variable like this is important as well, because it means that when we add a new feature users don't have to go back and add initialization of those new variables to every dbfawk file ever created.
+
+But you can still wind up with wierd behavior if you fail to reinitialize variables in `BEGIN_RECORD` when some rule changes a value that isn't reinitialized because a developer added a new feature and forgot to initialize variables --- all subsequent records will then have that changed value until another rule changes it again.  If you see weird stuff like that happening, it's a bug.  Report it!
+
+The best practice, however, is for the writer of a dbfawk file to make sure to initialize every rendering variable in the `BEGIN_RECORD` block.
+</details>
 
 ## Where do I find out what number corresponds to what color?
 
