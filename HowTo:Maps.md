@@ -77,9 +77,19 @@ Online maps downloaded from other sources are also cached, but in a different wa
 You can place maps in any format that Xastir knows how to display in the maps directory it searches or any subdirectory of that maps directory.  This feature allows you to build a library of useful maps specific to your needs.
 
 ## Using random map images 
-Xastir can take any image you provide and use it as a map.  This can be helpful for things like public event support.
+Xastir can take any image you provide and use it as a map.  This can
+be helpful for things like public event support. 
 
-Doing this requires that you know how pixels in the image relate to latitude/longitude coordinates in the real world.  We should document how to do that.
+Doing this requires that you know how pixels in the image relate to
+latitude/longitude coordinates in the real world.  This is done by
+crafting a ".geo" file that contains the necessary georeferencing
+information and the name of the image file to display.  We should document
+how to do that.
+
+In the meantime, here's an [example image file](Examples/D109A.bmp)
+and [the ".geo" file needed to register it on Xastir's map
+screen](Examples/D109A.geo).  This is a real-world example, created
+for a ham that was supporting a race event.
 
 ## Accessing online map sources other than those we set you up for
 It is possible to use Xastir to access any Web Map Service (WMS) server by constructing a ".geo" file that tells Xastir what URL to use.  This requires that you understand details of the WMS API and how to tell the server what map layers you want.  Xastir will take care of adding to that URL to specify which part of the world it should download for display.  The ".geo" files we provide might help you figure out what to do.  Future documentation efforts on our part might help more, but...
