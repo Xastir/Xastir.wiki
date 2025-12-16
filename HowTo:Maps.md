@@ -59,6 +59,7 @@ When Xastir is installed, it will provide you with several easy-to-access files 
 
 <details>
 <summary>More on online maps</summary>
+
 Online maps are downloaded using the "cURL" library (libcurl) by posting an http request to some map server.  Thus, use of online maps requires that you have this library linked into Xastir.  
 
 Online maps downloaded from Open Street Maps sources are downloaded in small tiles which are then cached locally.  These cached map tiles will continue to be available to Xastir even if you go offline.
@@ -77,4 +78,4 @@ Doing this requires that you know how pixels in the image relate to latitude/lon
 ## Accessing online map sources other than those we set you up for
 It is possible to use Xastir to access any Web Map Service (WMS) server by constructing a ".geo" file that tells Xastir what URL to use.  This requires that you understand details of the WMS API and how to tell the server what map layers you want.  Xastir will take care of adding to that URL to specify which part of the world it should download for display.  The ".geo" files we provide might help you figure out what to do.  Future documentation efforts on our part might help more, but...
 
-#Ooops, this is not finished, really!  Come back later.
+# Ooops, this is not finished, really!  Come back later.
