@@ -680,9 +680,6 @@ The top row of this table refers to the mode of operation.  The
 Each following row describes what the operation on the left hand
 column performs.
 
-<details>
-<summary>The Cursor Row</summary>
-
 |       | Normal  | Draw-Cad  |  Measure    | Move  |
 |:-:|:-:|:-:|:-:|:-:|
 | Cursor| Arrow   | Pencil    | Crosshairs  | Crosshairs  |
@@ -695,7 +692,6 @@ arrow keys to navigate menus and/or single letters corresponding to
 the "hot" letter (underlined letter) for each menu item.
 
 "ESC" to back out of the menu system.
-</details>
 </details>
 
 <details>
