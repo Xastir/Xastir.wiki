@@ -19,11 +19,18 @@ libraries.
 
 ## Install all system packages required and any optional packages ##
 
+<details>
+<summary>On system-specific build instructions</summary>
 **The system-specific build instructions at
 http://xastir.org/index.php/Installation_Notes often have the exact
 command you need to install all required and optional packages on that
 system in one fell swoop, so you would do well to look at those notes
 before proceeding with the rest of this section.**
+
+However, that web site is often down and those instructions are
+frequently unavailable.  Let's get some of them reproduced here on
+Github.
+</detauls>
 
 ### Absolutely mandatory packages ###
 
@@ -740,9 +747,12 @@ perform some action based on which signal you send.
 * Send to UDP port 2023 via the `xastir_udp_client` program to inject packets.
 </details>
 
-## Miscellaneous notes
+## Miscellaneous notes (these don't belong here)
 
-### A Note About the Map Directory:
+This information needs to be moved elsewhere on the Github wiki
+
+<details>
+<summary>A Note About the Map Directory</summary>
 
 The map directory (/usr/local/share/xastir/maps/) is free-form,
 meaning you can have links in there, subdirectories, etc.  Organize
@@ -750,9 +760,10 @@ it in any way that makes sense to you.  From within the Map Chooser
 you can select a directory name, which will select every map
 underneath that directory, so keep that in mind while organizing
 your maps.
+</details>
 
-
-### Enabling Weather Alerts:
+<details>
+<summary>Enabling Weather Alerts</summary>
 
 You must have Shapelib compiled into Xastir, which also requires the
 PCRE2 library and its development headers to be installed.  Install
@@ -768,18 +779,21 @@ A neat trick:  You can copy some of these maps into the
 /usr/local/share/xastir/maps directory somewhere (a new subdirectory
 under there is always fine), then you can select some of these maps
 as regular Xastir maps as well.
+</details>
 
-
-### Enabling FCC/RAC Callsign Lookup:
+<details>
+<summary>Enabling FCC/RAC Callsign Lookup</summary>
 
 Run the /usr/local/share/xastir/scripts/get-fcc-rac.pl script as root,
 which will download and install the proper databases into the
 /usr/local/share/xastir/fcc/ directory.  At that point the callsign
 lookup features in the Station Info dialog and in the "Station->Find
 Station" menu option should be functional.
+</details>
 
 
-### Enabling Audio Alarms:
+<details>
+<summary>Enabling Audio Alarms</summary>
 
 Download and install sample audio files from Xastir's GitHub
 download site:
@@ -798,9 +812,10 @@ command in something like this:  vplay filename
 
 Once you find a command that works, type it into Xastir's Audio
 Alarms dialog exactly the same except omit the filename.
+</details>
 
-
-### Enabling Synthesized Speech:
+<details>
+<summary>Enabling Synthesized Speech</summary>
 
 This is currently available only on  Linux/FreeBSD.
 
@@ -813,9 +828,10 @@ decide which things you'd like Xastir to speak to you about.
 Note that the Proximity Alert option in the File->Configure->Speech
 dialog uses the distances set in the File->Configure->Audio Alarms
 dialog.
+</details>
 
-
-### Enabling GPS Waypoint/Track/Route Download Support:
+<details>
+<summary>Enabling GPS Waypoint/Track/Route Download Support</summary>
 
 Install GPSMan and gpsmanshp.  Configure/compile support for it in
 Xastir.  Start up GPSMan separately and configure it for your GPS
@@ -824,9 +840,10 @@ Interface menu.
 
 Note that Xastir requires a version of gpsman at least as recent as 6.1.  Older
 versions of gpsman may not work.
+</details>
 
-
-### Transmit Enable/Disable Options:
+<details>
+<summary>Transmit Enable/Disable Options</summary>
 
 Each interface has a separate transmit enable.  The Interface menu
 also has a few global transmit enables.  All of these must be
@@ -836,16 +853,18 @@ your callsign/pass-code before you're allowed to inject packets into
 the Internet stream which may get gated out to RF.  If you just want
 to talk to other Internet users, you don't need a pass-code to
 authenticate to the servers.
+</details>
 
-
-### Igating Options:
+<details>
+<summary>Igating Options</summary>
 
 There are igating options on each local TNC interface.  There are
 other global igating options on the File->Configure->Defaults
 dialog.  The global option sets restrictions on all igating.
+</details>
 
-
-### Where stuff is kept:
+<details>
+<summary>Where stuff is kept</summary>
 
 Per-user configurations are kept in each user's ~/.xastir directory, by
 default.  In particular the ~/.xastir/config/xastir.cnf file is where most
@@ -860,3 +879,4 @@ Scripts are installed in /usr/local/share/xastir/scripts.
 
 Maps are installed in /usr/local/share/xastir/maps/.  Lots of other
 directories are under /usr/local/share/xastir/.
+</details>
