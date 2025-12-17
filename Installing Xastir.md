@@ -80,12 +80,10 @@ these packages for which both are available.
 | shapelib |Enables display of vector maps in ESRI shapefile format|
 | pcre2| Enables control of how shapefile maps are displayed (required for shapelib support)|
 | libgeotiff |Enables display of raster maps in Geotiff format|
-| ax25-apps, ax25-doc, ax25-tools, libax25 |Enables Linux kernel
-  mode AX.25 for sharing/access of KISS TNC devices|
+| ax25-apps, ax25-doc, ax25-tools, libax25 |Enables Linux kernel mode AX.25 for sharing/access of KISS TNC devices|
 | festival |Enables text-to-speech options|
 | Berkeley DB version 5 or 18.1 | Enables caching of some online map imagery|
-| cJSON  |Enables on-line address lookup with Nominatim (also requires
-  curl)|
+| cJSON  |Enables on-line address lookup with Nominatim (also requires  curl)|
 | GPSMan and gpsmanshp | permits downloading of GPS tracks from handheld units|
 
 <details>
