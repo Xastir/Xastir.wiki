@@ -174,6 +174,7 @@ can run it from the directory where your Xastir source code by typing:
 
 Successful run of the bootstrap.sh script will show the following
 output:
+
     ```
     5) Removing autom4te.cache directory...
     4) Running aclocal...
