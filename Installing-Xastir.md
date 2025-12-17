@@ -149,21 +149,25 @@ necessary to build Xastir.  The directory must always be
 
 <details>
 <summary>Bootstrapping code from a tarball</summary>
+
 If you are working from a tarball of source code and followed the
-   path suggestions above:
-    ```
+path suggestions above:
+
+```
       cd ~/src/XASTIR/Xastir-Release-X.Y.Z
       autoreconf -i
-    ```
+```
 </details>
 
 <details>
 <summary>Bootstrapping a git clone</summary>
-2. If you grabbed a clone from git and followed the recommendations above:
-    ```
+
+If you grabbed a clone from git and followed the recommendations above:
+
+```
       cd ~/src/XASTIR/Xastir
       autoreconf -i
-    ```
+```
 </details>
 
 <details>
@@ -241,7 +245,9 @@ cannot build Xastir at all without at least those.
 
 <details>
 <summary>A bare-bones Xastir install</summary>
+
 Create a new directory in which to build, and run configure in it:
+
 ```
 mkdir ~/MyXastirBuildDirectory
 cd ~/MyXastirBuildDirectory
@@ -254,6 +260,7 @@ bootstrapped, and the bootstrap process showed no errors.
 This may be all you need, and if all you have done was install the
 minimum required libraries you should see configure exit with this
 message:
+
 ```
 xastir X.Y.Z has been configured to use the following
 options and external libraries:
@@ -293,13 +300,27 @@ it has.  Look over the list of optional libraries above, and add them
 to your system with your package management system.
 
 For the most part, Xastir's configure process will automatically find
-any optional libraries you've installed.  However, some systems are
+any optional libraries you've installed, using exactly the same
+procedure as the "bare bones build" above:
+
+<details>
+<summary>Commands for configuring Xastir</summary>
+
+```
+mkdir ~/MyXastirBuildDirectory
+cd ~/MyXastirBuildDirectory
+~/src/XASTIR/Xastir/configure
+```
+</details>
+
+However, some systems are
 set up to put packages in odd places where configure can't find them,
 and it needs some hints.
 
 <details>
 <summary>On package installation directories by package management
 systems</summary>
+
 Some systems like to install the headers for "libgeotif" into
 "/usr/include/geotiff" instead of directly into "/usr/include".  If
 that is the case, configure simply won't find them.  In that case, one
@@ -318,10 +339,12 @@ need.
 
 <details>
 <summary>When lots of stuff is in weird places</summary>
+
 Similarly, on systems like FreeBSD, third-party packages do not
 install *anything* into "/usr/include" or "/usr/lib" but rather into
 "/usr/local/lib" or "/usr/local/include".  In that case, you'd have to
 tell the C preprocessor and linker to look in extra places, too:
+
 ```
 cd ~/MyXastirBuildDirectory
 ~/src/XASTIR/Xastir/configure CPPFLAGS="-I/usr/local/include" LDFLAGS="-L/usr/local/lib"
@@ -332,6 +355,7 @@ Note that systems like Macs often require add-on package managers like
 strange places where the C compiler and linker don't look by default.
 The techniques above apply there, too.  You can stack up options, too,
 such as:
+
 ```
 cd ~/MyXastirBuildDirectory
 ~/src/XASTIR/Xastir/configure CPPFLAGS="-I/usr/local/include -I/some/weird/place/include" LDFLAGS="-L/usr/local/lib -L/some/weird/place/lib"
