@@ -21,6 +21,7 @@ libraries.
 
 <details>
 <summary>On system-specific build instructions</summary>
+
 **The system-specific build instructions at
 http://xastir.org/index.php/Installation_Notes often have the exact
 command you need to install all required and optional packages on that
