@@ -33,7 +33,14 @@ themselves and eschew packaged binaries, because the development
 version (the one available here on Github) often provides timely bug
 fixes and new features in between formal releases.  The team rarely
 releases more than once a year, and sometimes as infrequently as every
-two years (depending on how much work we've been doign on it).
+two years (depending on how much work we've been doing on it).
+
+Furthermore, Linux packages invariably install Xastir using the "/usr"
+prefix, whereas the default prefix when you build it yourself is
+"/usr/local".  This has impact on where configuration files and maps
+get placed, and how Xastir's defaults get set.  If you later decide to
+track the bleeding edge of source code you can wind up having to clean
+up configuration files when you switch methods.
 
 </details>
 
