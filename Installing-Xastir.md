@@ -65,30 +65,28 @@ Installing these optional packages enables additional features in
 Xastir.  You need both the library and development packages for any of
 these packages for which both are available.
 
-* gv and ghostscript (Enables map printing)
-* libXpm (enables creation of map snapshots for display and printing)
-* GraphicsMagick (Enables access to many formats of map images)
-* curl  (Enables access to the web to download maps or other data)
-* shapelib (Enables display of vector maps in ESRI shapefile format)
-* pcre2 (Perl Compatible Regexps, enables control of how shapefile maps are displayed)
-* libgeotiff (Enables display of maps in Geotiff format,
-  such as older topographic maps provided by the US Geological
-  Survey)
-* ax25-apps, ax25-doc, ax25-tools, libax25 (enables Linux kernel
-  mode AX.25 for sharing/access of KISS TNC devices)
-* festival (enables text-to-speech options)
-* Berkeley DB version 5 (enables caching of some online map imagery)
-  or version 18.1
-* cJSON  (enables on-line address lookup with Nominatim (also requires
-  curl))
-* GPSMan and gpsmanshp (permits downloading of GPS tracks from handheld units)
+| Package | What it does for you |
+| ------- | -------------------- |
+| gv and ghostscript | Enables map printing|
+| libXpm | Enables creation of map snapshots for display and printing |
+| GraphicsMagick |Enables access to many formats of map images|
+| curl  |Enables access to the web to download maps or other data|
+| shapelib |Enables display of vector maps in ESRI shapefile format|
+| pcre2 | Enables control of how shapefile maps are displayed|
+| libgeotiff | Enables display of raster maps in Geotiff format|
+| ax25-apps, ax25-doc, ax25-tools, libax25 | Enables Linux kernel mode AX.25 for sharing/access of KISS TNC devices|
+| festival |Enables text-to-speech options|
+| Berkeley DB version 5 or 18.1 | Enables caching of some online map imagery|
+| cJSON  | Enables on-line address lookup with Nominatim (also requires  curl)|
+| GPSMan and gpsmanshp | Permits downloading of GPS tracks from handheld units|
 
 <details>
 <summary>Alternatives to consider</summary>
 In some cases, there are alternatives that can provide the same
 features:
 
-* wget can be used instead of curl
+* wget can be used instead of curl, but only for map download.
+  Address lookup actually requires curl, not wget.
 * ImageMagick 6 (NOT ImageMagick 7) can be used instead of
   GraphicsMagick, but GraphicsMagick is preferred
 * The older PCRE library (sometimes called PCRE3, even though the
