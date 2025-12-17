@@ -1,44 +1,40 @@
 **THIS FILE IS A WORK IN PROGRESS!**  The Xastir wiki at xastir.org is currently down and this file is being written from scratch.
 
-# Finding useful maps to use in Xastir
+# The Xastir map window
 
-APRS is most useful when one is able to view APRS data on a map of
-sufficient details for your needs.  Xastir has only a few basic
-supported map types built in, but can be compiled against additional
-libraries to provide support for additional map types.  When you run
-Xastir from a terminal window, it will tell you which map types it was
-compiled to support.
+APRS is a full-featured packet communication system, but a large
+fraction of the information shared in APRS systems is location
+information.  Xastir displays this information in its primary
+application window on a map.
 
-## Built in map types
-The maps Xastir can read without having any additional libraries linked in are:
- - USGS "GNIS" point data (old format files)
- - USGS "Populated Place" point data (again, only the old format files)
- - APRSDOS and WinAPRS ".map" format
+![The Xastir Map Window](Examples/map_window.png)
 
-## Optional add-on map formats
-
-The built-in map formats are quite limited, especially since some of
-them require outdated format files that are hard to find.  You will
-want to build Xastir with additional map support.  This requires that
-you have additional external libraries installed on your system.  All
-of these libraries are present in all package management systems on
-operating systems that support Xastir, so are easy to obtain.
-
- - ESRI Shapefile   (requires the shapelib and PCRE libraries)
- - GeoTIFF rasters  (requires libgeotiff, which itself requires libtiff and libproj)
- - Online maps      (requires libcurl and GraphicsMagick)
- - scanned or downloaded image maps (requires GraphicsMagick)
+In this image, you can see the basic features of the Xastir
+application.  The top bar contains the primary menus, the largest
+frame displays the currently selected maps, overlaid on the map are
+APRS reports that have been received, and at the bottom is a status
+line showing a message box, the current cursor position and its
+relation to your station location, the current zoom level, a box that
+can contain various information about enabled logging, and a set of
+indicators representing all of the interfaces you have defined.
 
 <details>
-<summary>Building Xastir with optional map support</summary>
+<summary>About the map in this image</summary>
 
-If the required libraries are present on the system when Xastir is
-configured, they will all be used to provide the maximum map support
-possible unless you specifically request that they not be used.  Since
-all of these libraries are present in package management systems,
-there is little point in building Xastir without all of them.
+The map shown here is using only the `Online/OSM_tiled_mapnik.geo`
+map.  More will be said about choosing maps later in this document.
+
 </details>
 
+As noted in
+[Keyboard-And-Mouse-operations.md](Keyboard-And-Mouse-operations.md),
+there are various keyboard and mouse operations that are active in
+this window.
+
+These other operations will be documented in future revisions of the
+Github wiki.  For now, as it is displayed here, the main one we'd use
+is the ability to zoom in on an area by holding the left mouse button
+and dragging to define an area to display.
 
 ## Default maps
 When you start up Xastir for the very first time, the program will
@@ -77,19 +73,129 @@ low-resolution representation of the world, but it is modern.
 
 </details>
 
+## Adding your own maps
+
+You may add maps of any format that Xastir is configured to support by
+placing them in the directory where Xastir searches for maps.  Xastir
+will scan this directory each time it starts up and index any new maps
+it finds there.  You can also select the Map->Configure->Add New Maps
+menu to instruct Xastir to read new maps at any time.
+
+Map->Configure->Reindex ALL Maps will cause Xastir to reread all the
+maps it finds in the maps directory, not just the new ones.
+
+<details>
+<summary>Where the maps reside</summary>
+
+The directory in which Xastir expects to find maps depends on how
+Xastir was configured and built.  By default, with no extra arguments
+given to configure during the install process, it will place all of
+its system-wide configuration files in /usr/local/share/xastir.  If
+you built Xastir from source yourself, this is where your stuff will
+be and where Xastir will look for it.
+
+If you have installed Xastir via a Linux package management system,
+these have almost always been configured to place Xastir and its
+components in a different place.  Typically, these packages are set up
+to place Xastir's configuration in /usr/share/xastir instead, and
+Xastir will have been built to look for them there.
+
+Maps are expected to be in the "maps" subdirectory of that
+configuration directory.
+
+For the rest of this document we'll simply refer to this as the "maps
+directory."
+</details>
+
+<details>
+<summary>Watch out when switching from a package to your own
+source-built Xastir</summary>
+
+Xastir stores a lot of its own per-user configuration in under
+your home directory, in the directory ".xastir."  If you install and
+use Xastir from a system package manager, that per-user configuration
+will contain references to the /usr/share/xastir files.
+
+If you then discard the version of Xastir from the package and
+reinstall from source, the new version of Xastir will be looking for
+files in /usr/local/share/xastir, but your per-user configuration
+files will reference /usr/share/xastir.  This can lead to confusion.
+
+If you choose to start with a packaged version and then go to the
+source-built version (usually because the git repo is updated far more
+often than the packages are), you must be aware of this configuration
+issue and edit the configuration files in $HOME/.xastir/config to fix
+the path names.
+</details>
+
+The maps directory may be organized in any way you choose.  Grouping
+related files in subdirectories is a very good idea.
+
 ## Choosing non-default maps
 
-wThe basic map you get on first running Xastir is probably not the one
+The basic map you get on first running Xastir is probably not the one
 you'll be using day-to-day.  You can select which map you want to use
 through the Map Chooser, found under the Map menu:
 
 <img width="396" height="145" alt="map_chooser" src="https://github.com/user-attachments/assets/9e2a321c-ff21-433b-a15e-23d3669ac073" />
 
 The map chooser lists all the maps it has found in the directory that
-Xastir searches for them (generally, /usr/local/share/xastir/maps or
-/usr/share/xastir/maps).
+Xastir searches for them.
 
 <img width="508" height="307" alt="map_chooser2" src="https://github.com/user-attachments/assets/11dc83fb-44b5-416c-8abc-c38e7395bc6f" />
+
+### Choosing multiple maps
+
+Xastir allows you to select as many maps as you like in the map
+chooser.  These are all drawn into the map window one after the other.
+Unless you tell Xastir otherwise, the maps are drawn into the window
+in the order they appear in the Map Chooser (which is to say,
+alphabetically by file name including their path under the maps directory).
+
+For maps that are just line maps (such as shapefiles), this is usually
+fine, as the points, lines, or polygons are just drawn right onto the
+screen.
+
+For raster maps (those made from pre-rendered images), selecting more
+than one usually means that only the last one drawn is visible.  These
+maps are best used as "base layers," that is, maps that are drawn
+first and over which line maps are drawn.  Selection of "layers" is
+done in the Map Properties dialog.
+
+More on the Map Properties dialog later.
+
+# Supported map types:
+
+## Built in map types
+
+The maps Xastir can read without having any additional libraries linked in are:
+ - USGS "GNIS" point data (old format files)
+ - USGS "Populated Place" point data (again, only the old format files)
+ - APRSDOS and WinAPRS ".map" format
+
+Unfortunately, most of these built-in maps make use of files in
+formats that are rarely available anymore, so the minimal build of
+Xastir is rather limited.
+
+## Optional add-on map formats
+
+You will want to build Xastir with additional map support.  This
+requires that you have additional external libraries installed on your
+system.  All of these libraries are present in all package management
+systems on operating systems that support Xastir, so are easy to
+obtain.
+
+Please see [the install document](Installing-Xastir.md) for
+documentation of how to add additional map format support to Xastir.
+
+# Finding useful maps to use in Xastir
+
+APRS is most useful when one is able to view APRS data on a map of
+sufficient details for your needs.  Xastir has only a few basic
+supported map types built in, but can be compiled against additional
+libraries to provide support for additional map types.  When you run
+Xastir from a terminal window, it will tell you which map types it was
+compiled to support.
 
 
 ## Online maps available upon installation
@@ -98,12 +204,14 @@ easy-to-access files that allow you to use online map sources.  These
 maps we provide for you will be found in the "Online" subdirectory of
 the maps directory:
 
-  - Online/OSM_tiled_mapnik.geo (an excellent world-wide street-level map from OpenStreetMap)
-  - Online/OSM_tiled_fosm.geo   (world wide map also from Open Streetmap data, provided at a different server)
-  - Online/OSM_tiled_cycle.geo
-  - Online/WMS_USGS_*.geo   (several useful maps from the US Geological Survey, worldwide coverage)
-  - Online/USTigermap.geo    (A good street-level map from the US Census, but of course only helpful if you're in the US)
-  - Online/geogratis.gc.ca/  (a directory of National, regional, sub-national, and sub-regional online maps of Canada)
+| Map name | Description |
+| -------- | ----------- |
+| Online/OSM_tiled_mapnik.geo | an excellent world-wide street-level map from OpenStreetMap|
+| Online/OSM_tiled_fosm.geo   | world wide map also from Open Streetmap data, provided at a different server |
+| Online/OSM_tiled_cycle.geo | a map meant to provide information about bicycle trails.  But it requires an API key for rendering without a watermark, and at the moment we don't have one. |
+| Online/WMS_USGS_*.geo   | several useful maps from the US Geological Survey, worldwide coverage |
+| Online/USTigermap.geo    | A good street-level map from the US Census, but of course only helpful if you're in the US|
+| Online/geogratis.gc.ca/  | a directory of National, regional, sub-national, and sub-regional online maps of Canada |
 
 <details>
 <summary>More on online maps</summary>
@@ -114,6 +222,19 @@ Online maps downloaded from Open Street Maps sources are downloaded in small til
 
 Online maps downloaded from other sources are also cached, but in a different way.  This non-OSM map cache requires that Xastir be linked with a version of the Berkeley DB library.  Without the Berkeley DB linked in, all non-OSM online map sources require Xastir to download the map image every time the map is updated.  With the Berkeley DB linked in, Xastir will reuse map images it has already downloaded.
 </details>
+
+### Accessing online map sources other than those we set you up for
+
+It is possible to use Xastir to access any Web Map Service (WMS)
+server by constructing a ".geo" file that tells Xastir what URL to
+use.  This requires that you understand details of the WMS API and how
+to tell the server what map layers you want.  Xastir will take care of
+adding to that URL to specify which part of the world it should
+download for display.  The ".geo" files we provide might help you
+figure out what to do.
+
+Future documentation efforts on our part will help more, but it's not
+written yet.
 
 ## Offline maps
 
@@ -126,6 +247,9 @@ the maps directory it searches or any subdirectory of that maps
 directory.  This feature allows you to build a library of useful maps
 specific to your needs.
 
+We will have a page on each map type when this wiki is more developed,
+and will link to those pages here.
+
 ## Using random map images
 
 Xastir can take any image you provide and use it as a map.  This can
@@ -137,7 +261,11 @@ crafting a ".geo" file that contains the necessary georeferencing
 information and the name of the image file to display.  We should document
 how to do that.
 
-In the meantime, here's an [example image file](Examples/D109A.bmp)
+<details>
+<summary>An example of a user-created map</summary>
+
+Though we haven't documented it yet, here's an [example image
+file](Examples/D109A.bmp) 
 and [the ".geo" file needed to register it on Xastir's map
 screen](Examples/D109A.geo).  This is a real-world example, created
 for a ham that was supporting a race event.  The .geo file defines
@@ -152,21 +280,10 @@ showing how the image file has been correctly placed in the world so
 that roads of the OSM base layer properly connect to the same roads in
 the image file that's been plopped on top of it.
 
+</details>
+
 This feature requires that Xastir be built with GraphicsMagick
 support.
-
-## Accessing online map sources other than those we set you up for
-
-It is possible to use Xastir to access any Web Map Service (WMS)
-server by constructing a ".geo" file that tells Xastir what URL to
-use.  This requires that you understand details of the WMS API and how
-to tell the server what map layers you want.  Xastir will take care of
-adding to that URL to specify which part of the world it should
-download for display.  The ".geo" files we provide might help you
-figure out what to do.
-
-Future documentation efforts on our part might
-help more, but...
 
 ## Finding good offline maps
 
