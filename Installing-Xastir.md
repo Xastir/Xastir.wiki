@@ -492,7 +492,6 @@ You will now have to get Xastir configured and connected to your TNC
 or an internet APRS server.
 
 * [Starting Xastir](#starting-xastir)
-* [Changing the language](#changing-the-language)
 * [Configuring Xastir](#configuring-xastir)
 * [Various ways to manipulate Xastir](#various-ways-to-manipulate-xastir)
 
@@ -529,52 +528,6 @@ we won't cover how to do that here.
 The first time you start Xastir it will show a default map of the
 world plus pop up the File->Configure->Station dialog.  Enter a
 callsign on that dialog and press the OK button.
-
-
-### Changing the Language:
-
-If you want to start Xastir using some other language, you do that
-with command-line switches when you start Xastir.  Once you use one
-of these switches, that language option becomes "sticky", meaning
-you won't have to enter that command-line switch again unless you
-wish to change languages.
-
-If you type "xastir -?", which is an invalid command-line option,
-you'll see this:
-
-```
-  xastir: invalid option -- h
-
-  Xastir Command line Options
-  -c /path/dir       Xastir config dir
-  -f callsign        Track callsign
-  -i                 Install private Colormap
-  -geometry WxH+X+Y  Set Window Geometry
-  -l Dutch           Set the language to Dutch
-  -l English         Set the language to English
-  -l French          Set the language to French
-  -l German          Set the language to German
-  -l Italian         Set the language to Italian
-  -l Portuguese      Set the language to Portuguese
-  -l Spanish         Set the language to Spanish
-  -l ElmerFudd       Set the language to ElmerFudd
-  -l MuppetsChef     Set the language to MuppetsChef
-  -l OldeEnglish     Set the language to OldeEnglish
-  -l PigLatin        Set the language to PigLatin
-  -l PirateEnglish   Set the language to PirateEnglish
-  -m                 Deselect Maps
-  -p                 Disable popups
-  -t                 Internal SIGSEGV handler enabled
-  -v level           Set the debug level
-  -V                 Print version number and exit
-```
-
-Ignore those for now unless you need to change the Language.
-
-OK, Xastir should show up on your screen at this point.  We're
-assuming that you're already running the X Window System environment
-at this point.  If you're in command-line Linux/Unix only, Xastir
-won't run.
 
 <details>
 <summary>Enabling weather alert shape highlighting in the United States</summary>
@@ -679,8 +632,48 @@ all been there before.
 
 ### Various ways to manipulate Xastir
 
+<details>
+<summary>Changing the Language</summary>
 
-#### Context-Dependent Operations:
+If you want to start Xastir using some other language, you do that
+with command-line switches when you start Xastir.  Once you use one
+of these switches, that language option becomes "sticky", meaning
+you won't have to enter that command-line switch again unless you
+wish to change languages.
+
+If you type "xastir -?", which is an invalid command-line option,
+you'll see this:
+
+```
+  xastir: invalid option -- h
+
+  Xastir Command line Options
+  -c /path/dir       Xastir config dir
+  -f callsign        Track callsign
+  -i                 Install private Colormap
+  -geometry WxH+X+Y  Set Window Geometry
+  -l Dutch           Set the language to Dutch
+  -l English         Set the language to English
+  -l French          Set the language to French
+  -l German          Set the language to German
+  -l Italian         Set the language to Italian
+  -l Portuguese      Set the language to Portuguese
+  -l Spanish         Set the language to Spanish
+  -l ElmerFudd       Set the language to ElmerFudd
+  -l MuppetsChef     Set the language to MuppetsChef
+  -l OldeEnglish     Set the language to OldeEnglish
+  -l PigLatin        Set the language to PigLatin
+  -l PirateEnglish   Set the language to PirateEnglish
+  -m                 Deselect Maps
+  -p                 Disable popups
+  -t                 Internal SIGSEGV handler enabled
+  -v level           Set the debug level
+  -V                 Print version number and exit
+```
+</details>
+
+<details>
+<summary>Context-Dependent Operations in the map window</summary>
 
 The top row of this table refers to the mode of operation.  The
 "Cursor" row describes what the cursor looks like when in that mode.
@@ -703,11 +696,10 @@ the "hot" letter (underlined letter) for each menu item.
 
 "ESC" to back out of the menu system.
 </details>
+</details>
 
-#### Global Operations:
-
-You can use your mouse and keyboard in the map window to get Xastir to
-do stuff.
+<details>
+<summary>Global Operations</summary>
 
 <details>
 <summary>Mouse and keyboard operations</summary>
@@ -732,6 +724,7 @@ do stuff.
 |"Space"|         Activate current widget|
 |"Tab"|           Rotate among widgets|
 |"Back-Tab"|      Rotate among widgets backwards|
+</details>
 </details>
 
 <details>
