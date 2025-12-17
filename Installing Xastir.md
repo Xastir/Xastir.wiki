@@ -188,6 +188,7 @@ output:
    the error messages output should guide you to the source of the
    problem (usually this only fails when you have not installed all the
    necessary autoconf/automake tools).
+
 </details>
 
 This bootstrap procedure creates the "configure" script you need in
