@@ -52,13 +52,16 @@ of Xastir possible.
 
 <details>
 <summary>About library and header packaging</summary>
-On some operating systems the libraries and headers needed for
-compiling against them are in separate packages, and that's why we
+
+On some operating systems (e.g. most Linux distributions) the
+libraries needed to _run_ a program and the headers needed for _compiling_
+a program that uses them  are in separate packages, and that's why we
 list "and its development headers" above.  You should look at the
 system-specific build instructions at
 http://xastir.org/index.php/Installation_Notes for more detailed
 instructions on how exactly one goes about actually installing these
-packages if you are unfamiliar.
+packages if you are unfamiliar. 
+
 </details>
 
 Some of these packages may already be installed on your system by
