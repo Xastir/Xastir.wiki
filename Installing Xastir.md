@@ -744,7 +744,7 @@ perform some action based on which signal you send.
 * Send to UDP port 2023 via the `xastir_udp_client` program to inject packets.
 </details>
 
-## Miscellaneous notes
+## Miscellaneous notes (These belong in another place, not here)
 
 ### A Note About the Map Directory:
 
