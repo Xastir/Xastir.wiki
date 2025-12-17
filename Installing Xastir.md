@@ -71,9 +71,10 @@ Installing these optional packages enables additional features in
 Xastir.  You need both the library and development packages for any of
 these packages for which both are available.
 
-|Package|what it does for you|
-|gv and ghostscript |Enables map printing|
-|libXpm |Enables creation of map snapshots for display and printing|
+| Package| what it does for you|
+| -------| --------------------|
+| gv and ghostscript |Enables map printing|
+| libXpm |Enables creation of map snapshots for display and printing|
 | GraphicsMagick |Enables access to many formats of map images|
 | curl  |Enables access to the web to download maps or other data|
 | shapelib |Enables display of vector maps in ESRI shapefile format|
