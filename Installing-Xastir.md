@@ -30,7 +30,7 @@ before proceeding with the rest of this section.**
 However, that web site is often down and those instructions are
 frequently unavailable.  Let's get some of them reproduced here on
 Github.
-</detauls>
+</details>
 
 ### Absolutely mandatory packages ###
 
