@@ -684,6 +684,7 @@ column performs.
 
 <details>
 <summary>The Cursor Row</summary>
+
 |       | Normal  | Draw-Cad  |  Measure    | Move  |
 |:-:|:-:|:-:|:-:|:-:|
 | Cursor| Arrow   | Pencil    | Crosshairs  | Crosshairs  |
@@ -705,6 +706,7 @@ do stuff.
 
 <details>
 <summary>Mouse and keyboard operations</summary>
+
 | Action  | Function |
 |:--|:--|
 |LeftClick|      Select Menu or GUI Item (when in menus or dialogs)|
