@@ -6,6 +6,13 @@ lately and may show an "Internal Error" page saying the database
 server is unreachable.  Work is being done to get it back to normal.
 
 In the meantime, we're trying to get useful information up on this
-Github wiki to cover the basics.
+Github wiki to cover the basics.  
 
-Please bear with us.
+The most important documents for a new user that we currently have available here are:
+
+* [[Installing-Xastir]]
+* [[Xastir-Mapping-Overview]]
+
+Other pages may be visited using the sidebar on the right.
+
+We will be expanding this wiki as quickly as we can, but it's definitely a work in progress.
