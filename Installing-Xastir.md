@@ -695,10 +695,7 @@ the "hot" letter (underlined letter) for each menu item.
 </details>
 
 <details>
-<summary>Global Operations</summary>
-
-<details>
-<summary>Mouse and keyboard operations</summary>
+<summary>Global Mouse and Keyboard Operations</summary>
 
 | Action  | Function |
 |:--|:--|
@@ -720,7 +717,6 @@ the "hot" letter (underlined letter) for each menu item.
 |"Space"|         Activate current widget|
 |"Tab"|           Rotate among widgets|
 |"Back-Tab"|      Rotate among widgets backwards|
-</details>
 </details>
 
 <details>
