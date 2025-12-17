@@ -27,7 +27,7 @@ map.  More will be said about choosing maps later in this document.
 </details>
 
 As noted in
-[Keyboard-And-Mouse-operations.md](Keyboard-And-Mouse-operations.md),
+[[Keyboard-And-Mouse-operations.md|Keyboard-And-Mouse-operations]],
 there are various keyboard and mouse operations that are active in
 this window.
 
@@ -185,7 +185,7 @@ system.  All of these libraries are present in all package management
 systems on operating systems that support Xastir, so are easy to
 obtain.
 
-Please see [the install document](Installing-Xastir.md) for
+Please see [[the install document|Installing-Xastir]] for
 documentation of how to add additional map format support to Xastir.
 
 # Finding useful maps to use in Xastir
