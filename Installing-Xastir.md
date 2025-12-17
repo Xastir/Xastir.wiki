@@ -1,6 +1,43 @@
 # How to install Xastir
 
-## The installation process in a nutshell
+## The easy way
+
+Most Linux distributions and some other systems (e.g. FreeBSD) provide
+pre-built Xastir binaries in their package management systems.
+
+Installing them is usually a one-step process.  Consult your OS's
+package management system to see if you can install Xastir this way.
+
+<details>
+<summary>Example:  Ubuntu Linux</summary>
+
+On Ubuntu, installing Xastir this way could be as simple as choosing
+it from the package store gui, or issuing the command `sudo apt
+install xastir`
+</details>
+
+<details>
+<summary>Why you might not want to take the easy way out</summary>
+
+These packages are usually only available for release versions of
+Xastir, and lag behind the source code here on Github by a lot.
+
+Depending on how active the package maintainers are, Xastir packages
+in package management systems might not even be for a recent release.
+On the other hand these days package maintainers have been a lot better at
+keeping on top of our releases and even contribute to the project in
+the form of pull requests.
+
+Xastir "power users" have traditionally chosen to compile Xastir
+themselves and eschew packaged binaries, because the development
+version (the one available here on Github) often provides timely bug
+fixes and new features in between formal releases.  The team rarely
+releases more than once a year, and sometimes as infrequently as every
+two years (depending on how much work we've been doign on it).
+
+</details>
+
+## Installing Xastir yourself, from source, in a nutshell
 
 General build process:
 
@@ -17,7 +54,9 @@ The procedure for building Xastir from source is fairly generic, and
 the most difficult part is assuring that you have all dependent
 libraries.
 
-## Install all system packages required and any optional packages ##
+## Installing Xastir yourself, from source, in gory detail
+
+## Install all system packages required and any optional packages 
 
 <details>
 <summary>On system-specific build instructions</summary>
