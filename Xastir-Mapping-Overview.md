@@ -26,7 +26,7 @@ map.  More will be said about choosing maps later in this document.
 
 </details>
 
-As noted in [[Keyboard-And-Mouse-operations]],
+As noted in [[Keyboard-And-Mouse-operations]]
 there are various keyboard and mouse operations that are active in
 this window.
 
