@@ -184,10 +184,10 @@ output:
    Bootstrap complete.
    ```
 
-   If you don't see "Bootstrap complete" at the end, it didn't work and
-   the error messages output should guide you to the source of the
-   problem (usually this only fails when you have not installed all the
-   necessary autoconf/automake tools).
+If you don't see "Bootstrap complete" at the end, it didn't work and
+the error messages output should guide you to the source of the
+problem (usually this only fails when you have not installed all the
+necessary autoconf/automake tools).
 
 </details>
 
