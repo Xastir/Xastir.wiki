@@ -175,14 +175,14 @@ can run it from the directory where your Xastir source code by typing:
 Successful run of the bootstrap.sh script will show the following
 output:
 
-    ```
+```
     5) Removing autom4te.cache directory...
     4) Running aclocal...
     3) Running autoheader...
     2) Running autoconf...
     1) Running automake...
    Bootstrap complete.
-   ```
+```
 
 If you don't see "Bootstrap complete" at the end, it didn't work and
 the error messages output should guide you to the source of the
