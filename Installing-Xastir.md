@@ -200,6 +200,24 @@ Xastir.  The commands above will unpack the source code into the directory
 Either way, by following one of these commands you will have a
 directory of Xastir source code under your `~/src` directory.
 
+<details>
+<summary>Why do you have an extra XASTIR in your examples of directory
+names?</summary>
+
+I chose `~/src/XASTIR` as the directory into which you unpack Xastir's
+source code (or clone the repo) because I recommend creating a build
+directory in a directory parallel to the source code, and this keeps
+everything grouped together.  There are also other Xastir repositories
+you might want to clone later, and having a top-level directory makes
+it easier to keep them all together.
+
+You can choose to do otherwise if you know what you're doing.  My
+recommendations are designed to keep everything in one place so it's
+easier to keep straight.  And while I hope you don't do so, it also
+makes it easier to delete it all at once if you decide not to keep
+using Xastir.
+</details>
+
 ## Bootstrap the source code to create the configure script ##
 
 The Xastir source code does not contain the "configure" script
