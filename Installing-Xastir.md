@@ -454,9 +454,10 @@ cd ~/MyXastirBuildDirectory
 ../Xastir/configure --with-bdb-incdir=/usr/local/include/db18 --with-bdb-libdir=/usr/local/lib CFLAGS="-O2 -g" CC=gcc13 CXX=g++13
 ```
 
-Here, all I've had to do is specify where the Berkeley headers are.
-Since db18.1 is the most recent version installed configure will find
-and use it by default.
+Here, all I've had to specify where the Berkeley headers are, where
+the libraries live, and what C and C++ compiler to use. Since db18.1
+is the most recent version installed configure will find and use it by
+default.
 
 <details>
 <summary>Forcing Xastir to use the older of multiple installed
