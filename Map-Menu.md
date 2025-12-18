@@ -20,14 +20,14 @@
 * Disable All Maps: turn off all map drawing
 * Enable Auto Maps: a very old feature that is not recommended
   anymore.  It tries to decide on the fly which maps to display based
-  on your position relative to their bounding box.  Don't enable this.
+  on your position relative to their bounding box.  **Don't enable this**.
   Other, newer features of Xastir do this job better than Auto Maps did.
 * Enable Map Grid: draws a grid for the current coordinate system over
   your map
 * Enable Map Border: If a grid is not enabled, this is greyed out.
   Otherwise, selecting it turns on a border around the map that shows
   the values of coordinates for the grid lines.
-* Enable Map Levels: you want this enabled.  It allows you to use the
+* Enable Map Levels: **you want this enabled**.  It allows you to use the
   [[Map Properties|Map-Properties]] dialog to set the order in which map files are drawn.
   This gives you a lot of control over how your maps display.
 * Enable Map Labels: Enable drawing labels of features for shapefile
@@ -38,7 +38,7 @@
   polygons filled with color (either solid or stippled).  Sometimes
   this can obscure information you want to see.  This option allows
   you to turn off that feature so you can get the fill colors out of
-  the way.  For most use you want this check box selected.
+  the way.  **For most use you want this check box selected**.
 * Enable weather alerts: If you have the appropriate shape files
   installed and are connected to an interface that has weather alert
   data, allow Xastir to highlight the area affected by the weather
