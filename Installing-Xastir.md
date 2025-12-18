@@ -716,21 +716,23 @@ Of course you can always run callpass again if you forget it!
 
 * Go to Interface->Interface Control menu to open the Interface
 Control dialog, then click on "Add", which will pop up a dialog box
-for chosing the interface type.  Click "Internet Server".  Another
-dialog will come up that allows you to enter the Host, and the Port.
-Enter your Pass-code number here.  You may choose "Activate on
+for chosing the interface type.
+   -- Click "Internet Server".  Another dialog will come up that
+   allows you to enter the Host, and the Port.
+   -- Enter your Pass-code number here.  You may choose "Activate on
 Startup?" and the "Reconnect on NET failure?"  options on this box,
 which tell Xastir to start the interface every time Xastir starts up,
 and to try to reconnect if the connection to the server drops.
-You may also assign a comment to this interface which describes the
-interface better for you.  Click "OK" to create the interface.  If you
-checked "Activate on Startup?" then the interface will start as well
-and you'll be receiving packets.
+   -- You may also assign a comment to this interface which describes the
+interface better for you.
+   -- Click "OK" to create the interface.  If you checked "Activate on
+   Startup?" then the interface will start as well and you'll be
+   receiving packets.
 
-* If you didn't select "Activate on Startup?" in the interface
+   --  If you didn't select "Activate on Startup?" in the interface
 property dialog it will not start up automatically.   You can start it
-manually by highlighting the interface in the Interface Control
-dialog, then clicking "Start." 
+manually by highlighting the interface you just created in the Interface Control
+dialog, then clicking "Start."
 
 <details>
 <summary>Finding a server and filtering your feed</summary>
