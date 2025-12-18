@@ -162,21 +162,27 @@ There are two ways to get Xastir source code:
   https://github.com/Xastir/Xastir/releases
   and explode it.  (Replace X.Y.Z with the release number below)
   <details>
-  <summary>Unpacking and Xastir tarball</summary>
+  <summary>Unpacking an Xastir tarball</summary>
+
 ```
   mkdir -p ~/src/XASTIR
   cp Xastir-Release-X.Y.Z.tar.gz ~/src/XASTIR
   cd ~/src/XASTIR
   tar xzvf Xastir-Release-X.Y.Z.tar.gz
 ```
+
+This gets you ONLY the source code for one single release of
+Xastir.  The commands above will unpack the source code into the directory
+`~/src/XASTIR/Xastir-Release-X.Y.Z`
+
 </details>
 
-  This gets you ONLY the source code for one single release of
-  Xastir.  The source code will live in the directory
-  `~/src/XASTIR/Xastir-Release-X.Y.Z`
 
-2. An alternative to the above steps is to use git to download the
-  Xastir sources:
+2. Alternatively, use git to clone the Xastir repository
+
+<details>
+<summary>Git clone commands</summary>
+
 ```
   mkdir -p ~/src/XASTIR
   cd ~/src/XASTIR
@@ -189,6 +195,10 @@ There are two ways to get Xastir source code:
   All done!  You now have the latest development sources on your computer.
   Not only that, you have a complete copy of the entire project history
   and access to all prior releases.
+</details>
+
+Either way, by following one of these commands you will have a
+directory of Xastir source code under your `~/src` directory.
 
 ## Bootstrap the source code to create the configure script ##
 
