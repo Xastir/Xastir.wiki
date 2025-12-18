@@ -746,8 +746,9 @@ that one Tom!).  For additional filter settings check out:
  https://www.aprs-is.net/javAPRSSrvr/javAPRSFilter.aspx
 
 
-* Start that interface from the Interface->Start/Stop dialog if
-it's not started already.  You'll see icons in the lower right
+* Start that interface from the Interface->Interface Control dialog if
+it's not started already, by selecting the interface and clicking the
+Start button.  You'll see icons in the lower right
 toggling and see callsigns in the lower left status box if packets
 are coming in.
 </details>
