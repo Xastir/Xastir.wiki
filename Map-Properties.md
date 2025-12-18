@@ -28,7 +28,7 @@ in the [[Map Chooser|Map-Chooser]] dialog will appear here.
 
   This is most useful when using multiple maps.  Set your raster maps
   to be the lowest layer numbers, polygon vector maps to be an
-  intermediat number, and line vector maps the highest numbers.  This
+  intermediate number, and line vector maps the highest numbers.  This
   will cause the opaque images of the rasters to be rendered first,
   the filled polygons to be drawn on top of them, and the line vectors
   drawn on top of that.
