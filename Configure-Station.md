@@ -19,13 +19,15 @@ All of this information gets transmitted with your station packets.
   are those that are transmitted in your station packet to communicate
   what icon should be used.  Select the icon you want using the
   "Select" button, which will pop up a dialog box with all the
-  available icons.
+  available icons.  Choose the one you like and the "Group/Overlay"
+  and "Symbol" text boxes will be filled in.
 
   Icons from the "secondary symbol table" allow you to specify an
-  overlay character.  When you select the icon, it will put a "\" into
+  overlay character.  After you select the icon, it will put a "\" into
   the "Group/Overlay" box.  You can replace this backslash with an
   upper case letter or a single digit.  The resulting icon will have
-  the letter or digit drawn on top of it on APRS displays.
+  the letter or digit drawn on top of it on APRS displays.  _Only
+  upper case letters and digits are valid for overlay characters_
 
 * Power - Height - Gain - Directivity:  This "PHG" information is used
   to communicate how your station is transmitting.
