@@ -842,17 +842,6 @@ perform some action based on which signal you send.
 This information needs to be moved elsewhere on the Github wiki
 
 <details>
-<summary>A Note About the Map Directory</summary>
-
-The map directory (/usr/local/share/xastir/maps/) is free-form,
-meaning you can have links in there, subdirectories, etc.  Organize
-it in any way that makes sense to you.  From within the Map Chooser
-you can select a directory name, which will select every map
-underneath that directory, so keep that in mind while organizing
-your maps.
-</details>
-
-<details>
 <summary>Enabling Weather Alerts</summary>
 
 You must have Shapelib compiled into Xastir, which also requires the
