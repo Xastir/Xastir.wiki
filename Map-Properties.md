@@ -15,9 +15,7 @@ in the [[Map Chooser|Map-Chooser]] dialog will appear here.
   buttons, then click the button.
 
 * Map Layer:  Maps whose map layer values are the same will be drawn
-  in the order they appear in the list (that is, alphabetically).  By
-  default all maps are given a layer number of 1000 the first time
-  they are indexed.
+  in the order they appear in the list (that is, alphabetically).
 
   You can change the layer of a map by selecting it in the list,
   putting a number in the text box next to the "Change Layer->"
@@ -26,12 +24,14 @@ in the [[Map Chooser|Map-Chooser]] dialog will appear here.
   Maps with lower layer numbers are drawn before maps with higher
   layer numbers.
 
-  This is most useful when using multiple maps.  Set your raster maps
-  to be the lowest layer numbers, polygon vector maps to be an
-  intermediate number, and line vector maps the highest numbers.  This
-  will cause the opaque images of the rasters to be rendered first,
-  the filled polygons to be drawn on top of them, and the line vectors
-  drawn on top of that.
+  A layer number displayed as "-" is the same as a layer of 0.
+
+  Layers are most useful when using maps from multiple sources and
+  types.  Set your raster maps to be the lowest layer numbers, polygon
+  vector maps to be an intermediate number, and line vector maps the
+  highest numbers.  This will cause the opaque images of the rasters
+  to be rendered first, the filled polygons to be drawn on top of
+  them, and the line vectors drawn on top of that.
 
 * Fill: This setting only applies to polygon vector layers.  If "Yes"
   is chosen, the polygons will always be filled.  If "No" is chosen,
