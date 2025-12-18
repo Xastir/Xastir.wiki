@@ -1,6 +1,6 @@
 # The View menu
 
-![View](Images/View_Menu.md)
+![View Menu](Images/View_Menu.png)
 
 Most of the items in this menu are self-explanatory.
 
