@@ -215,11 +215,21 @@ the maps directory:
 <details>
 <summary>More on online maps</summary>
 
-Online maps are downloaded using the "cURL" library (libcurl) by posting an http request to some map server.  Thus, use of online maps requires that you have this library linked into Xastir.
+Online maps are downloaded using the "cURL" library (libcurl) by
+posting an http request to some map server.  The images themselves are
+processed using GraphicsMagick calls.  Thus, use of online maps
+requires that you have both of these libraries linked into Xastir.
 
-Online maps downloaded from Open Street Maps sources are downloaded in small tiles which are then cached locally.  These cached map tiles will continue to be available to Xastir even if you go offline.
+Online maps downloaded from Open Street Maps sources are downloaded in
+small tiles which are then cached locally.  These cached map tiles
+will continue to be available to Xastir even if you go offline.
 
-Online maps downloaded from other sources are also cached, but in a different way.  This non-OSM map cache requires that Xastir be linked with a version of the Berkeley DB library.  Without the Berkeley DB linked in, all non-OSM online map sources require Xastir to download the map image every time the map is updated.  With the Berkeley DB linked in, Xastir will reuse map images it has already downloaded.
+Online maps downloaded from other sources are also cached, but in a
+different way.  This non-OSM map cache requires that Xastir be linked
+with a version of the Berkeley DB library.  Without the Berkeley DB
+linked in, all non-OSM online map sources require Xastir to download
+the map image every time the map is updated.  With the Berkeley DB
+linked in, Xastir will reuse map images it has already downloaded.
 </details>
 
 ### Accessing online map sources other than those we set you up for
