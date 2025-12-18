@@ -14,6 +14,19 @@ All of this information gets transmitted with your station packets.
   point for the minutes.  The "Calc" button will allow you to enter UTM zone,
   easting, and northing and compute the latitude and longitude in the
   appropriate format for you.
+* Station symbol:  This is the icon that will be used to represent
+  your station on APRS displays, and the characters in the dialog box
+  are those that are transmitted in your station packet to communicate
+  what icon should be used.  Select the icon you want using the
+  "Select" button, which will pop up a dialog box with all the
+  available icons.
+
+  Icons from the "secondary symbol table" allow you to specify an
+  overlay character.  When you select the icon, it will put a "\" into
+  the "Group/Overlay" box.  You can replace this backslash with an
+  upper case letter or a single digit.  The resulting icon will have
+  the letter or digit drawn on top of it on APRS displays.
+
 * Power - Height - Gain - Directivity:  This "PHG" information is used
   to communicate how your station is transmitting.
     * Power in watts
