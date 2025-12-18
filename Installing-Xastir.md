@@ -521,6 +521,38 @@ found and the result is a "no" somewhere in that display, then go back
 and see the sections on what to do when the system has installed them
 in funny places.
 
+One final note: every successful configure of Xastir, whether for the
+minimal or maximal build, ends with a big block of results like the
+one above.  If you don't see a block of text emitted by configure that
+looks like this , then configure failed in some way.  None of the
+remaining steps will work if configure failed.  Stop here and fix the
+problem. 
+
+<details>
+<summary>I don't see that block.  What's wrong?  Why did configure fail?</summary>
+
+The usual reason is that one of the absolutely mandatory libraries
+wasn't found and configure aborted.  Read the output to see what error
+it thought it had, and use the file `config.log` that gets produced to
+dig in detail for what exactly went wrong.  Fix that and try to
+configure again.
+</details>
+
+
+<details>
+<summary>Hints for reading config.log</summary>
+The answer will be somewhere
+close to the end of that file, so start reading it from the end.
+Reading it from the top will be confusing, because in the process of
+doing all of its work there will be many things reported that look
+confusingly similar to errors, but are just how configure works.
+
+When it aborts due to some missing feature, it'll dump out the actual
+error it received and then follow it with a big block of variable
+assignments.  So the *last* error messages in config.log are the ones
+that will point to the real problem.
+</details>
+
 ## Build Xastir ##
 
 Once configure has completed, has announced that it has really
