@@ -28,7 +28,7 @@
   Otherwise, selecting it turns on a border around the map that shows
   the values of coordinates for the grid lines.
 * Enable Map Levels: you want this enabled.  It allows you to use the
-  Map Properties dialog to set the order in which map files are drawn.
+  [[Map Properties|Map-Properties]] dialog to set the order in which map files are drawn.
   This gives you a lot of control over how your maps display.
 * Enable Map Labels: Enable drawing labels of features for shapefile
   maps.  Sometimes those labels can clutter the map display and you

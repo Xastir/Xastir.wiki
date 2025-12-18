@@ -134,7 +134,7 @@ related files in subdirectories is a very good idea.
 
 The basic map you get on first running Xastir is probably not the one
 you'll be using day-to-day.  You can select which map you want to use
-through the Map Chooser, found under the Map menu:
+through the [[Map Chooser|Map-Chooser]], found under the Map menu:
 
 <img width="396" height="145" alt="map_chooser" src="https://github.com/user-attachments/assets/9e2a321c-ff21-433b-a15e-23d3669ac073" />
 
@@ -148,7 +148,7 @@ Xastir searches for them.
 Xastir allows you to select as many maps as you like in the map
 chooser.  These are all drawn into the map window one after the other.
 Unless you tell Xastir otherwise, the maps are drawn into the window
-in the order they appear in the Map Chooser (which is to say,
+in the order they appear in the [[Map Chooser|Map-Chooser]] (which is to say,
 alphabetically by file name including their path under the maps directory).
 
 For maps that are just line maps (such as shapefiles), this is usually
@@ -159,9 +159,7 @@ For raster maps (those made from pre-rendered images), selecting more
 than one usually means that only the last one drawn is visible.  These
 maps are best used as "base layers," that is, maps that are drawn
 first and over which line maps are drawn.  Selection of "layers" is
-done in the Map Properties dialog.
-
-More on the Map Properties dialog later.
+done in the [[Map Properties|Map-Properties]] dialog.
 
 # Supported map types:
 
