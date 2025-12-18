@@ -5,3 +5,4 @@
 
 * [[Station|Configure-Station]]
 * [[Defaults|Configure-Defaults]]
+* [[Timing|Configure-Timing]]
