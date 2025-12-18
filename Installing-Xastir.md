@@ -526,7 +526,7 @@ minimal or maximal build, ends with a big block of results like the
 one above.  If you don't see a block of text emitted by configure that
 looks like this , then configure failed in some way.  None of the
 remaining steps will work if configure failed.  Stop here and fix the
-problem. 
+problem.
 
 <details>
 <summary>I don't see that block.  What's wrong?  Why did configure fail?</summary>
@@ -722,6 +722,10 @@ options on this box.  You may also assign a comment to this
 interface which describes the interface better for you.  Click "OK"
 to create the interface.  If you checked "Activate on Startup?" then
 the interface will start as well and you'll be receiving packets.
+
+* If you didn't select "Activate on Startup?" in the interface
+property dialog, you can start it manually by highlighting the
+interface in the Interface Control dialog, then clicking "Start."
 
 <details>
 <summary>Finding a server and filtering your feed</summary>
