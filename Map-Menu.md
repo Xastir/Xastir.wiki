@@ -21,6 +21,7 @@
 * Enable Auto Maps: a very old feature that is not recommended
   anymore.  It tries to decide on the fly which maps to display based
   on your position relative to their bounding box.  Don't enable this.
+  Other, newer features of Xastir do this job better than Auto Maps did.
 * Enable Map Grid: draws a grid for the current coordinate system over
   your map
 * Enable Map Border: If a grid is not enabled, this is greyed out.
