@@ -9,5 +9,5 @@
   the printer.  Choosing it pulls up a dialog box where you can change
   the paths and commands used for printing or preview.
 
-* [[Configure||Configure-Xastir]]:  Pulls up a sub menu of configuration actions.
+* [[Configure|Configure-Xastir]]:  Pulls up a sub menu of configuration actions.
 
