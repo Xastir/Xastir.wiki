@@ -10,8 +10,9 @@ Github wiki to cover the basics.
 
 The most important documents for a new user that we currently have available here are:
 
-* [[Installing-Xastir]]
-* [[Xastir-Mapping-Overview]]
+* [[Installing Xastir|Installing-Xastir]]
+* [[Operating Xastir|Operating]]
+* [[Xastir Mapping Overview|Xastir-Mapping-Overview]]
 
 Other pages may be visited using the sidebar on the right.
 
