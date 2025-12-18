@@ -49,5 +49,3 @@ the "hot" letter (underlined letter) for each menu item.
 |"Tab"|           Rotate among widgets|
 |"Back-Tab"|      Rotate among widgets backwards|
 </details>
-
-<details>
