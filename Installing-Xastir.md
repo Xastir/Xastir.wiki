@@ -735,6 +735,13 @@ all been there before.
 
 ### Various ways to manipulate Xastir
 
+You may interact with the Xastir application using keyboard and mouse.
+The specific operations you can do are enumerated in
+[Keyboard-And-Mouse-operations.md](Keyboard-and-Mouse-operations.md).
+
+In addition to these basics, you have other ways of bending Xastir to
+your will.
+
 <details>
 <summary>Changing the Language</summary>
 
@@ -774,10 +781,6 @@ you'll see this:
   -V                 Print version number and exit
 ```
 </details>
-
-You may interact with the Xastir application using keyboard and mouse.
-The specific operations you can do are enumerated in
-[Keyboard-And-Mouse-operations.md](Keyboard-and-Mouse-operations.md).
 
 <summary>Other Possible External Stimuli</summary>
 
