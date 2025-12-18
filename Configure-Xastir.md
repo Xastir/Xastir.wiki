@@ -3,5 +3,5 @@
 ![File->Configure Menu](Images/File_Configure_Menu.png)
 
 
-* [[Station|Configure-Station.md]]
-* [[Defaults|Configure-Defaults.md]]
+* [[Station|Configure-Station]]
+* [[Defaults|Configure-Defaults]]
