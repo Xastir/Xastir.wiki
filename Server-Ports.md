@@ -43,7 +43,7 @@ server port:
 
 ## Normal APRS clients that understand internet servers
 
-Connect another APRS client to that port just as if it were an
+Connect another APRS client to Xastir's server port just as if it were an
 ordinary APRS internet server and it should authenticate and be able
 to send to any server that Xastir is connected to, as well as receive
 packets from all ports/servers Xastir is hooked to.
@@ -62,8 +62,21 @@ send packets into the UDP listening port.  Invoke it like this:
 The "APRS Packet Goes Here" must be a complete APRS packet including
 FROM and TO callsigns.  A common mistake is trying to send only the
 payload part of the packet, which won't work.
+
+For example, if one wanted to inject an APRS object, one could use
+
+```
+xastir_udp_client localhost 2023 MYCALL-0 <passcode> "MYCALL-0>APX219,WIDE2-1:;foobar   *202111z3501.53N/10619.04W/"
+```
+
+Note that this packet contains a from callsign ("MYCALL-0"), a TOCALL
+(APX219), a packet path (in this case WIDE2-1),  and *then* the object
+specification.
+
 </details>
 
+<details>
+<summary>Where the injected data goes</summary>
 Currently that will inject the packet into Xastir's decoding routines
 and send it to any TCP-connected clients. It will also igate it to the
 INET if you have igating enabled.  It will send the packet out the RF
@@ -73,6 +86,7 @@ the passcode like this:
 ```
  xastir_udp_client localhost 2023 <callsign> <passcode> -to_rf "APRS Packet"
  ```
+</details>
 
 The UDP client is useful for generating and injecting APRS packets
 from external scripts.  It can also be used to fetch the callsign of
