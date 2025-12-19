@@ -613,6 +613,9 @@ sudo chmod 4755 /usr/local/bin/xastir
 
 ## Start using Xastir
 
+This section can be considered a "Quick Start" guide.  More detail on
+using Xastir can be found in the [[Operating page|Operating]].
+
 Xastir can now be run simply by typing its name at the command line.
 
 The default map you get when starting Xastir for the first time is a
@@ -624,7 +627,10 @@ curl then there are many online map options available immediately in
 the map chooser.  I recommend `Online/OSM_tiled_mapnik.geo`.
 
 You will now have to get Xastir configured and connected to your TNC
-or an internet APRS server.
+or an internet APRS server.  This quick-start guide only describes
+setting up a connection to an internet server.  More information may
+be obtained in the [[Interface Control|Interface-Control]] page.
+
 
 * [Starting Xastir](#starting-xastir)
 * [Configuring Xastir](#configuring-xastir)
