@@ -1,4 +1,77 @@
 # Xastir's server ports
 
+Xastir's default Server Port for communicating with other processes
+over the network is Port 2023. Xastir listens for both TCP and UDP
+connections.
 
-Great feature.  Really ought to have some documentation here.
+The server port is configured using the "Enable Server Ports" option
+available on the Interface Menu.
+
+This menu option enables and disables TCP and UDP listening sockets at
+port 2023.  You may connect other APRS clients to the TCP port
+in order to send/receive APRS data.
+
+Once they authenticate, they'll be able to send data to
+Xastir.  Authentication uses the same creditial that is used by APRS
+internet servers (you can produce this credential with the "callpass"
+program).
+
+Without authentication, they'll be able to receive every bit
+of TNC and Internet data that Xastir receives.
+
+Note that ANY user with the proper credentials can come in on the TCP
+or UDP ports if they are enabled, so if you enable these ports you
+should be sure your network is secure.  The only one of these two ports
+currently that can send to RF is the UDP Server port.  Data coming in
+from the TCP port cannot be made to go out to RF.
+
+<details>
+<summary>What clients send to the server ports to authenticate</summary>
+To authentcate, the client must send a string like this one to the
+server port:
+
+```
+    user WE7U-13 pass XXXX vers XASTIR 1.3.3
+```
+</details>
+
+Connect another APRS client to that port just as if it were an
+ordinary APRS internet server and it should authenticate and be able
+to send to any server that Xastir is connected to, as well as receive
+packets from all ports/servers Xastir is hooked to.
+
+You should also have a binary called `xastir_udp_client` which can
+send packets into the UDP listening port.  Invoke it like this:
+
+```
+ xastir_udp_client localhost 2023 <callsign> <passcode> "APRS Packet Goes Here"
+```
+
+<details>
+<summary>"APRS Packet" means the whole packet</summary>
+The "APRS Packet Goes Here" must be a complete APRS packet including
+FROM and TO callsigns.  A common mistake is trying to send only the
+payload part of the packet, which won't work.
+</details>
+
+Currently that will inject the packet into Xastir's decoding routines
+and send it to any TCP-connected clients. It will also igate it to the
+INET if you have igating enabled.  It will send the packet out the RF
+ports as third-party packets only if you add the "-to_rf" flag after
+the passcode like this:
+
+```
+ xastir_udp_client localhost 2023 <callsign> <passcode> -to_rf "APRS Packet"
+ ```
+
+The UDP client is useful for generating and injecting APRS packets
+from external scripts.  It can also be used to fetch the callsign of
+the remote xastir server by using the -identify flag:
+
+```
+ xastir_udp_client localhost 2023 <callsign> <passcode> -identify
+```
+
+When you install Xastir, a man page for `xastir_udp_client` is also
+installed.  You should be able to run `man xastir_udp_client` to view
+it.
