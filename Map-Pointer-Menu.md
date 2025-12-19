@@ -10,8 +10,8 @@ the Map menu brings up a small context menu.
   station close to your mouse pointer.  If multiple stations near that
   point, brings up a dialog listing all of them and allows you to
   choose one to query.
-* Send Message To: Brings up a [[Send Message
-  Box|Send-Message-Dialog]] pre-filled with the call sign of the
+* Send Message To: Brings up a [[Send Message Box|Send-Message-Dialog]] 
+  pre-filled with the call sign of the
   station near your mouse click.  As with Station Info, if there are
   multiple stations near your mouse cursor, first brings up a
   selection dialog listing those stations.
