@@ -32,7 +32,7 @@ in handy.
 
 ## Setting up interfaces
 
-Yeah, we need to have a page for that.
+Yeah, we need to have a page for that.  Put it here: [[Interface Setup|Interface-Setup]]
 
 ## Working in the map window
 
