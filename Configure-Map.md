@@ -42,6 +42,3 @@ text on black, or drop shadow.
   generated.
 * Index: Reindex all maps:  Causes Xastir to scan all maps in the maps
   directory and regenerate its index from scratch.
-
-* [[Map Pointer Menu|Map-Pointer-Menu]]:  brings up the same menu that
-  you would get by right-clicking inside the map frame.

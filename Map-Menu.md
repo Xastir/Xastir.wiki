@@ -47,3 +47,6 @@
 
 * [[Configure|Configure-Map]] contains various sub menus that let you
   tinker with how the map is rendered.
+
+* [[Map Pointer Menu|Map-Pointer-Menu]]: brings up a submenu exactly
+  the same as the right-click context menu you'd get in the map window.
