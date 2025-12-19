@@ -1,5 +1,11 @@
 # Operating Xastir
 
+## For the impatient
+
+We have a [[Quick Start|Operating-Quickstart]] page that describes how
+to get Xastir running for the first time, with a basic map and just an
+internet connection.
+
 ## Menus
 
 The top bar of the Xastir window contains a set of menus, some check
@@ -23,6 +29,10 @@ in handy.
 * [[Message|Message-Menu]]
 * [[Interface|Interface-Menu]]
 * [[Help|Help-Menu]]
+
+## Setting up interfaces
+
+Yeah, we need to have a page for that.
 
 ## Working in the map window
 
