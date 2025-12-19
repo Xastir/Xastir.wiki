@@ -35,7 +35,7 @@ starts it.  Those are operating system/window manager-specific, so
 we won't cover how to do that here.
 
 The first time you start Xastir it will show a default map of the
-world plus pop up the File->Configure->Station dialog.  Enter a
+world plus pop up the [[File->Configure->Station|Configure-Station]] dialog.  Enter a
 callsign on that dialog and press the OK button.
 
 <details>
