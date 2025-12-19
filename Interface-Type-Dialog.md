@@ -16,7 +16,7 @@ from here! **
   [[Hardware Serial Port|HSP]] or HSP) could be built
   that allowed a single serial port on the Xastir computer to control
   both a serial TNC and a serial GPS.  If you have one of these
-  set-ups then choose this options  Xastir will toggle a pin on the
+  set-ups then choose this option.  Xastir will toggle a pin on the
   serial port to multiplex the signals.
 * **Serial GPS**:  A GPS unit with a basic serial port, connected all by
   itself to a PC serial port.
