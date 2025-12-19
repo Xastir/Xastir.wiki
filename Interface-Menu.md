@@ -5,7 +5,7 @@
 APRS is pretty useless without some sort of interface that feeds it
 data from the outside world.
 
-* [[Interface Control|Interface-Control] brings up the Interface
+* [[Interface Control|Interface-Control]] brings up the Interface
   Control dialog, where you can define interfaces and control them.
 * The check boxes allow one-click global disabling of transmissions
   through all interfaces.  You can completely disable transmission, or
