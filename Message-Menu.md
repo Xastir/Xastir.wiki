@@ -4,11 +4,25 @@
 
 Messaging is APRS's version of texting for hams.
 
+<details>
+<summary>Message ACKs</summary>
 Messages sent to a station are transmitted with a message id.  When
-the message is received an "ACK" is sent back so you know it got
-there.  Messages are repeatedly transmitted until an ACK is received,
-the interval between retransmissions increasing after each try up
-until a time out.
+the message is received an "ACK" is sent back referencing that message
+ID, so you know it got there.  Messages are repeatedly transmitted
+until an ACK is received, the interval between retransmissions
+increasing after each try up until a time out.
+</details>
+
+<details>
+<summary>Reply-ACKs</summary>
+Sometimes ACKs just don't make it back through the APRS network for
+some reason or another, and messages would tend to show up as
+undelivered even if they were.   To address that, when you *reply* to
+a message you've received, the message ID also shows that it is a
+reply to another (by referencing the ID of the message to which you're
+replying).  Receipt of the reply message then serves as notice
+that the original one was received.  These are called "Reply-ACKs".
+</details>
 
 * Send Message To:  Open a dialog that allows you to send a message to
   a particular station.  If Xastir is able to determine what type of
