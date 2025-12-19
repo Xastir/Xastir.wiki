@@ -8,8 +8,9 @@ you will have to choose what sort of interface you're adding.
 ** Each of these needs its own setup documentation page, linked to
 from here! **
 
-* Serial TNC: a standard Terminal Node Controller attached via a
-  serial port.
+* Serial TNC: a standard Terminal Node Controller in normal converse
+  mode attached via a serial port. (Do not use this if your TNC is a
+  KISS-mode TNC, we have a different interface type for those!)
 * Serial TNC w/GPS on an HSP cable: Old TNC units had no connector for
   a serial GPS unit.  A simple two-transistor duplexor circuit (a 
   [[Hardware Serial Port|HSP]] or HSP) could be built
