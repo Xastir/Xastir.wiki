@@ -1,5 +1,7 @@
 # Operating Xastir
 
+## Menus
+
 The top bar of the Xastir window contains a set of menus, some check
 boxes that change what operations are available with the mouse, and
 some buttons for zooming and panning the map.
@@ -21,3 +23,8 @@ in handy.
 * [[Message|Message-Menu]]
 * [[Interface|Interface-Menu]]
 * [[Help|Help-Menu]]
+
+## Working in the map window
+
+Coming soon
+
