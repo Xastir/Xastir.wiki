@@ -64,6 +64,9 @@ libraries.
 
 ## Install all system packages required and any optional packages 
 
+Look [[here|System-Specific-Install-Notes]] for any special notes that
+pertain to your operating system.
+
 <details>
 <summary>On system-specific build instructions</summary>
 
@@ -74,8 +77,8 @@ system in one fell swoop, so you would do well to look at those notes
 before proceeding with the rest of this section.**
 
 However, that web site is often down and those instructions are
-frequently unavailable.  Let's get some of them reproduced here on
-Github.
+frequently unavailable.  We're working on getting a concise set of
+system-specific instructions written on the GitHub wiki.
 </details>
 
 ### Absolutely mandatory packages ###

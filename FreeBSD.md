@@ -1,0 +1,27 @@
+# Installing dependent libraries on FreeBSD
+
+Use the "pkg install" command to install packages that Xastir needs.
+
+This command will install everything needed for a full build.
+
+```
+sudo pkg install -y devel/autoconf devel/automake print/freetype2 graphics/jasper graphics/jbigkit graphics/lcms2 graphics/png devel/shapelib graphics/tiff graphics/webp graphics/libwmf devel/pcre2 graphics/libjxl graphics/libjxl graphics/GraphicsMagick graphics/libgeotiff ftp/curl databases/db18 lang/gcc13 x11-toolkits/open-motif audio/festival devel/libcjson
+```
+
+You must use `gcc13` to compile Xastir with GraphicsMagick, as you
+cannot link GraphicsMagick using the default Clang compiler.
+
+You must tell Xastir's configure to look in /usr/local/lib and
+/usr/local/include/db18 for Berkeley libraries and headers.
+
+This configure line should do the trick:
+```
+/path/to//Xastir/configure --with-bdb-incdir=/usr/local/include/db18 --with-bdb-libdir=/usr/local/lib CFLAGS="-O2 -g" CC=gcc13 CXX=g++13
+```
+
+where "/path/to" is the path to wherever you actually unpacked the
+Xastir source code.
+
+The remaining steps of building Xastir are exactly as provided in
+[[Installing Xastir|Installing-Xastir]].
+

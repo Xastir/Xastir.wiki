@@ -1,0 +1,22 @@
+# Installing dependent libraries on Ubuntu
+
+To install packages on Ubuntu you use "apt install".
+
+The following command should be sufficient to install all packages
+needed for a complete build of Xastir on Ubuntu systems.  Note that it
+also loads some packages of X fonts that are expected by Xastir but
+not part of a normal Ubuntu install.
+
+```
+sudo apt install build-essential graphicsmagick libgraphicsmagick1-dev libmotif-dev libcurl4-openssl-dev libpcre3-dev libdb-dev shapelib libshp-dev libxpm-dev libproj-dev festival festival-dev libgeotiff-dev gpsman gpsmanshp libcjson1 libcjson-dev xfonts-100dpi xfonts-75dpi
+```
+
+Ubuntu's libgeotiff package places the headers in a place that
+Xastir's configure won't find them.  So you need to give it a hint.
+
+```
+/path/to/Xastir/configure CPPFLAGS="-I/usr/include/geotiff"
+```
+
+The remaining steps of building Xastir are exactly as provided in
+[[Installing Xastir|Installing-Xastir]].
