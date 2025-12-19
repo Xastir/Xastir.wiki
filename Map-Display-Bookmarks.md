@@ -1,6 +1,6 @@
 # The Map Display Bookmarks dialog
 
-![Map Display Bookmarks](Map_Display_Bookmarks.png)
+![Map Display Bookmarks](Images/Map_Display_Bookmarks.png)
 
 This dialog box allows you to save map locations and zoom levels as
 "bookmarks" to which you can return easily.
