@@ -7,7 +7,7 @@
 * Locate Map Feature: an old function that depends on old-format GNIS
   data files from the USGS.  These are no longer available, so this
   function is only of historical interest.
-* Search Location: Use the online Nominatim server to look up
+* [[Search Location|Search-Location]]: Use the online Nominatim server to look up
   addresses or other places of interest
 * Coordinate Calculator: A tool for converting between coordinates in various
   systems.
