@@ -34,7 +34,7 @@ from here! **
   and use it to populate its weather database for your station with
   this interface type.
 * **Serial TNC w/GPS on AUX port**:  Some TNCs (such as the Kantronix
-  KPC3+, or the Kenwood APRS-enabled radios like the D700 and D710
+  KPC3+, or the Kenwood APRS-enabled radios like the D700 and D710)
   have two serial ports, one for connecting to a PC and another
   for connecting to a GPS.  This interface type is for those sorts of
   TNCs.
