@@ -79,14 +79,14 @@ Note that the menus have a dashed line near the top.  If you
 click on that dashed line it acts like a cut-line for the menu and
 detaches that menu from the main menu.  You can then move that menu
 off to another area of your screen.  You might try that with the
-File->Configure menu at this time.
+[[File->Configure|Configure-Xastir]] menu at this time.
 </details>
 
-* Go to File->Configure->Station and set your callsign.  Set up
+* Go to [[File->Configure->Station|Configure-Station]] and set your callsign.  Set up
 other parameters/comment fields on this dialog that may need
 setting.
 
-* Go to File->Configure->Defaults and set parameters there.
+* Go to [[File->Configure->Defaults|Configure-Defaults]] and set parameters there.
 
 You have the main parameters set now.  Next is to enable some
 interfaces so that you can see some packets come across.  Easiest
@@ -101,7 +101,7 @@ Pass-code number.  Save that number as you'll need it for each
 Interface dialog where you might need to authenticate your callsign.
 Of course you can always run callpass again if you forget it!
 
-* Go to Interface->Interface Control menu to open the Interface
+* Go to [[Interface->Interface Control|Interface-Control]] menu to open the Interface
 Control dialog, then click on "Add", which will pop up a dialog box
 for chosing the interface type.
    *  Click "Internet Server".  Another dialog will come up that
@@ -133,7 +133,7 @@ that one Tom!).  For additional filter settings check out:
  https://www.aprs-is.net/javAPRSSrvr/javAPRSFilter.aspx
 
 
-* Start that interface from the Interface->Interface Control dialog if
+* Start that interface from the [[Interface->Interface Control|Interface-Control]] dialog if
 it's not started already, by selecting the interface and clicking the
 Start button.  You'll see icons in the lower right
 toggling and see callsigns in the lower left status box if packets
