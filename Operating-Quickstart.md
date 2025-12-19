@@ -71,6 +71,9 @@ map options available immediately in the map chooser.  I recommend
 `Online/OSM_tiled_mapnik.geo`.  This is a much more detailed,
 world-wide map that will serve well for most use cases.
 
+You will find your options for maps in the [[Map
+Chooser|Map-Chooser]].
+
 ### Configuring Xastir:
 
 <details>
