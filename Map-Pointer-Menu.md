@@ -1,6 +1,6 @@
 # Right-click context menu (Map Pointer Menu)
 
-![Map Pointer Menu](Map_Pointer_Menu.png)
+![Map Pointer Menu](Images/Map_Pointer_Menu.png)
 
 Right clicking on the map window or selecting "Map Pointer Menu" from
 the Map menu brings up a small context menu.
