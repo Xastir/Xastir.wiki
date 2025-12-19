@@ -6,7 +6,7 @@ connections.
 
 ## Enabling the server ports
 The server port is configured using the "Enable Server Ports" option
-available on the Interface Menu.
+available on the [[Interface Menu|Interface-Menu]].
 
 This menu option enables and disables TCP and UDP listening sockets at
 port 2023.
