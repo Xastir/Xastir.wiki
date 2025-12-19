@@ -26,5 +26,9 @@ in handy.
 
 ## Working in the map window
 
-Coming soon
+If you right click in the map window, you will get a [[Map Pointer
+Menu|Map-Pointer-Menu]] that allows you to manipulate the map zoom
+level, query station information, and other operations.
+
+More to come. Eventually.
 
