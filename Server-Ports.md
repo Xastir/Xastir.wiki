@@ -9,19 +9,21 @@ The server port is configured using the "Enable Server Ports" option
 available on the Interface Menu.
 
 This menu option enables and disables TCP and UDP listening sockets at
-port 2023.  You may connect other APRS clients to the TCP port
-in order to send/receive APRS data.  The TCP port behaves just like an
-APRS internet server and feeds data to connected clients in the same
-format.
+port 2023.
 
 ## Connecting clients
 
-Once they authenticate, they'll be able to send data to
+You may connect other APRS clients to the TCP port in order to
+send/receive APRS data.  The TCP port behaves just like an APRS
+internet server and feeds data to connected clients in the same
+format.
+
+Once they authenticate, clients are able to send data to
 Xastir.  Authentication uses the same creditial that is used by APRS
 internet servers (you can produce this credential with the "callpass"
 program).
 
-Without authentication, they'll be able to receive every bit
+Without authentication, clients are able to receive every bit
 of TNC and Internet data that Xastir receives but Xastir won't accept
 any of their data.
 
@@ -33,7 +35,7 @@ from the TCP port cannot be made to go out to RF.
 
 <details>
 <summary>What clients send to the server ports to authenticate</summary>
-To authentcate, the client must send a string like this one to the
+To authenticate, the client must send a string like this one to the
 server port:
 
 ```
