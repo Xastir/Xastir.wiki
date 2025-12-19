@@ -4,12 +4,17 @@ Xastir's default Server Port for communicating with other processes
 over the network is Port 2023. Xastir listens for both TCP and UDP
 connections.
 
+## Enabling the server ports
 The server port is configured using the "Enable Server Ports" option
 available on the Interface Menu.
 
 This menu option enables and disables TCP and UDP listening sockets at
 port 2023.  You may connect other APRS clients to the TCP port
-in order to send/receive APRS data.
+in order to send/receive APRS data.  The TCP port behaves just like an
+APRS internet server and feeds data to connected clients in the same
+format.
+
+## Connecting clients
 
 Once they authenticate, they'll be able to send data to
 Xastir.  Authentication uses the same creditial that is used by APRS
@@ -17,7 +22,8 @@ internet servers (you can produce this credential with the "callpass"
 program).
 
 Without authentication, they'll be able to receive every bit
-of TNC and Internet data that Xastir receives.
+of TNC and Internet data that Xastir receives but Xastir won't accept
+any of their data.
 
 Note that ANY user with the proper credentials can come in on the TCP
 or UDP ports if they are enabled, so if you enable these ports you
@@ -35,10 +41,14 @@ server port:
 ```
 </details>
 
+## Normal APRS clients that understand internet servers
+
 Connect another APRS client to that port just as if it were an
 ordinary APRS internet server and it should authenticate and be able
 to send to any server that Xastir is connected to, as well as receive
 packets from all ports/servers Xastir is hooked to.
+
+## Injecting data into Xastir's APRS stream
 
 You should also have a binary called `xastir_udp_client` which can
 send packets into the UDP listening port.  Invoke it like this:
@@ -75,3 +85,18 @@ the remote xastir server by using the -identify flag:
 When you install Xastir, a man page for `xastir_udp_client` is also
 installed.  You should be able to run `man xastir_udp_client` to view
 it.
+
+## Example use cases
+
+* You can have one computer with a TNC running Xastir with server
+  ports enabled, then other computers on the same network can connect
+  to Xastir's server port and see the same data.  This is useful in
+  operations such as search and rescue base camps or other public
+  event communication centers.
+
+* You can write scripts that create APRS objects and inject them into
+  Xastir's database by running `xastir_udp_client`.
+
+* You can write programs that generate information you want to put on
+  the map, and those programs can connect to Xastir's server port and
+  inject that information as APRS objects.
