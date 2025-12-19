@@ -1,22 +1,5 @@
 # A Quick-Start guide to using Xastir
 
-Once installed, Xastir can be run simply by typing its name at the
-command line.
-
-The default map you get when starting Xastir for the first time is a
-world map.  Which world map you get depends on how you built Xastir:
-with the bare minimum build you get an ancient, inaccurate line map.
-If you built with shapelib support, you'll get a more detailed and
-more modern world map.  But if you enabled GraphicsMagick and
-curl then there are many online map options available immediately in
-the map chooser.  I recommend `Online/OSM_tiled_mapnik.geo`.
-
-You will now have to get Xastir configured and connected to your TNC
-or an internet APRS server.  This quick-start guide only describes
-setting up a connection to an internet server.  More information may
-be obtained in the [[Interface Control|Interface-Control]] page.
-
-
 * [Starting Xastir](#starting-xastir)
 * [Configuring Xastir](#configuring-xastir)
 * [Various ways to manipulate Xastir](#various-ways-to-manipulate-xastir)
@@ -74,6 +57,19 @@ that download appropriate shapefiles from other countries, and have no
 way of finding them.  Help from the user community would be greatly
 appreciated.
 </details>
+
+### Choosing your basic map
+
+The default map you get when starting Xastir for the first time is a
+world map.  Which world map you get depends on how you built Xastir:
+with the bare minimum build you get an ancient, inaccurate line map.
+If you built with shapelib support, you'll get a more detailed and
+more modern world map.
+
+If you enabled GraphicsMagick and curl then there are many online
+map options available immediately in the map chooser.  I recommend
+`Online/OSM_tiled_mapnik.geo`.  This is a much more detailed,
+world-wide map that will serve well for most use cases.
 
 ### Configuring Xastir:
 
@@ -152,6 +148,11 @@ immediate.
 
 <details>
 <summary>Creating other interfaces</summary>
+* See [[Interface Setup|Interface-Setup]] for guidance on setting up
+additional interfaces of various types.
+
+<details>
+<summary>Old statement about other interfaces</summary>
 * Creating/starting interfaces for other types of devices is
 similar.  If you're wanting to create AX.25 kernel networking ports
 you'll have to refer to the HAM HOWTO documents and perhaps the
@@ -165,6 +166,12 @@ AX.25 Kernel Networking ports.
 Some of the more esoteric types of interfaces may require some
 questions on the Xastir list.  Don't be afraid to ask them as we've
 all been there before.
+
+**This is probably not helpful to have here.  The "HAM HOWTO"
+documents aren't part of our documentation, and we provide no useful
+links to AGWPE.  We can do better **
+
+</details>
 </details>
 
 ### Various ways to manipulate Xastir
