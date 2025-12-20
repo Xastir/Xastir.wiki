@@ -1,4 +1,8 @@
-**THIS FILE IS A WORK IN PROGRESS!**  The Xastir wiki at xastir.org is currently down and this file is being written from scratch.
+**THIS FILE IS A WORK IN PROGRESS!**  The Xastir wiki at xastir.org is
+currently down and this file is being written from scratch.
+
+It is also unfortunately a bit rambling and needs a great deal of
+editing to flow better.  Sorry.  Help if you like.
 
 # The Xastir map window
 
@@ -185,6 +189,22 @@ obtain.
 Please see [[the install document|Installing-Xastir]] for
 documentation of how to add additional map format support to Xastir.
 
+When all optional libraries are configured, Xastir supports many map
+formats.
+
+| File format | Description | required libraries and features |
+| ----------- | ----------- | ------------------ |
+| image files | Any form of image file supported by GraphicsMagick | GraphicsMagick and a .geo file to provide georeferencing |
+| GeoTIFF files | TIFF files with extra georeferencing information tags | libgeotiff |
+| ESRI Shapefiles | Point, line, and polygon GIS data | shapelib, pcre2, and a [[dbfawk|HowTo-DBFAWK]] file to direct how Xastir should draw them |
+| Online WMS servers | Access to standard Web Map Service servers | cURL, GraphicsMagick |
+| APRSDos/WinAPRS maps | 1990s retro maps from the early days of APRS| built in |
+| GNIS data | USGS Geographic Names Information System files | Built in |
+
+
+We should have documentation on how to use each of these types, and
+they should each be their own page, not more text right here.
+
 # Finding useful maps to use in Xastir
 
 APRS is most useful when one is able to view APRS data on a map of
@@ -194,6 +214,9 @@ libraries to provide support for additional map types.  When you run
 Xastir from a terminal window, it will tell you which map types it was
 compiled to support.
 
+We should have a separate page of recommended map sources.  But that
+rapidly becomes dated because nothing lives forever on the web except
+bad links.
 
 ## Online maps available upon installation
 When Xastir is installed, it will provide you with several
