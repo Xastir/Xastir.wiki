@@ -197,8 +197,9 @@ formats.
 | image files | Any form of image file supported by GraphicsMagick | GraphicsMagick and a .geo file to provide georeferencing |
 | GeoTIFF files | TIFF files with extra georeferencing information tags | libgeotiff |
 | ESRI Shapefiles | Point, line, and polygon GIS data | shapelib, pcre2, and a dbfawk file to direct how Xastir should draw them |
-| Online WMS servers | Access to standard Web Map Service servers | cURL, GraphicsMagick |
-| APRSDos/WinAPRS maps | 1990s retro maps from the early days of APRS| built in |
+| Online WMS servers | Access to standard Web Map Service servers | cURL, GraphicsMagick, optionally Berkeley DB for caching of files |
+| Online Open Street Maps servers | Open source maps in tiled images | cURL, GraphicsMagick |
+| APRSDos/WinAPRS maps | Vintage maps from the early days of APRS| built in |
 | GNIS data | USGS Geographic Names Information System files | Built in |
 
 <details>
