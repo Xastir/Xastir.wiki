@@ -21,6 +21,6 @@ data in a binary type as the Radio Shack WX-200 uses. If no binary data is
 found in the stream, Xastir will look for an ASCII type of WX station (like
 Peet Bros.).
 * **Rain gauge correction (Global Setting)**: 
-Now set the Rain Gauge correction factor. Xastir requires that the rain gauge
+Xastir requires that the rain gauge
 report in .01 inch increments. If the unit reports in .1 inch or .1 millimeter
 increments, a correction must be specified to obtain accurate measurements.

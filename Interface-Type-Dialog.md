@@ -29,7 +29,7 @@ from here! **
   have gpsd control it.  gpsd can then share this information with
   other programs, either on the same computer or over a local network.
   Xastir can connect to gpsd with this interface type.
-* **Networked WX**: You can set up a daemon to collect and distribute
+* [[Networked WX|Networked-WX]]: You can set up a daemon to collect and distribute
   weather data over the network.  Xastir can collect that information
   and use it to populate its weather database for your station with
   this interface type.
