@@ -36,3 +36,11 @@ quickstart can be found on [[Simple AX25|Simple-AX25]].
 > In order to use AX.25 networking, Xastir must be running with SUID
 > root privileges.  We noted that in the [[Installing Xastir|Installing-Xastir]]
 > page.
+
+> [!NOTE]
+> Some soundcard TNC software can present itself as a KISS TNC and can
+> be used for AX.25 networking.
+> [Direwolf](https://github.com/wb2osz/direwolf) is one such program.
+> We have direwolf users, but the set of direwolf users and the set of
+> wiki editors are disjoint so specific instructions are left as an
+> exercise for the reader until these sets overlap.

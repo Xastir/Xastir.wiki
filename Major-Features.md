@@ -38,7 +38,8 @@ Linux/Solaris and [direwolf](https://github.com/wb2osz/direwolf).
 * [[The AGWPE packet engine and clones|AGWPE-Interface]] via its
   socket interface. This allows you to use the soundcard interface on
   Windows, or allows you to connect Linux boxes to Windows-connected
-  TNC's, or with Linux software that emulates the AGWPE protocol
+  TNC's, or with Linux software that emulates the AGWPE protocol (such
+  as direwolf).
 * TCP/IP tncs using the Linux socat program (which can create a
   virtual serial port serving the TCP/IP data)
 
