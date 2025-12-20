@@ -204,10 +204,12 @@ formats.
 
 <details>
 <summary>But that's not all</summary>
+
 In fact, most other types of map data can be converted into file types
 Xastir supports with the aid of external programs.  The
-[gdal/ogr](https://gdal.org/) package is an essential tool for map
+[gdal](https://gdal.org/) package is an essential tool for map 
 nerds who want to do that.
+
 </details>
 
 We should have documentation on how to use each of these types, and
