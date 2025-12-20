@@ -206,7 +206,7 @@ the maps directory:
 | Online/OSM_tiled_mapnik.geo | an excellent world-wide street-level map from OpenStreetMap|
 | Online/OSM_tiled_fosm.geo   | world wide map also from Open Streetmap data, provided at a different server |
 | Online/OSM_tiled_cycle.geo | a map meant to provide information about bicycle trails.  But it requires an API key for rendering without a watermark, and at the moment we don't have one. |
-| Online/WMS_USGS_*.geo   | several useful maps from the US Geological Survey, worldwide coverage |
+| Online/nationalmap.gov/WMS_USGS_*.geo   | several useful maps from the US Geological Survey, worldwide coverage |
 | Online/USTigermap.geo    | A good street-level map from the US Census, but of course only helpful if you're in the US|
 | Online/geogratis.gc.ca/  | a directory of National, regional, sub-national, and sub-regional online maps of Canada |
 
