@@ -23,9 +23,9 @@ from here! **
 * [[Serial WX|Serial-WX]]:  A weather station connected to a serial port
 * [[Internet Server|Internet-Server]]:  An APRS-IS server interface (like we set up in the
   [[Operating Quickstart|Operating-Quickstart]])
-* [[AX25 TNC|AX25-Interface]]**:  Applicable only to Linux systems, an AX.25 kernel
+* [[AX25 TNC|AX25-Interface]]:  Applicable only to Linux systems, an AX.25 kernel
   networking interface set up for APRS.
-* [[Networked GPS (via gpsd)|Networked-GPS]]**:  You can connect a GPS to your system and
+* [[Networked GPS (via gpsd)|Networked-GPS]]:  You can connect a GPS to your system and
   have gpsd control it.  gpsd can then share this information with
   other programs, either on the same computer or over a local network.
   Xastir can connect to gpsd with this interface type.
