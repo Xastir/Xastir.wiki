@@ -1,6 +1,7 @@
 # Serial GPS interface
 
-![Serial GPS](Images/Serial-GPS.png)
+![Serial GPS](Images/Serial_GPS.png)
+
 If you have a GPS unit with a serial port and that GPS unit can be set
 to send NMEA sentences to the serial port, you can connect it to
 Xastir with this interface type.
