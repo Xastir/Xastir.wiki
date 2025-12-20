@@ -66,10 +66,13 @@ adapter and use that device name here.
 "aprs" on the kissattach line is the interface I declared in
 /etc/ax25/axports.  It will become the network device name.
 
+<details>
+<summary>What are those kiss parameters</summary>
 These kissparams arguments set a transmit delay of 250ms, a slot time
 of 2 seconds (?), a persistence of 32, a transmit tail of 100ms, and
 half-duplex operation.  These parameters were taken right out of other
 guidance I found on the xastir.org web site.
+</details>
 
 * That's it.  Once kissattach is running, we have an AX.25 network
   device called "aprs" that we can use with AX.25-aware programs like
