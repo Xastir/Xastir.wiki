@@ -26,7 +26,7 @@ stations, and can connect to daemons that provide support for others.
 
 ## We support many different types of TNC hardware and software
 
-[[Supported Interface Types|Interace-Type-Dialog]]
+[[Supported Interface Types|Interface-Type-Dialog]]
 
 * [[AX.25 kernel networking on Linux|AX25-Interface]]
 * [[Serial-port TNCs|Serial-TNC]] such as Kantronics KAM & kpc3, Kenwood TH-D7A/TM-D700A, AEA, TAPR, MFJ, Paccomm, etc.
