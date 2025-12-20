@@ -606,9 +606,12 @@ Xastir will by default have installed itself into /usr/local/bin by
 this process (and its support files will generally have been installed
 into /usr/local/share/xastir).
 
-If you're running on a Linux system and have enabled AX.25 networking,
-you also need to do the following command to give the binary access to
-kernel AX.25 ports:
+
+> [!IMPORTANT]
+> If you're running on a Linux system and have enabled AX.25 networking,
+> you also need to do the following command to give the binary access to
+> kernel AX.25 ports:
+
 ```
 sudo chmod 4755 /usr/local/bin/xastir
 ```

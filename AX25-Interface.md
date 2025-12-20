@@ -31,3 +31,8 @@ quickstart can be found on [[Simple AX25|Simple-AX25]].
   digipeater paths you want your packets to take.  WIDE2-2 is a safe
   thing to use, only change it if you know what you're doing.  Don't
   spam APRS by using very wide paths.
+
+> [!Note]
+> In order to use AX.25 networking, Xastir must be running with SUID
+> root privileges.  We noted that in the [[Installing Xastir|Installing-Xastir]]
+> page.
