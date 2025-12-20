@@ -5,6 +5,12 @@ uses AX.25 to share a TNC across his home network from a Raspberry Pi
 with a KISS TNC attached via a USB/Serial adapter.  As of 19 Dec 2025
 this is working perfectly for me.
 
+> [!Note]
+> AX.25 kernel networking makes use of a KISS TNC.  It doesn't work with
+> converse mode TNCs.  Put your TNC in KISS mode and leave it there
+> when using this sort of interface!
+
+
 <details>
 <summary>A lot of documentation out there is ancient</summary>
 
