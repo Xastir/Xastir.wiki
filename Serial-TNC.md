@@ -49,7 +49,7 @@ ports.
   whatever state it was put in for APRS operation.
 
   Assuming we already have a TNC startup file for your TNC model,
-  it'll be called "tnc-startup.<something>" in the Xastir config
+  it'll be called "tnc-startup.\<something\>" in the Xastir config
   directory (/usr/local/share/xastir/config or
   /usr/share/xastir/config).  Put this file name in the TNC Setup
   Filename box.
