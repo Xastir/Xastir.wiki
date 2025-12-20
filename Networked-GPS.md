@@ -1,5 +1,6 @@
 # Networked GPS interface
 
+![Networked GPS](Images/Networked_GPS.png)
 If you've got GPSD installed and have set it up to communicate with a
 GPS unit, you can get Xastir to use that to get GPS data.
 
