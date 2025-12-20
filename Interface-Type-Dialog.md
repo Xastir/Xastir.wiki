@@ -33,7 +33,7 @@ from here! **
   weather data over the network.  Xastir can collect that information
   and use it to populate its weather database for your station with
   this interface type.
-* **Serial TNC w/GPS on AUX port**:  Some TNCs (such as the Kantronics
+* [[Serial TNC w/GPS on AUX port|Serial-TNC-Aux]]:  Some TNCs (such as the Kantronics
   KPC3+, or the Kenwood APRS-enabled radios like the D700 and D710)
   have two serial ports, one for connecting to a PC and another
   for connecting to a GPS.  This interface type is for those sorts of
