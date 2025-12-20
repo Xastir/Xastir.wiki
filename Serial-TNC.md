@@ -3,9 +3,10 @@
 This interface type is for standard converse-mode TNCs on serial
 ports.
 
-A common mistake is to try to use this interface type to attach a
-serial KISS TNC to Xastir.  The interface types are different.  If you
-have a serial KISS TNC you're on the wrong page.
+> [!IMPORTANT]
+> A common mistake is to try to use this interface type to attach a
+> serial KISS TNC to Xastir.  The interface types are different.  If you
+> have a serial KISS TNC you're on the wrong page.
 
 ![Serial TNC](Images/Serial_TNC.png)
 
