@@ -1,4 +1,11 @@
-# Installing dependent libraries on Ubuntu
+# Installing Xastir on Ubuntu
+
+## There is an Xastir package in the package manager
+
+But at least for the Ubuntu LTS version 24.04 it's very old, version 2.2.0.
+You are better of building from source.
+
+## Getting dependent libraries
 
 To install packages on Ubuntu you use "apt install".
 
@@ -11,12 +18,16 @@ not part of a normal Ubuntu install.
 sudo apt install build-essential graphicsmagick libgraphicsmagick1-dev libmotif-dev libcurl4-openssl-dev libpcre3-dev libdb-dev shapelib libshp-dev libxpm-dev libproj-dev festival festival-dev libgeotiff-dev gpsman gpsmanshp libcjson1 libcjson-dev xfonts-100dpi xfonts-75dpi
 ```
 
+## Configure requires an extra argument
+
 Ubuntu's libgeotiff package places the headers in a place that
 Xastir's configure won't find them.  So you need to give it a hint.
 
 ```
 /path/to/Xastir/configure CPPFLAGS="-I/usr/include/geotiff"
 ```
+
+## Everything else is per the general building guidance
 
 The remaining steps of building Xastir are exactly as provided in
 [[Installing Xastir|Installing-Xastir]].
