@@ -32,7 +32,7 @@ quickstart can be found on [[Simple AX25|Simple-AX25]].
   thing to use, only change it if you know what you're doing.  Don't
   spam APRS by using very wide paths.
 
-> [!Note]
+> [!IMPORTANT]
 > In order to use AX.25 networking, Xastir must be running with SUID
 > root privileges.  We noted that in the [[Installing Xastir|Installing-Xastir]]
 > page.
