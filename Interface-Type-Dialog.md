@@ -38,8 +38,8 @@ from here! **
   have two serial ports, one for connecting to a PC and another
   for connecting to a GPS.  This interface type is for those sorts of
   TNCs.
-* **Serial KISS TNC**:  A serial TNC that has been set to (or only has)
-  KISS mode ("Keep It Simple Stupid").
+* [[Serial KISS TNC|Serial-KISS-TNC]]:  A serial TNC that has been set to (or only has)
+  KISS mode.
 * **Networked Database (Not Implemented Yet)** but for some reason still
   available for selection.  Don't.
 * **Networked AGWPE**:  For connecting to daemons that implement the AGW
