@@ -19,10 +19,13 @@ stations, and can connect to daemons that provide support for others.
 * Qualimetrics Q-Net
 * Networked Radio Shack/Huger/Oregon Scientific weather stations using  [wx200d daemon](http://wx200d.sourceforge.net). WX-200/WM-918/WMR-918/WMR-968.
 * Networked Dallas/AAG/Texas Weather Instruments One-Wire weather stations using One-Wire Weather (OWW) daemon or other WX program with a port that supplies Arne Henriksen format weather strings.
-* Davis weather stations, including Vantage Pro, via mysql and the [Meteo daemon](http://meteo.othello.ch/).
-* LaCrosse weather stations, via mysql and the [Open2300 daemon](http://www.lavrsen.dk/twiki/bin/view/Open2300).
-* WeeWx's wxnow.txt format via a daemon using the wxnowsrv.pl script
-  included with Xastir
+* Davis weather stations, including Vantage Pro, via mysql and the
+  [Meteo daemon](http://meteo.othello.ch/), through a small daemon in
+  the [[Davis]] directory of Xastir's source code.
+* LaCrosse weather stations, via mysql and the [Open2300 package](http://www.lavrsen.dk/twiki/bin/view/Open2300) using a
+  small daemon in the [[LaCrosse]] directory of Xastir's source code.
+* [WeeWx](https://weewx.com/)'s wxnow.txt format via a daemon using
+  the [[wxnowsrv.pl]] script included with Xastir
 
 ## We support many different types of TNC hardware and software
 
