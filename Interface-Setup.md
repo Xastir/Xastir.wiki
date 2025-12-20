@@ -5,7 +5,7 @@ dialog.
 
 # Interface types
 
-* there are some.  You choose them through the [[Interface Control|Interface-Control]]
-  dialog and they're listed in the [[Interface Type Dialog|Interface-Type-Dialog]]
-* they should be documented
-* do that
+The various types of interfaces you can add are listed in the
+[[Interface Type Dialog|Interface-Type-Dialog]].  Some basic
+documentation of those types is on that page.
+
