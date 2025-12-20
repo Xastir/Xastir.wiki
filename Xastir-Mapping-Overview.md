@@ -201,6 +201,13 @@ formats.
 | APRSDos/WinAPRS maps | 1990s retro maps from the early days of APRS| built in |
 | GNIS data | USGS Geographic Names Information System files | Built in |
 
+<details>
+<summary>But that's not all</summary>
+In fact, most other types of map data can be converted into file types
+Xastir supports with the aid of external programs.  The
+[gdal/ogr](https://gdal.org/) package is an essential tool for map
+nerds who want to do that.
+</details>
 
 We should have documentation on how to use each of these types, and
 they should each be their own page, not more text right here.
