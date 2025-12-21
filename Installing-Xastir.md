@@ -85,8 +85,8 @@ system-specific instructions written on the GitHub wiki.
 
 The packages you absolutely must have in order to build Xastir are:
 
-* autoconf
-* automake
+* autoconf (version 2.60 or later)
+* automake (version 1.16 or later)
 * gcc and all of its development headers
 * glibc and its development headers
 * openmotif and its development headers
