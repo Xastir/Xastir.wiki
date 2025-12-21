@@ -2,7 +2,8 @@
 
 ## There is an Xastir port in the Xastir ports system
 
-But it's version 2.2.2 and is by now fairly old
+But it's version 2.2.0 from 2023, and is lacking a port maintainer.
+You are much better off just building from source.
 
 ## Installing dependent libraries
 
