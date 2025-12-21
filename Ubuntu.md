@@ -3,7 +3,7 @@
 ## There is an Xastir package in the package manager
 
 But at least for the Ubuntu LTS version 24.04 it's very old, version 2.2.0.
-You are better of building from source.
+You are better off building from source.
 
 ## Getting dependent libraries
 
