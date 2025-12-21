@@ -16,9 +16,9 @@ sudo pkg install -y devel/autoconf devel/automake print/freetype2 graphics/jaspe
 
 ## Configure needs some extra help
 
-You must use `gcc13` to compile Xastir with GraphicsMagick, as you
+You must use `gcc` to compile Xastir with GraphicsMagick, as you
 cannot link GraphicsMagick using the default Clang compiler.  You must
-specify this by adding a CC and CXX setting to configure.
+specify this by adding a CC setting to configure.  At the time I'm writing this the latest version of gcc is version 13, so I'm using `gcc13`.
 
 You must tell Xastir's configure to look in /usr/local/lib and
 /usr/local/include/db18 for Berkeley libraries and headers.  Use the
@@ -26,7 +26,7 @@ You must tell Xastir's configure to look in /usr/local/lib and
 
 This configure line should do the trick:
 ```
-/path/to/Xastir/configure --with-bdb-incdir=/usr/local/include/db18 --with-bdb-libdir=/usr/local/lib CFLAGS="-O2 -g" CC=gcc13 CXX=g++13
+/path/to/Xastir/configure --with-bdb-incdir=/usr/local/include/db18 --with-bdb-libdir=/usr/local/lib CFLAGS="-O2 -g" CC=gcc13
 ```
 
 where "/path/to" is the path to wherever you actually unpacked the
