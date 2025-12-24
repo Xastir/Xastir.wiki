@@ -46,6 +46,21 @@ Linux/Solaris and [direwolf](https://github.com/wb2osz/direwolf).
 * TCP/IP tncs using the Linux socat program (which can create a
   virtual serial port serving the TCP/IP data)
 
+## Weather Alerts
+
+If your country has an agency that produces [[weather alerts|Weather-Alerts]
+and those
+alerts are fed into the APRS Internet Service somehow, and your
+country's agency produces [[shapefiles|ESRI-Shapefile]] data that
+corresponds to the alert areas, then Xastir can highlight regions
+under alert with colors and stippling that indicate the severity and
+type of alert.
+
+The United States National Weather Service provides such shapefiles,
+and alerts for the United States are fed into the APRS-IS, so this
+feature definitely works in the U.S.   Other countries used to do more
+of this but at the moment we don't have scripts to obtain that data.
+
 ## We support many map formats
 
 Documentation for all of this is still in the works on this wiki, but

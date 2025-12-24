@@ -21,6 +21,8 @@ Using Weather Alerts requires that your build of Xastir have [[shapelib|ESRI-Sha
 support, which in turn requires pcre2 (required by
 [[dbfawk|HowTo:-DBFAWK]]).
 
+The get-NWSdata script requires the wget program so it can fetch the
+shapefiles.
 
 > [!TIP]
 > The National Weather Service periodically issues new sets of

@@ -38,7 +38,8 @@
   you to turn off that feature so you can get the fill colors out of
   the way.  **For most use you want this check box selected**.
 * Enable weather alerts: If you have the appropriate shape files
-  installed and are connected to an interface that has weather alert
+  installed and are connected to an interface that has
+  [[weather alert|Weather-Alerts]]
   data, allow Xastir to highlight the area affected by the weather
   alert.  You might want to turn this off if your map gets cluttered,
   but otherwise it's best to leave it enabled.
