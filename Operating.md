@@ -42,30 +42,16 @@ the map zoom level, query station information, and other operations.
 
 More to come. Eventually.
 
+## Enabling Weather Alerts
+
+See [[Weather Alerts|Weather-Alerts]] for more detail.
+
 ## Miscellaneous notes
 
 This is a random collection of operating notes copied from the
 INSTALL.md file of Xastir.  They might need to be moved elsewhere, but
 here is better than in installation notes.
 
-<details>
-<summary>Enabling Weather Alerts</summary>
-
-You must have Shapelib compiled into Xastir, which also requires the
-PCRE2 library and its development headers to be installed.  Install
-NOAA shapefile maps as specified in README.MAPS.  These files must be
-installed into the /usr/local/share/xastir/Counties/ directory.  You
-may use this script to download/install them for you:
-
-    "/usr/local/share/xastir/scripts/get-NWSdata"
-
-which must be run as the root user, and requires "wget" to work.
-
-A neat trick:  You can copy some of these maps into the
-/usr/local/share/xastir/maps directory somewhere (a new subdirectory
-under there is always fine), then you can select some of these maps
-as regular Xastir maps as well.
-</details>
 
 <details>
 <summary>Enabling FCC/RAC Callsign Lookup</summary>

@@ -42,7 +42,7 @@ callsign on that dialog and press the OK button.
 <summary>Enabling weather alert shape highlighting in the United States</summary>
 If you've configured in ShapeLib capability, you'll need to run
 /usr/local/share/xastir/scripts/get-NWSdata as the root user in order
-to get the NOAA data files you'll need for the weather alerts.  The
+to get the NOAA data files you'll need for the [[weather alerts|Weather-Alerts]].  The
 script requires "wget" in order to work.  Run this script periodically
 (once every six months perhaps?) to keep your weather alert maps
 up-to-date.  If you're not in the U.S. or one of it's possessions then

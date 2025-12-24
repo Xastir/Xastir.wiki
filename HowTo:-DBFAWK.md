@@ -1,9 +1,9 @@
 # As much about dbfawk as you are likely to get anywhere else
 
 DBFAWK is a powerful feature of Xastir that allows the user to specify
-the display properties of a shape file on a file-by-file or
-type-by-type basis.  I found, though, that I needed to write down a
-procedure for producing new DBFAWK configuration files. 
+the display properties of an [[ESRI Shapefile|ESRI-Shapefile]] on a
+file-by-file or type-by-type basis.  I found, though, that I needed to
+write down a procedure for producing new DBFAWK configuration files.
 
 This wiki page has ended up being pretty much the only documentation there is about dbfawk.  If you can't find the answer to your question here, please open an issue report on github at https://github.com/Xastir/Xastir/issues.
 

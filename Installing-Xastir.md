@@ -130,7 +130,7 @@ these packages for which both are available.
 | libXpm | Enables creation of map snapshots for display and printing |
 | GraphicsMagick |Enables access to many formats of map images|
 | curl  |Enables access to the web to download maps or other data|
-| shapelib |Enables display of vector maps in ESRI shapefile format|
+| shapelib |Enables display of vector maps in [[ESRI Shapefile]] format (requires pcre2 as well)|
 | pcre2 | Enables control of how shapefile maps are displayed|
 | libgeotiff | Enables display of raster maps in Geotiff format|
 | ax25-apps, ax25-doc, ax25-tools, libax25 | Enables Linux kernel mode AX.25 for sharing/access of KISS TNC devices|
