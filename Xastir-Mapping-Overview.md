@@ -170,8 +170,8 @@ done in the [[Map Properties|Map-Properties]] dialog.
 ## Built in map types
 
 The maps Xastir can read without having any additional libraries linked in are:
- - USGS "GNIS" point data
- - USGS "Populated Place" point data (using pre-2009 format GNIS files)
+ - USGS "[[GNIS]]" point data
+ - USGS "Populated Place" point data (using pre-2009 format [[GNIS]] files)
  - APRSDOS and WinAPRS ".map" format
 
 Unfortunately, most of these built-in maps make use of files in
@@ -200,7 +200,7 @@ formats.
 | Online WMS servers | Access to standard Web Map Service servers | cURL, GraphicsMagick, optionally Berkeley DB for caching of files |
 | Online Open Street Maps servers | Open source maps in tiled images | cURL, GraphicsMagick |
 | APRSDos/WinAPRS maps | Vintage maps from the early days of APRS| built in |
-| GNIS data | USGS Geographic Names Information System files | Built in |
+| [[GNIS]] data | USGS Geographic Names Information System files | Built in |
 
 <details>
 <summary>But that's not all</summary>
