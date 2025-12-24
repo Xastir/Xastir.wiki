@@ -170,8 +170,8 @@ done in the [[Map Properties|Map-Properties]] dialog.
 ## Built in map types
 
 The maps Xastir can read without having any additional libraries linked in are:
- - USGS "GNIS" point data (old format files)
- - USGS "Populated Place" point data (again, only the old format files)
+ - USGS "GNIS" point data
+ - USGS "Populated Place" point data (using pre-2009 format GNIS files)
  - APRSDOS and WinAPRS ".map" format
 
 Unfortunately, most of these built-in maps make use of files in
