@@ -31,8 +31,8 @@ Shapefiles may also be used in Xastir for general purpose map import.
 
 When selected from the [[Map Chooser|Map-Chooser]], shapefiles are
 drawn in the map window in alphabetical order as they appear in the
-chooser.  By setting a map layer in the [[Map
-Properties|Map-Properties]] dialog, one can refine the order in which
+chooser.  By setting a map layer in the [[Map Properties|Map-Properties]]
+dialog, one can refine the order in which
 shapefiles are drawn; maps with lower layer numbers are drawn before
 maps with higher layer numbers.  Maps with equal layer numbers are
 drawn in alphabetical order.
