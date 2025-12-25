@@ -48,9 +48,9 @@ Linux/Solaris and [direwolf](https://github.com/wb2osz/direwolf).
 
 ## Weather Alerts
 
-If your country has an agency that produces [[weather alerts|Weather-Alerts]
-and those
-alerts are fed into the APRS Internet Service somehow, and your
+If your country has an agency that produces
+[[weather alerts|Weather-Alerts]]
+and those alerts are fed into the APRS Internet Service somehow, and your
 country's agency produces [[shapefiles|ESRI-Shapefile]] data that
 corresponds to the alert areas, then Xastir can highlight regions
 under alert with colors and stippling that indicate the severity and
