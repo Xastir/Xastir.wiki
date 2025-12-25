@@ -22,6 +22,8 @@ All of this information gets transmitted with your station packets.
   available icons.  Choose the one you like and the "Group/Overlay"
   and "Symbol" text boxes will be filled in.
 
+![Select Symbol](Images/Symbol_Select.png)
+
   Icons from the "secondary symbol table" allow you to specify an
   overlay character.  After you select the icon, it will put a "\" into
   the "Group/Overlay" box.  You can replace this backslash with an
