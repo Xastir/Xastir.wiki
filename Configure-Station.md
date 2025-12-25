@@ -25,7 +25,7 @@ All of this information gets transmitted with your station packets.
 ![Select Symbol](Images/Symbol_Select.png)
 
   Icons from the "secondary symbol table" allow you to specify an
-  overlay character.  After you select the icon, it will put a "\" into
+  overlay character.  After you select the icon, it will put a "\\" into
   the "Group/Overlay" box.  You can replace this backslash with an
   upper case letter or a single digit.  The resulting icon will have
   the letter or digit drawn on top of it on APRS displays.  _Only
