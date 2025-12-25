@@ -36,7 +36,7 @@ stations, and can connect to daemons that provide support for others.
 * [[Support for HSP adapters is built-in|Serial-TNC-HSP]]. An HSP adapter lets you connect TNC and GPS to the same serial port.
 * Pico-Mode for TNC's with GPS port built-in such as Kantronics KPC-3+
 and Paccomm dual-port PicoPacket.
-* [[Serial KISS TNCs|Serial-KISS]. Also Soundmodem in KISS mode on
+* [[Serial KISS TNCs|Serial-KISS]]. Also Soundmodem in KISS mode on
 Linux/Solaris and [direwolf](https://github.com/wb2osz/direwolf).
 * [[The AGWPE packet engine and clones|AGWPE-Interface]] via its
   socket interface. This allows you to use the soundcard interface on
