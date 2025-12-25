@@ -106,7 +106,7 @@ Of course you can always run callpass again if you forget it!
 * Go to [[Interface->Interface Control|Interface-Control]] menu to open the Interface
 Control dialog, then click on "Add", which will pop up a dialog box
 for chosing the interface type.
-   *  Click "Internet Server".  Another dialog will come up that
+   *  Click "[[Internet Server|Internet-Server]]".  Another dialog will come up that
    allows you to enter the Host, and the Port.
    * Enter your Pass-code number here.  You may choose "Activate on
 Startup?" and the "Reconnect on NET failure?"  options on this box,
