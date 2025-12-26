@@ -1,5 +1,12 @@
 # Installing Xastir on Ubuntu
 
+These are the system-specific installation instructions for Ubuntu
+24.04 LTS.  They are probably valid for other releases of Ubuntu, and
+are very likely close for other Debian variants (including Raspbian).
+
+As we get more user input on the accuracy of that statement, we'll
+update.
+
 ## There is an Xastir package in the package manager
 
 But at least for the Ubuntu LTS version 24.04 it's very old, version 2.2.0.

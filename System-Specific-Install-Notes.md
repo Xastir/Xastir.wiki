@@ -18,6 +18,6 @@ This page will not document the entire process of installation of
 Xastir on your system, but we will provide guidance for how to install
 the dependent libraries.
 
-* [[Ubuntu]]
+* [[Ubuntu and other Debian variants|Ubuntu]]
 * [[FreeBSD]]
 * [[Macs with Homebrew|Mac-Homebrew]]
