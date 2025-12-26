@@ -24,6 +24,7 @@ support, which in turn requires pcre2 (required by
 The get-NWSdata script requires the wget program so it can fetch the
 shapefiles.
 
+
 > [!TIP]
 > The National Weather Service periodically issues new sets of
 > shapefiles.  get-NWSdata is updated when the Xastir developers
@@ -39,6 +40,14 @@ shapefiles.
 > long time before we *issue* a new release).  Building Xastir from
 > source from our git repository is the only way to be sure you've got
 > the latest.
+
+> [!NOTE]
+>
+> The get-NWSdata script will download all the files Xastir knows how
+> to use.  But if you want to look for yourself for those files, they
+> are downloadable from http://www.weather.gov/gis/AWIPSShapefiles,
+> which also has additional information about them and shows when
+> new files will be coming out.
 
 > [!IMPORTANT]
 > In addition to releasing new shapefiles, the National Weather
