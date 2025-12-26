@@ -10,12 +10,17 @@ You are better off building from source.
 To install packages on Ubuntu you use "apt install".
 
 The following command should be sufficient to install all packages
-needed for a complete build of Xastir on Ubuntu systems.  Note that it
+needed for a complete build of Xastir on Ubuntu systems, plus those
+necessary to set up and use AX.25 networking.  Note that it
 also loads some packages of X fonts that are expected by Xastir but
 not part of a normal Ubuntu install.
 
 ```
-sudo apt install build-essential graphicsmagick libgraphicsmagick1-dev libmotif-dev libcurl4-openssl-dev libpcre3-dev libdb-dev shapelib libshp-dev libxpm-dev libproj-dev festival festival-dev libgeotiff-dev gpsman gpsmanshp libcjson1 libcjson-dev xfonts-100dpi xfonts-75dpi
+sudo apt install build-essential xorg-dev libmotif-dev graphicsmagick
+libgraphicsmagick1-dev  libcurl4-openssl-dev libpcre2-dev libdb-dev
+shapelib libshp-dev libxpm-dev libproj-dev festival festival-dev
+libgeotiff-dev gpsman gpsmanshp libcjson1 libcjson-dev xfonts-100dpi
+xfonts-75dpi libax25-dev ax25-apps ax25-tools git
 ```
 
 ## Configure requires an extra argument
