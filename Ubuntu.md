@@ -16,11 +16,7 @@ also loads some packages of X fonts that are expected by Xastir but
 not part of a normal Ubuntu install.
 
 ```
-sudo apt install build-essential xorg-dev libmotif-dev graphicsmagick
-libgraphicsmagick1-dev  libcurl4-openssl-dev libpcre2-dev libdb-dev
-shapelib libshp-dev libxpm-dev libproj-dev festival festival-dev
-libgeotiff-dev gpsman gpsmanshp libcjson1 libcjson-dev xfonts-100dpi
-xfonts-75dpi libax25-dev ax25-apps ax25-tools git
+sudo apt install build-essential autoconf automake xorg-dev libmotif-dev graphicsmagick libgraphicsmagick1-dev  libcurl4-openssl-dev libpcre2-dev libdb-dev shapelib libshp-dev libxpm-dev libproj-dev festival festival-dev libgeotiff-dev gpsman gpsmanshp libcjson1 libcjson-dev xfonts-100dpi xfonts-75dpi libax25-dev ax25-apps ax25-tools git
 ```
 
 ## Configure requires an extra argument
