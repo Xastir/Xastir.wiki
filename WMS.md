@@ -59,6 +59,29 @@ to use for things like weather radar.
 Xastir will add a bounding box to the URL it sends to the server,
 getting you an image that fits your Xastir window.
 
+<details>
+<summary>You must not use VERSION=1.3.0</summary>
+Xastir's WMS server code was written before the 1.3.0 WMS standard.
+As such, it produces URLs that comply with the older standard and
+**WILL NOT WORK** if you specify "VERSION=1.3.0" in the URL.
+
+You will find many WMS server documentation that tells you to use
+that.  But if you replace it with "VERSION=1.1.1" in your .geo file
+Xastir will be telling the server that it's an older format URL and
+the server should know what to do.
+
+Note that all of our examples do exactly that.
+
+The reason we can't work with the 1.3.0 version is that they've
+changed the way bounding boxes are specified. Xastir is stuffing in a
+bounding box in the old format.
+
+Yes, we do intend to update Xastir's WMS code to deal with this change
+in the standard, but for now, just tell the server to process the URL
+according to the VERSION=1.1.1 standard and all will be well.
+
+</details>
+
 ## Caching
 
 If you have compiled Xastir with Berkeley DB support, maps downloaded
@@ -117,4 +140,14 @@ nice, logical things like "Primary Roads", but then changed that to
 The XML capabilities file will usually have enough information in it
 for you to work out the correspondence between layer names and the
 information you want.
+
+<details>
+<summary>It might be helpful to use VERSION=1.3.0 in GetCapabilities requests</summary>
+While Xastir can't deal with the newer format URLs of version 1.3.0 of
+the WMS standard, you might want to use it when you're using the
+GetCapabilities feature in your web browser.  In my case, using 1.1.1
+causes my browser to download the XML data to a file, whereas 1.3.0
+provides it directly to be viewed in my browser.  Your mileage may
+vary.
+</details>
 
