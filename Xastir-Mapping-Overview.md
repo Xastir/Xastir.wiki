@@ -197,7 +197,7 @@ formats.
 | image files | Any form of image file supported by GraphicsMagick | GraphicsMagick and a .geo file to provide georeferencing |
 | GeoTIFF files | TIFF files with extra georeferencing information tags | libgeotiff |
 | [[ESRI Shapefile]] | Point, line, and polygon GIS data | shapelib, pcre2, and a dbfawk file to direct how Xastir should draw them |
-| Online WMS servers | Access to standard Web Map Service servers | cURL, GraphicsMagick, optionally Berkeley DB for caching of files |
+| Online [[WMS]] servers | Access to standard Web Map Service servers | cURL, GraphicsMagick, optionally Berkeley DB for caching of files |
 | Online Open Street Maps servers | Open source maps in tiled images | cURL, GraphicsMagick |
 | APRSDos/WinAPRS maps | Vintage maps from the early days of APRS| built in |
 | [[GNIS]] data | USGS Geographic Names Information System files | Built in |
@@ -242,6 +242,7 @@ the maps directory:
 | Online/nationalmap.gov/WMS_USGS_*.geo   | several useful maps from the US Geological Survey, worldwide coverage |
 | Online/USTigermap.geo    | A good street-level map from the US Census, but of course only helpful if you're in the US|
 | Online/geogratis.gc.ca/  | a directory of National, regional, sub-national, and sub-regional online maps of Canada |
+| Online/NWS/       | a directory of weather radar overlays (US-specific) |
 
 <details>
 <summary>More on online maps</summary>
@@ -261,6 +262,15 @@ with a version of the Berkeley DB library.  Without the Berkeley DB
 linked in, all non-OSM online map sources require Xastir to download
 the map image every time the map is updated.  With the Berkeley DB
 linked in, Xastir will reuse map images it has already downloaded.
+</details>
+
+<details>
+<summary>Using the NWS radar images</summary>
+The National Weather Service radar image maps are best used by setting
+a high layer number so that they are plotted on top of any other maps
+you've got displayed.  Configure that in the
+[[Map Properties|Map-Properties]] dialog after selecting the map in
+the [[Map Chooser|Map-Chooser]].
 </details>
 
 ### Accessing online map sources other than those we set you up for

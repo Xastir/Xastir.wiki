@@ -1,0 +1,120 @@
+# Using Web Mapping Services (WMS)
+
+Xastir comes with a handful of pre-rolled ".geo" files for accessing
+online [OGC-compliant WMS (Web Mapping Service)
+servers](https://www.ogc.org/standards/wms/).  However, we provide a
+general purpose capability that can be used to access any WMS server
+you have a need for, so long as it supports the GetMap and VERSION=
+keywords, and must support the older version URLS (1.1.1 or 1.0.0).
+
+## Ready-to-use online maps
+
+Xastir installs several files that allow access to WMS servers that we
+found interesting.  Most of these are specific to the United States,
+because that's where we live and work.  Some user-contributed files
+provide coverage in Canada.
+
+
+| Map name | Description |
+| -------- | ----------- |
+| Online/nationalmap.gov/WMS_USGS_*.geo   | several useful maps from the US Geological Survey, worldwide coverage |
+| Online/USTigermap.geo    | A good street-level map from the US Census, but of course only helpful if you're in the US|
+| Online/geogratis.gc.ca/  | a directory of National, regional, sub-national, and sub-regional online maps of Canada |
+| Online/NWS/       | a directory of weather radar overlays (US-specific) |
+
+## Rolling your own
+
+WMS servers follow a standard for the URLs that provide map images,
+and Xastir knows how to fill in the blanks needed.  All you need to do
+is provide the base URL that tells which server to connect to, what
+layers to include in the map, and any other standard-compliant parts
+of the URL that help refine the map you get.  Xastir will fill in the
+required bounding box.
+
+To get Xastir to use your WMS map source, you must create a ".geo"
+file that contains the necessary information, and then must place this
+file in a directory that Xastir searches for maps.
+
+The structure of the file is like this:
+
+```
+WMSSERVER
+
+URL https://tigerweb.geo.census.gov/arcgis/services/TIGERweb/tigerWMS_PhysicalFeatures/MapServer/WMSServer?VERSION=1.1.1&SERVICE=WMS&REQUEST=GetMap&SRS=EPSG:4326&LAYERS=1,2,7,8,10,11,12,13,14,15,17,18,19,20,21,22,23,24&STYLES=&FORMAT=image/png&TRANSPARENT=TRUE
+
+```
+
+That's it: the first line should be "WMSSERVER" and then there has to
+be a URL.  This particular URL specifies a US Census "Tiger" map, a
+large number of layers (roads, railroads, and so forth), that the map
+produced should be a PNG image file, and using the default styles.
+
+You may add additional keywords to the .geo file such as
+"TRANSPARENT=" with a hexadecimal color value following it, to
+indicate to Xastir which color in the image should be considered
+transparent.  Most maps provided by WMS use "0xFFFFFF" as the
+transparent color unless the URL specifies otherwise.  This is useful
+to use for things like weather radar.
+
+Xastir will add a bounding box to the URL it sends to the server,
+getting you an image that fits your Xastir window.
+
+## Caching
+
+If you have compiled Xastir with Berkeley DB support, maps downloaded
+from the server will be cached in your `~/.xastir/map_cache` directory
+so they don't have to be downloaded again every time you come back to
+the same screen position and zoom level.  This provides a functional
+off-line map capability if you've prepopulated your cache for the area
+where you'll be working off-line.
+
+## Auto-refreshing
+
+For maps like NWS radar images, you don't want a static, cached image,
+you want Xastir to download a new image periodically.
+
+To do this, simply add a REFRESH keyword to the .geo file.  The
+keyword is followed by a refresh interval in seconds.  For example,
+our NWS CONUS radar geo file does this:
+
+```
+WMSSERVER
+
+URL https://opengeo.ncep.noaa.gov/geoserver/conus/conus_cref_qcd/ows?service=wms&version=1.1.1&request=GetMap&SRS=EPSG:4326&LAYERS=conus_cref_qcd&STYLE=&FORMAT=image/png&TRANSPARENT=TRUE
+
+TRANSPARENT 0xFFFFFF
+REFRESH 600
+```
+
+This .geo file asks the server for a radar map, tells Xastir that any
+pure white pixel in the image should not be rendered, and to refresh
+the image every ten minutes.
+
+Maps that are auto refreshed are not cached.
+
+
+## Figuring out the layer names
+
+For any WMS request to work, you have to know what the layers are
+called.
+
+Fortunately, WMS servers provide a "GetCapabilities" feature that lets
+you know what layers are available and what they are called.  Simply
+replace "GetMap" and all the stuff that follows it in the WMS URL with
+"GetCapabilities", put that URL into your web browser, and you'll get
+an XML file of information about the server and what it provides.
+
+You'll have to scan this XML file for a "\<Layer\>" element and then
+look for a "\<Name\>" element within it.
+
+This can sometimes be a challenge to figure out, as a lot of WMS
+servers have gone to simply having layers named as numbers, and you
+have to figure out which number corresponds to which layer you
+actually want.  For example, the US Census used to have layers named
+nice, logical things like "Primary Roads", but then changed that to
+"24".
+
+The XML capabilities file will usually have enough information in it
+for you to work out the correspondence between layer names and the
+information you want.
+
