@@ -49,8 +49,36 @@ be a URL.  This particular URL specifies a US Census "Tiger" map, a
 large number of layers (roads, railroads, and so forth), that the map
 produced should be a PNG image file, and using the default styles.
 
-You may add additional keywords to the .geo file such as
-"TRANSPARENT=" with a hexadecimal color value following it, to
+<details>
+<summary>You need to work out all the parts of the URL with the help of the web site that provides the data</summary>
+The URL following the URL keyword in the .geo file must be a complete
+request to the server for a map excpet for specification of the bounding box and
+image size.
+
+Xastir will put those two things in for you, but the rest of it has to
+be ready to go.  You can try out a few requests in your web browser,
+adding a "BBOX=", "HEIGHT=", and "WIDTH=" keywoard to the URL.
+
+HEIGHT and WIDTH are the size of the image produced in pixels.
+
+BBOX in the 1.1.1 format is in the form of decimal degrees, with the
+lower left and upper right corners of the bounding box specified in
+longitude/latitude order, e.g.:
+```
+BBOX=-109.02000,31.36000,-103.00000,37.00000
+```
+
+There must be three digits to the left of the decimal longitudes (pad
+on the left with 0 if necessary) and two for latitudes (again, pad
+with 0 if needed).  There must be no spaces.
+
+Once you have a URL that works to give you a map image in your
+browser, you know what you have to put into the .geo file --- just
+take out the BBOX and height/width specifiers.
+</details>
+
+In addition to the WMSSERVER and URL keywords, may add the additional
+keyword "TRANSPARENT=" with a hexadecimal color value following it, to
 indicate to Xastir which color in the image should be considered
 transparent.  Most maps provided by WMS use "0xFFFFFF" as the
 transparent color unless the URL specifies otherwise.  This is useful
