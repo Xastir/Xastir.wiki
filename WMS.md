@@ -1,8 +1,7 @@
 # Using Web Mapping Services (WMS)
 
 Xastir comes with a handful of pre-rolled ".geo" files for accessing
-online [OGC-compliant WMS (Web Mapping Service)
-servers](https://www.ogc.org/standards/wms/).  However, we provide a
+online [OGC-compliant WMS (Web Mapping Service) servers](https://www.ogc.org/standards/wms/).  However, we provide a
 general purpose capability that can be used to access any WMS server
 you have a need for, so long as it supports the GetMap and VERSION=
 keywords, and must support the older version URLS (1.1.1 or 1.0.0).
@@ -179,3 +178,8 @@ provides it directly to be viewed in my browser.  Your mileage may
 vary.
 </details>
 
+# For more details
+
+See the [OGC WMS standard](https://www.ogc.org/standards/wms/) for
+more details about how to use WMS servers.  All the details about the
+construction of URLs for the WMS API are in there.
