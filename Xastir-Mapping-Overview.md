@@ -316,6 +316,10 @@ documented it, otherwise that documentation is on our TODO list.
    simple format that were commonly used in early APRS clients.  Also
    mostly of historic interest.
 
+Furthermore, converters from other formats to formats we support
+exist, and we document some of them on our
+[[Map Converters|Map-Converters]] page.
+
 ## Using random map images
 
 Xastir can take any image you provide and use it as a map.  This can
