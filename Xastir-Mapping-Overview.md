@@ -298,7 +298,23 @@ directory.  This feature allows you to build a library of useful maps
 specific to your needs.
 
 We will have a page on each map type when this wiki is more developed,
-and will link to those pages here.
+and will link to those pages here.  If you see a link below, we've
+documented it, otherwise that documentation is on our TODO list.
+
+ * [[ESRI Shapefiles|ESRI-Shapefile]]: One of the most commonly
+   available file types for map features, and one well supported in
+   external GIS programs and converters.
+ * Raster images in GeoTIFF format: TIFF format images with
+   georeferencing tags.
+ * Image files with ".geo" file: Any scanned map image can be used as
+   an offline map with appropriate georeferencing information provided
+   in a separate file.
+ * [[GNIS]]:  But older versions were useful
+   point maps and support remains for those old files.  This is mostly
+   of historic interest.
+ * Vintage APRSDOS and WinAPRS maps: Stick-figure maps that were in a
+   simple format that were commonly used in early APRS clients.  Also
+   mostly of historic interest.
 
 ## Using random map images
 
