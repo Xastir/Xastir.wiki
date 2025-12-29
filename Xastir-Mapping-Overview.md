@@ -76,6 +76,37 @@ low-resolution representation of the world, but it is modern.
 
 </details>
 
+## Choosing non-default maps
+
+The basic map you get on first running Xastir is probably not the one
+you'll be using day-to-day.  You can select which map you want to use
+through the [[Map Chooser|Map-Chooser]], found under the Map menu:
+
+<img width="396" height="145" alt="map_chooser" src="https://github.com/user-attachments/assets/9e2a321c-ff21-433b-a15e-23d3669ac073" />
+
+The map chooser lists all the maps it has found in the directory that
+Xastir searches for them.
+
+<img width="508" height="307" alt="map_chooser2" src="https://github.com/user-attachments/assets/11dc83fb-44b5-416c-8abc-c38e7395bc6f" />
+
+### Choosing multiple maps
+
+Xastir allows you to select as many maps as you like in the map
+chooser.  These are all drawn into the map window one after the other.
+Unless you tell Xastir otherwise, the maps are drawn into the window
+in the order they appear in the [[Map Chooser|Map-Chooser]] (which is to say,
+alphabetically by file name including their path under the maps directory).
+
+For maps that are just line maps (such as shapefiles), this is usually
+fine, as the points, lines, or polygons are just drawn right onto the
+screen.
+
+For raster maps (those made from pre-rendered images), selecting more
+than one usually means that only the last one drawn is visible.  These
+maps are best used as "base layers," that is, maps that are drawn
+first and over which line maps are drawn.  Selection of "layers" is
+done in the [[Map Properties|Map-Properties]] dialog.
+
 ## Adding your own maps
 
 You may add maps of any format that Xastir is configured to support by
@@ -133,37 +164,6 @@ the path names.
 
 The maps directory may be organized in any way you choose.  Grouping
 related files in subdirectories is a very good idea.
-
-## Choosing non-default maps
-
-The basic map you get on first running Xastir is probably not the one
-you'll be using day-to-day.  You can select which map you want to use
-through the [[Map Chooser|Map-Chooser]], found under the Map menu:
-
-<img width="396" height="145" alt="map_chooser" src="https://github.com/user-attachments/assets/9e2a321c-ff21-433b-a15e-23d3669ac073" />
-
-The map chooser lists all the maps it has found in the directory that
-Xastir searches for them.
-
-<img width="508" height="307" alt="map_chooser2" src="https://github.com/user-attachments/assets/11dc83fb-44b5-416c-8abc-c38e7395bc6f" />
-
-### Choosing multiple maps
-
-Xastir allows you to select as many maps as you like in the map
-chooser.  These are all drawn into the map window one after the other.
-Unless you tell Xastir otherwise, the maps are drawn into the window
-in the order they appear in the [[Map Chooser|Map-Chooser]] (which is to say,
-alphabetically by file name including their path under the maps directory).
-
-For maps that are just line maps (such as shapefiles), this is usually
-fine, as the points, lines, or polygons are just drawn right onto the
-screen.
-
-For raster maps (those made from pre-rendered images), selecting more
-than one usually means that only the last one drawn is visible.  These
-maps are best used as "base layers," that is, maps that are drawn
-first and over which line maps are drawn.  Selection of "layers" is
-done in the [[Map Properties|Map-Properties]] dialog.
 
 # Supported map types:
 
