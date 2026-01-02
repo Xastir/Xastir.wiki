@@ -16,10 +16,11 @@ all.  Such a GeoTIFF has to be "warped" into a coordinate system
 Xastir can use.  This will distort the map, but make it display
 properly in Xastir.  You will require an external tool for this.
 
-Find the "gdal" package in your system's package management system and
-install the library and any package of applications that go with it
-(on Ubuntu, for example, there's a libgdal package for the library and
-a gdal-bin for the applications that go with it).
+Find the ["gdal" package](https://gdal.org) in your system's package
+management system and install the library and any package of
+applications that go with it (on Ubuntu, for example, there's a
+libgdal package for the library and a gdal-bin for the applications
+that go with it). 
 
 The program "gdalwarp" is the one you need.  It can take a GeoTIFF
 file in one coordinate system and warp it into a different system.  It
@@ -96,6 +97,6 @@ displayed seamlessly.
 Maps with curved neatlines (i.e. those that have been warped from some
 other projection) must be "collar-stripped" with external programs.
 This is not easy, and I don't have time to document it yet.  It will
-involve other GDAL tools.  Google might be your friend here until I
+involve other [GDAL](https://gdal.org) tools.  Google might be your friend here until I
 document this fiddly process.
 
