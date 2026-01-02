@@ -22,10 +22,15 @@ applications that go with it (on Ubuntu, for example, there's a
 libgdal package for the library and a gdal-bin for the applications
 that go with it). 
 
-The program "gdalwarp" is the one you need.  It can take a GeoTIFF
-file in one coordinate system and warp it into a different system.  It
+The program
+["gdalwarp"](https://gdal.org/en/stable/programs/gdalwarp.html#gdalwarp)
+is the one you need.  It can take a georeferenced image
+file in one coordinate system and warp it into a different system and
+even a different file type.  It
 is a complex application that can do a lot of different things, but
-for our purposes we just need it to do something simple.
+for our purposes we just need it to do something simple, taking a
+GeoTIFF in a projection Xastir can't use and warping it into one that
+Xastir can use.
 
 ### Example
 
