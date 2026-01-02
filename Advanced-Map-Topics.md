@@ -114,20 +114,23 @@ After the warp, the image has been changed to this:
 
 ![Sectional in EPSG:4326](Images/ABQ_LL.jpg)
 
-> [!NOTE]
-> Note that the western edge of the map, which is a line of constant
-> longitude, was at an angle in the original image and is now a vertical
-> line in the warped image.  The eastern edge, which was vertical and
-> NOT a line of constant latitude in the original image, is now a
-> diagonal line in the output image.
->
-> The northern and southern edges of the map, which were lines of
-> constant Lambert Conformal Conic coordinates and NOT lines of
-> constant longitude, are now curved.  This is
-> what makes them difficult to stitch together in Xastir --- Xastir
-> can't deal with neatlines that aren't straight lines.
+
+Note that the western edge of the map, which is a line of constant
+longitude, was at an angle in the original image and is now a vertical
+line in the warped image.  The eastern edge, which was vertical and
+NOT a line of constant latitude in the original image, is now a
+diagonal line in the output image.
+
+The northern and southern edges of the map, which were lines of
+constant Lambert Conformal Conic coordinates and NOT lines of
+constant longitude, are now curved.  This is
+what makes them difficult to stitch together in Xastir --- Xastir
+can't deal with neatlines that aren't straight lines.
 
 </details>
+
+Generally speaking, maps that have been warped this way are not easy
+to make into seamlessly stitched mosaics in Xastir.
 
 # Seamless stitching of warped maps
 
