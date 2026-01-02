@@ -64,6 +64,21 @@ is oddly named in some package management systems as "PCRE3" even
 though it's older than PCRE2.   Xastir works with either one, but it
 is better to use the new one if it's available.
 
+# How DBFAWK files are chosen
+
+When Xastir attempts to render a shapefile, the first thing it looks
+for is if there is a dbfawk file in the same directory with the same
+base name (e.g. "myshape.shp" and "myshape.dbfawk" in the same
+directory).  If so, that file is used to render that shapefile and
+only that shapefile.
+
+If no such file is found, the "config" directory of Xastir's
+installation directory (typically /usr/local/share/xastir/config, but
+your mileage may vary) is searched for a dbfawk file whose "dbfinfo"
+variable matches the "signature" of the DBF file that goes with your
+shapefile.  If one is found, it applies to all shapefiles with the
+same signature.
+
 # Structure of a DBFAWK file
 
 The basic structure of a DBFAWK file is:
@@ -76,7 +91,7 @@ The basic structure of a DBFAWK file is:
 # sets two important variables
 #
 # dbfinfo: defines *all* of the fields in the DBF file, in the order
-#         they appear in the file.
+#        they appear in the file.  This is the "signature" of the DBF file.
 # dbffields: lists the fields we actually care about
 #
 # The semicolons at the end of the lines are mandatory, but there's a
@@ -123,8 +138,8 @@ actions are of the form "variable=value;".  Two special actions exist:
      record's rendering variables.
 
 Any regular expression recognized by PCRE is usable between the
-slashes.  Consult the documentation for [perl regular
-expressions](https://perldoc.perl.org/perlre) for details.  The
+slashes.  Consult the documentation for 
+[perl regular expressions](https://perldoc.perl.org/perlre) for details.  The
 [[dbfawk tutorial|HowTo:-DBFAWK]] provides some examples, as do the
 many ".dbfawk" files in "config" directory of the Xastir source code.
 
