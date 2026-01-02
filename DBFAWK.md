@@ -1,0 +1,135 @@
+# DBFAWK:  How Xastir decides to render shapefiles
+
+
+Given no information about a shapefile, Xastir will simply draw every
+line in that file in thin, black lines with no labels, or every point
+in a point shapefile as an "X" with no label.  This is not
+particularly informative and definitely not nice to look at.  However,
+Xastir provides a powerful tool for you to tell it how to render any
+shapefile you give it.  This tool is called "dbfawk."
+
+
+DBFAWK uses information ("attributes" or "fields") in the DBF file
+that comes with every shapefile and rules you write to assign
+rendering variables it will use when displaying that shapefile.
+That's the "DBF" part of its name.
+
+The rules you write look a lot like those used by the classic Unix
+tool, "awk".  That's the second part of the name, though dbfawk is in
+no way directly compatible with awk itself.
+
+DBFAWK was written for Xastir by Alan Crosswell, N2YGK, and has been
+part of the Xastir code base since 2003.
+
+DBFAWK has never been thoroughly documented since then except in
+comments in some of the ".dbfawk" files that come with Xastir for
+rendering commonly available shapefiles.  This document is an attempt
+to rectify that.
+
+# Pre-rolled DBFAWK files
+
+Xastir is provided with some ready-made dbfawk files to go with
+commonly available shapefiles (or files that were once commonly
+available and which some Xastir users still use).  They are listed in
+the page on [[ESRI Shapefiles|ESRI-Shapefile]].
+
+# DBFAWK tutorial
+
+In the early days of DBFAWK's introduction into Xastir, KM5VY dug
+through the code and mailing list information to figure out how to
+create dbfawk files for some shapefiles he needed displayed, and wrote
+up a tutorial documenting what he found.  The result is maintained in
+the [[DBFAWK Tutorial|HowTo:-DBFAWK]].  This is a good place to start
+for a relatively quick introduction into how you can craft your own
+dbfawk file for a shapefile that's come into your possession.
+
+That document walks through the process of figuring out how to
+populate the "dbfinfo" and "dbffields" variables, what rendering
+variables exist, and what colors you can use for rendering.
+
+This document will try not to duplicate too much of the information in
+that tutorial.
+
+# DBFAWK requirements
+
+DBFAWK works by reading DBF files associated with shapefiles for
+display.  As such, you must have shapelib installed per
+[[the installation instructions|Installing-Xastir]].
+
+DBFAWK uses the "Perl Compatible Regular Expression" library (PCRE), and this
+must also be installed.  The preferred version of PCRE is version 2,
+known in many package management systems as "pcre2" or just "pcre".
+There is an older version of PCRE that we continue to support, but it
+is oddly named in some package management systems as "PCRE3" even
+though it's older than PCRE2.   Xastir works with either one, but it
+is better to use the new one if it's available.
+
+# Structure of a DBFAWK file
+
+The basic structure of a DBFAWK file is:
+
+```
+# comments start with the "#" character
+
+# The BEGIN block must be present in every file
+# This block of code is executed once per DBF file being read, and
+# sets two important variables
+#
+# dbfinfo: defines *all* of the fields in the DBF file, in the order
+#         they appear in the file.
+# dbffields: lists the fields we actually care about
+#
+# The semicolons at the end of the lines are mandatory, but there's a
+# bug in the dbfawk parser that won't tell you if one is missing,
+# it'll just fail to work properly.
+
+BEGIN {
+dbfinfo="...";
+dbffields="...";
+}
+
+# The BEGIN_RECORD block is executed once for each record in the DBF file
+# and sets default values for rendering variables
+BEGIN_RECORD {
+variable=value;
+variable=value;
+...
+}
+
+# Rules are of this form:
+/regular expression/ {action; action; ... }
+
+# These lines are almost never used, but the actions in END_RECORD
+# would be executed after all processing of a record is complete
+# END actions would be executed once per DBF file after the entire
+# file is processed.  No current DBFAWK files in Xastir ever use these.
+# END_RECORD {action; ...}
+# END {action;}
+```
+
+## dbfawk rules
+
+Each field from "dbffields" is tested against all the rules in the
+file.  If the value of the field matches the regular expression in
+between the "/", the actions between the braces are executed.  Most
+actions are of the form "variable=value;".  Two special actions exist:
+
+   * "next;" will cause all processing of this field to terminate and
+     tell dbfawk to go on to the next one.  Use this when this rule
+     should be the final determination of how to set variables for a
+     field.
+   * "skip;" causes all processing of this record to terminate.  Use
+     it in rules that should be the last ones that determine this
+     record's rendering variables.
+
+Any regular expression recognized by PCRE is usable between the
+slashes.  Consult the documentation for [perl regular
+expressions](https://perldoc.perl.org/perlre) for details.  The
+[[dbfawk tutorial|HowTo:-DBFAWK]] provides some examples, as do the
+many ".dbfawk" files in "config" directory of the Xastir source code.
+
+## dbfawk variables
+
+The complete list of variables you can set from a dbfawk file are
+given in [[the tutorial|HowTo:-DBFAWK]].
+

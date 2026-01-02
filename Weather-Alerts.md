@@ -19,7 +19,7 @@ National Weather Service shapefiles can be downloaded using the
 
 Using Weather Alerts requires that your build of Xastir have [[shapelib|ESRI-Shapefile]]
 support, which in turn requires pcre2 (required by
-[[dbfawk|HowTo:-DBFAWK]]).
+[[dbfawk|DBFAWK]]).
 
 The get-NWSdata script requires the wget program so it can fetch the
 shapefiles.

@@ -39,7 +39,7 @@ drawn in alphabetical order.
 
 By default, shapefiles are drawn in black lines with no labels.
 
-By writing [[dbfawk|HowTo:-DBFAWK]] files, users and developers can
+By writing [[dbfawk|DBFAWK]] files, users and developers can
 control how Xastir displays shapefiles.  Dbfawk files can control the
 color of lines, polygons, and labels, whether and how polygons are
 filled, and even assign APRS symbols to the points in a point

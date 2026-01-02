@@ -37,7 +37,7 @@ in the [[Map Chooser|Map-Chooser]] dialog will appear here.
   is chosen, the polygons will always be filled.  If "No" is chosen,
   they will never be filled.   If "Auto" is chosen (the default for
   new maps), polygons will be filled or unfilled as determined by
-  their associated [[dbfawk||HowTo:-DBFAWK]] files.   Change it by
+  their associated [[dbfawk||DBFAWK]] files.   Change it by
   selecting the map and clicking one of the buttons next to "Filled->"
 
 * Auto Map: This map will be considered for display if "Enable Auto
