@@ -1,0 +1,101 @@
+# Advanced Map Topics
+
+There are a lot of detailed things you can do with external
+applications that are too detailed for other pages about mapping in
+Xastir --- the pages would be too cluttered with details of interest
+to a tiny fraction of users.
+
+These advanced topics will instead be collected here.
+
+# Using GeoTIFF files that are not in UTM or EPSG:4326
+
+If you have a GeoTIFF file that doesn't say it's in UTM or a "GCS:
+4326" projection, using it in Xastir will either display
+incorrectly, have distortions internal to the map, or not display at
+all.  Such a GeoTIFF has to be "warped" into a coordinate system
+Xastir can use.  This will distort the map, but make it display
+properly in Xastir.  You will require an external tool for this.
+
+Find the "gdal" package in your system's package management system and
+install the library and any package of applications that go with it
+(on Ubuntu, for example, there's a libgdal package for the library and
+a gdal-bin for the applications that go with it).
+
+The program "gdalwarp" is the one you need.  It can take a GeoTIFF
+file in one coordinate system and warp it into a different system.  It
+is a complex application that can do a lot of different things, but
+for our purposes we just need it to do something simple.
+
+### Example
+
+I have a GeoTIFF file that is an aviation sectional map.  These maps
+are usually not in a coordinate system that Xastir can use.
+
+```
+> listgeo Albuquerque_75_North.tif
+...
+Projection Method: CT_LambertConfConic_2SP
+   ProjFalseOriginLatGeoKey: 34.000000 ( 34d 0' 0.00"N)
+   ProjFalseOriginLongGeoKey: -105.500000 (105d30' 0.00"W)
+   ProjStdParallel1GeoKey: 38.666670 ( 38d40' 0.01"N)
+   ProjStdParallel2GeoKey: 33.333330 ( 33d19'59.99"N)
+   ProjFalseEastingGeoKey: 0.000000 m
+   ProjFalseNorthingGeoKey: 0.000000 m
+GCS: 4269/NAD83
+Datum: 6269/North American Datum 1983
+Ellipsoid: 7019/GRS 1980 (6378137.00,6356752.31)
+Prime Meridian: 8901/Greenwich (0.000000/  0d 0' 0.00"E)
+Projection Linear Units: 9001/metre (1.000000m)
+```
+
+This map is Lambert Conformal Conic projection.  It will not display
+correctly in Xastir.  However, I can warp it into WGS84 Geographic
+Coordinate System with one gdalwarp command:
+
+```
+gdalwarp  -t_srs EPSG:4326 Albuquerque_75_North.tif Albuquerque_75_North_ll.tif
+```
+
+This will create the file `Albuquerque_North_75_ll.tif` in a form that
+Xastir can use.  If I "listgeo" this file I'll get the output:
+```
+> listgeo Albuquerque_75_North_ll.tif
+Geotiff_Information:
+   Version: 1
+   Key_Revision: 1.0
+   Tagged_Information:
+      ModelTiepointTag (2,3):
+         0                 0                 0
+         -110.216970855117 36.2799546362302  0
+      ModelPixelScaleTag (1,3):
+         0.000686415531838486 0.000686415531838486 0
+      End_Of_Tags.
+   Keyed_Information:
+      GTModelTypeGeoKey (Short,1): ModelTypeGeographic
+      GTRasterTypeGeoKey (Short,1): RasterPixelIsArea
+      GeographicTypeGeoKey (Short,1): GCS_WGS_84
+      GeogCitationGeoKey (Ascii,7): "WGS 84"
+      GeogAngularUnitsGeoKey (Short,1): Angular_Degree
+      End_Of_Keys.
+   End_Of_Geotiff.
+
+GCS: 4326/WGS 84
+Datum: 6326/World Geodetic System 1984
+Ellipsoid: 7030/WGS 84 (6378137.00,6356752.31)
+Prime Meridian: 8901/Greenwich (0.000000/  0d 0' 0.00"E)
+Projection Linear Units: User-Defined (1.000000m)
+```
+
+This will render in Xastir just fine.  However, it will have neatlines
+that are curved and so it will be difficult to have several such maps
+displayed seamlessly.
+
+
+# Seamless stitching of warped maps
+
+Maps with curved neatlines (i.e. those that have been warped from some
+other projection) must be "collar-stripped" with external programs.
+This is not easy, and I don't have time to document it yet.  It will
+involve other GDAL tools.  Google might be your friend here until I
+document this fiddly process.
+

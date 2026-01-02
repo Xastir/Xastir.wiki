@@ -304,7 +304,7 @@ documented it, otherwise that documentation is on our TODO list.
  * [[ESRI Shapefiles|ESRI-Shapefile]]: One of the most commonly
    available file types for map features, and one well supported in
    external GIS programs and converters.
- * Raster images in GeoTIFF format: TIFF format images with
+ * Raster images in [[GeoTIFF]] format: TIFF format images with
    georeferencing tags.
  * Image files with ".geo" file: Any scanned map image can be used as
    an offline map with appropriate georeferencing information provided
