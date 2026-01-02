@@ -105,6 +105,15 @@ Projection Linear Units: User-Defined (1.000000m)
 This will render in Xastir just fine.  However, it will have neatlines
 that are curved and so it will be difficult to have several such maps
 displayed seamlessly.
+
+Before this warping, the image looked like this:
+
+![Sectional in Lambert Conformal Conic](Images/Abq.jpg)
+
+After the warp, the image has been changed to this:
+
+![Sectional in EPSG:4326](Images/ABQ_LL.jpg)
+
 </details>
 
 # Seamless stitching of warped maps
