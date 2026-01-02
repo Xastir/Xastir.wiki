@@ -107,6 +107,7 @@ information in its metadata.
 
 <details>
 <summary>example: the Escabosa, NM quadrangle map, O34106H3.tif</summary>
+
 ```
 > listgeo  O34106H3.tif
 Geotiff_Information:
@@ -152,6 +153,7 @@ Latitude/Longitude ("Geographic coordinate system").
 
 <details>
 <summary>An example of a GeoTIFF in geographic coordinates</summary>
+
 ```
 > listgeo Albuquerque_75_North_ll.tif
 Geotiff_Information:
