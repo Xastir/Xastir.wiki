@@ -32,7 +32,17 @@ for our purposes we just need it to do something simple, taking a
 GeoTIFF in a projection Xastir can't use and warping it into one that
 Xastir can use.
 
-### Example
+The generic command you need is:
+```
+gdalwarp -t_srs EPSG:4326 Input.tif Output.tif
+```
+
+This command will transform the "Input.tif" file that is in any
+coordinate system and create a new file "Output.tif" that is in the
+EPSG:4326 coordinate system that Xastir needs.
+
+<details>
+<summary>Example: Aviation Sectional Map</summary>
 
 I have a GeoTIFF file that is an aviation sectional map.  These maps
 are usually not in a coordinate system that Xastir can use.
@@ -95,7 +105,7 @@ Projection Linear Units: User-Defined (1.000000m)
 This will render in Xastir just fine.  However, it will have neatlines
 that are curved and so it will be difficult to have several such maps
 displayed seamlessly.
-
+</details>
 
 # Seamless stitching of warped maps
 
