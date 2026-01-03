@@ -204,6 +204,30 @@ The argument you give the `-s_srs` flag is the coordinate system of
 the source file, the one you give to `-t_srs` is the desired
 coordinate system of the output.
 
+<details>
+<summary>That command only transforms the endpoints of line segments
+in the shapefile</summary>
+
+The ogr2ogr command given previously simply transforms every
+coordinate pair in the input shapefile to lat/lon coordinates.  This
+is usually a reasonably thing to do for shapes that are relatively
+detailed, as the line segments in the shapefile are short.
+
+However, for shapefiles that represent large areas and have really
+long line segments, this simple transformation can produce a map that
+is something of a lie --- when a line in one projection is transformed
+to another, it is often no longer a line, but a curve.  The command
+above will not have that effect.
+
+ogr2ogr offers additional command line arguments that can break up
+line segments in the input shapefile and transform the smaller line
+segments to the new projection.  Using that option *would* get you
+curves out of lines when you should see that.  It is the "-segmentize"
+option.  See 
+[the ogr2ogr documentation](https://gdal.org/en/stable/programs/ogr2ogr.html#ogr2ogr)
+for details.
+</details>
+
 </details>
 
 # Georeferencing arbitrary map images
