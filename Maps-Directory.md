@@ -53,3 +53,21 @@ sudo find . -type f -exec chmod 644 {} \;
 You can repeat these commands at anytime, to fix up errant map
 permissions that are created by downloading/installing new
 maps.
+
+# Watch out when switching from a package to your own source-built Xastir
+
+Xastir stores a lot of its own per-user configuration in under
+your home directory, in the directory ".xastir."  If you install and
+use Xastir from a system package manager, that per-user configuration
+will contain references to the /usr/share/xastir files.
+
+If you then discard the version of Xastir from the package and
+reinstall from source, the new version of Xastir will be looking for
+files in /usr/local/share/xastir, but your per-user configuration
+files will reference /usr/share/xastir.  This can lead to confusion.
+
+If you choose to start with a packaged version and then go to the
+source-built version (usually because the git repo is updated far more
+often than the packages are), you must be aware of this configuration
+issue and edit the configuration files in $HOME/.xastir/config to fix
+the path names.

@@ -119,52 +119,8 @@ menu to instruct Xastir to read new maps at any time.
 Map->Configure->Reindex ALL Maps will cause Xastir to reread all the
 maps it finds in the [[maps directory|Maps-Directory]], not just the new ones.
 
-<details>
-<summary>Where the maps reside</summary>
-
-The directory in which Xastir expects to find maps depends on how
-Xastir was configured and built.  By default, with no extra arguments
-given to configure during the install process, it will place all of
-its system-wide configuration files in /usr/local/share/xastir.  If
-you built Xastir from source yourself, this is where your stuff will
-be and where Xastir will look for it.
-
-If you have installed Xastir via a Linux package management system,
-these have almost always been configured to place Xastir and its
-components in a different place.  Typically, these packages are set up
-to place Xastir's configuration in /usr/share/xastir instead, and
-Xastir will have been built to look for them there.
-
-Maps are expected to be in the "maps" subdirectory of that
-configuration directory.
-
-For the rest of this document we'll simply refer to this as the "maps
-directory."
-</details>
-
-<details>
-<summary>Watch out when switching from a package to your own
-source-built Xastir</summary>
-
-Xastir stores a lot of its own per-user configuration in under
-your home directory, in the directory ".xastir."  If you install and
-use Xastir from a system package manager, that per-user configuration
-will contain references to the /usr/share/xastir files.
-
-If you then discard the version of Xastir from the package and
-reinstall from source, the new version of Xastir will be looking for
-files in /usr/local/share/xastir, but your per-user configuration
-files will reference /usr/share/xastir.  This can lead to confusion.
-
-If you choose to start with a packaged version and then go to the
-source-built version (usually because the git repo is updated far more
-often than the packages are), you must be aware of this configuration
-issue and edit the configuration files in $HOME/.xastir/config to fix
-the path names.
-</details>
-
-The [[maps directory|Maps-Directory]] may be organized in any way you choose.  Grouping
-related files in subdirectories is a very good idea.
+The [[maps directory|Maps-Directory]] may be organized in any way you
+choose.  Grouping related files in subdirectories is a very good idea.
 
 # Supported map types:
 
