@@ -39,3 +39,22 @@ Xastir's configure won't find them.  So you need to give it a hint.
 
 The remaining steps of building Xastir are exactly as provided in
 [[Installing Xastir|Installing-Xastir]].
+
+## Useful tools
+
+While the list of packages above is enough to get Xastir built with
+all optional features, there are a few additional packages that can
+come in handy if you want to roll your own maps.
+
+  * geotiff-bin:  This is a package of applications that would
+    normally be installed with the geotiff library if you built it
+    from source, but the package management system has split out from
+    the libraries and development headers as a separate package
+  * gdal-bin:  This will cause gdal libraries to be installed as well,
+    and provides tools that are part of the [GDAL](https://gdal.org)
+    package.  These are advanced tools for manipulating map data, and
+    are referred to often in our [[advanced map
+    topics|Advanced-Map-Topics]] page.
+
+You don't need these packages unless you're doing a lot of work
+rolling your own maps.

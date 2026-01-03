@@ -38,3 +38,23 @@ Xastir source code.
 The remaining steps of building Xastir are exactly as provided in
 [[Installing Xastir|Installing-Xastir]].
 
+
+## Differences from Linux package management
+
+FreeBSD usually doesn't break packages up into "lib" and "dev" and
+"bin" bits --- if you install a package, you get all of that stuff in
+one package.
+
+## A few additional tools you might want to install
+
+The list above will get you an Xastir that is fully functional with
+all the optional features that actually work on FreeBSD.  However, if
+you are doing a lot of [[advanced mapping
+manipulation|Advanced-Map-Topics]] you might want a few extra packages
+
+   * gdal:  This installs the [GDAL](https://gdal.org) package that
+     includes a number of useful tools for manipulating map data.
+   * py-gdal: This is an exception of FreeBSD breaking up a single
+     package into multiple bits.  gdal source code comes with a number of
+     python tools, and those are NOT installed by the "gdal" package.
+     This package installs those.
