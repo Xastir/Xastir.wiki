@@ -217,12 +217,13 @@ it.
 
 <details>
 <summary>A few suggested places to start</summary>
-These sites document how to create a properly georeferenced file from
-an arbitrary scanned image of a map.  Both of them use
-[QGIS](https://qgis.org/), an open-source GIS.
 
-   * The documentation for QGIS's [georeferencing
-     tool](https://www.qgistutorials.com/en/docs/3/georeferencing_basics.html)
+These sites document how to create a properly georeferenced file from
+an arbitrary scanned image of a map.  Both of them
+use [QGIS](https://qgis.org/), an open-source GIS.
+
+   * The documentation for QGIS's
+   [georeferencing tool](https://www.qgistutorials.com/en/docs/3/georeferencing_basics.html)
      is a good place to start.  It walks through the process of
      georeferencing a scanned image by finding tie points internal to
      the image and relating them to the same points in another,
