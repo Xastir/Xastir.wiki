@@ -166,6 +166,15 @@ same records with the same attributes as the input shapefile, but with
 the coordinates transformed into WGS84 latitude and longitude.
 
 <details>
+<summary>Using "gdal vector reproject" instead</summary>
+
+The GDAL package has a newer interface for performing the same thing
+as the ogr2ogr command.  It's `gdal vector reproject`.  See its
+[documentation](https://gdal.org/en/stable/programs/gdal_vector_reproject.html#gdal-vector-reproject)
+for details.
+</details>
+
+<details>
 <summary>That command only transforms the endpoints of line segments
 in the shapefile</summary>
 
@@ -187,6 +196,24 @@ curves out of lines when you should see that.  It is the "-segmentize"
 option.  See 
 [the ogr2ogr documentation](https://gdal.org/en/stable/programs/ogr2ogr.html#ogr2ogr)
 for details.
+
+<details>
+<summary>There is a more modern gdal tool to do this</summary>
+
+ogr2ogr is sort of a Swiss army knife of vector translation
+operations and has been the go-to tool for many years.  More recent
+releases of gdal have a new interface that can also be used through a
+top-level tool named "gdal" and a "vector" option.  The segmentizing
+option described above can also be done with
+```
+gdal vector segmentize [options...]
+```
+
+See
+https://gdal.org/en/stable/programs/gdal_vector_segmentize.html#gdal-vector-segmentize
+for details.
+</details>
+
 </details>
 
 <details>
