@@ -50,7 +50,9 @@ forth), that the map produced should be a PNG image file, and that
 they should be rendered using the default styles.
 
 <details>
-<summary>You need to work out all the parts of the URL with the help of the web site that provides the data</summary>
+<summary>You need to work out all the parts of the URL with the help
+of the web site that provides the data</summary>
+
 The URL following the URL keyword in the .geo file must be a complete
 request to the server for a map excpet for specification of the bounding box and
 image size.
@@ -89,6 +91,7 @@ getting you an image appropriate to where your Xastir window is centered.
 
 <details>
 <summary>You must not use VERSION=1.3.0</summary>
+
 Xastir's WMS server code was written before the 1.3.0 WMS standard.
 As such, it produces URLs that comply with the older standard and
 **WILL NOT WORK** if you specify "VERSION=1.3.0" in the URL.
