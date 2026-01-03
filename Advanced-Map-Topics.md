@@ -168,7 +168,7 @@ the coordinates transformed into WGS84 latitude and longitude.
 <details>
 <summary>But what if there's no .prj file?!?!?</summary>
 
-Unfortunately, sometime shapefiles are not provided with the
+Unfortunately, sometimes shapefiles are not provided with the
 appropriate .prj file needed to determine the coordinate system
 they're written in.  This was often the case in the early 2000s, but
 is less of a problem today as more and more GIS departments understand
@@ -180,7 +180,11 @@ that system is.  You must figure out what the correct [EPSG
 code](https://www.geowgs84.com/post/understanding-epsg-codes-the-technical-backbone-of-spatial-reference-systems)
 is for that system.  If you're lucky, the source of your shapefile on
 the web should tell you one or the other of these.  If you're unlucky
-you might have to dig pretty deeply.
+you might have to dig pretty deeply.  Sites like
+[spatialreference.org](https://spatialreference.org/) or
+[epsg.io](https://epsg.io/) might help you figure out what EPSG code
+to use if all you know is the name of the system.  Consulting with the
+source of the shapefiles is always wisdom.
 
 But once you know the EPSG code for the coordinate system of your
 input shapefile, you just provide it to ogr2ogr along with the desired
