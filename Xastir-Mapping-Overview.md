@@ -306,7 +306,7 @@ documented it, otherwise that documentation is on our TODO list.
    external GIS programs and converters.
  * Raster images in [[GeoTIFF]] format: TIFF format images with
    georeferencing tags.
- * Image files with ".geo" file: Any scanned map image can be used as
+ * Image files with "[[.geo|GEO-file]]" file: Any scanned map image can be used as
    an offline map with appropriate georeferencing information provided
    in a separate file.
  * [[GNIS]]:  But older versions were useful
