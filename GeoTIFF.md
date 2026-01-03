@@ -1,7 +1,7 @@
 # Raster maps: GeoTIFF format
 
 The [GeoTIFF](https://en.wikipedia.org/wiki/GeoTIFF) raster format is
-a type of TIFF image file with imbedded information that documents how
+a type of TIFF image file with embedded information that documents how
 that image is associated with the real world ("georeferencing
 information").
 
