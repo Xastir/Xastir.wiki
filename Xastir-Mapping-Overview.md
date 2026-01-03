@@ -371,7 +371,7 @@ that on another page.
 ## Create your own maps
 
 With the number of different map formats we support, it is relatively
-simple to [[create your own maps|Create-your-own-maps.md]] for special
+simple to [[create your own maps|Create-your-own-maps]] for special
 purposes.
 
 ## Notes on how to expand this documentation:
