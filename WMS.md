@@ -246,7 +246,7 @@ several suggested .geo file contents for use with that site.
 
 Unfortunately, it has been found that many servers return XML that
 doesn't conform to the assumptions this script makes and so it doesn't
-work with them (the US Census and the NOAA weather radar sites didn't
+work with them (the US Census and the NWS weather radar sites didn't
 work with it).  If it works for you, great, otherwise you've just got
 to puzzle out the correct layer names yourself by reading that XML.
 
