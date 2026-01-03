@@ -118,12 +118,12 @@ After the warp, the image has been changed to this:
 Note that the western edge of the map, which is a line of constant
 longitude, was at an angle in the original image and is now a vertical
 line in the warped image.  The eastern edge, which was vertical and
-NOT a line of constant latitude in the original image, is now a
+NOT a line of constant longitude in the original image, is now a
 diagonal line in the output image.
 
 The northern and southern edges of the map, which were lines of
 constant Lambert Conformal Conic coordinates and NOT lines of
-constant longitude, are now curved.  This is
+constant latitude, are now curved.  This is
 what makes them difficult to stitch together in Xastir --- Xastir
 can't deal with neatlines that aren't straight lines.
 
