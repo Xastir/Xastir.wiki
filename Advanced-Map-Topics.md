@@ -199,3 +199,46 @@ the source file, the one you give to `-t_srs` is the desired
 coordinate system of the output.
 
 </details>
+
+# Georeferencing arbitrary map images
+
+While Xastir has a simple way of sticking an arbitrary scanned map
+into its map using the [[.geo file|GEO-file]] method, that method is
+not really accurate and may not be suitable for maps of large areas or
+that are in arcane projections.  Getting such maps into Xastir so that
+the internal features are in the correct location (as opposed to just
+getting two corners in the right place) requires correct
+georeferencing.
+
+This is a complex topic and requires use of GIS tools.  We should
+document it at a high level of detail, but for now, if you need to do
+this you should seek out external web sites that tell you how to do
+it.
+
+<details>
+<summary>A few suggested places to start</summary>
+These sites document how to create a properly georeferenced file from
+an arbitrary scanned image of a map.  Both of them use
+[QGIS](https://qgis.org/), an open-source GIS.
+
+   * The documentation for QGIS's [georeferencing
+     tool](https://www.qgistutorials.com/en/docs/3/georeferencing_basics.html)
+     is a good place to start.  It walks through the process of
+     georeferencing a scanned image by finding tie points internal to
+     the image and relating them to the same points in another,
+     already georeferenced image.
+   * [This site](https://raisedbeaches.net/2018/02/01/georeferencing-in-qgis/)
+     digs a little deeper and shows how to do the same thing 
+     with an old scanned map that has a latitude/longitude grid but
+     that is in a much different projection, by creating a simple
+     latitude/longitude grid and warping *it* into the desired
+     projection, then equating the points where the grid lines meet to
+     the same grid lines in the scanned image.
+
+Once you've georeferenced the image in a GIS, you can have that GIS
+write it out into a GeoTIFF file for Xastir to import.  Make sure that
+the GeoTIFF file you get in the end is either in UTM or EPSG:4326
+(Geographic) projection.  If not, you have another step to do ---
+warping it as described earlier on this page.
+
+</details>

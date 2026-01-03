@@ -323,37 +323,14 @@ exist, and we document some of them on our
 ## Using random map images
 
 Xastir can take any image you provide and use it as a map.  This can
-be helpful for things like public event support.
+be helpful for things like public event support where the event has
+provided a simple map of the activities.
 
-Doing this requires that you know how pixels in the image relate to
-latitude/longitude coordinates in the real world.  This is done by
-crafting a ".geo" file that contains the necessary georeferencing
-information and the name of the image file to display.  We should document
-how to do that.
-
-<details>
-<summary>An example of a user-created map</summary>
-
-Though we haven't documented it yet, here's an [example image
-file](Examples/D109A.bmp) 
-and [the ".geo" file needed to register it on Xastir's map
-screen](Examples/D109A.geo).  This is a real-world example, created
-for a ham that was supporting a race event.  The .geo file defines
-"Tie points" for the latitude and longitude for points in the image
-file near the top left and bottom right, and the size of the image in
-pixels.
-
-[Here's a screenshot of Xastir displaying the scanned map image
-described above on top of the "OSM_tiled_mapnik.geo" base layer](Examples/d109a_inplace.png),
-showing how multiple maps can be mixed together on the display, and
-showing how the image file has been correctly placed in the world so
-that roads of the OSM base layer properly connect to the same roads in
-the image file that's been plopped on top of it.
-
-</details>
+You can often make use of them by constructing a [[.geo|GEO-file]] to
+go with the image to tell Xastir how to place it on the map window.
 
 This feature requires that Xastir be built with GraphicsMagick
-support.
+support, and takes some careful preparation work.
 
 ## Finding good offline maps
 
