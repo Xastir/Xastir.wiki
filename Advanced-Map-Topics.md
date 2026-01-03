@@ -172,7 +172,7 @@ Unfortunately, sometimes shapefiles are not provided with the
 appropriate .prj file needed to determine the coordinate system
 they're written in.  This was often the case in the early 2000s, but
 is less of a problem today as more and more GIS departments understand
-how important it is to provide metadata with their produces.
+how important it is to provide metadata with their products.
 
 If you find yourself in this unfortunate predicament, you'll need to
 figure out what coordinate system they're in and tell ogr2ogr what
