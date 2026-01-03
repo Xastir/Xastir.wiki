@@ -140,3 +140,58 @@ This is not easy, and I don't have time to document it yet.  It will
 involve other [GDAL](https://gdal.org) tools.  Google might be your friend here until I
 document this fiddly process.
 
+
+# Using Shapefiles that are not in latitude/longitude WGS84 coordinates
+
+Some government agencies produce shapefiles in a coordinate system
+that is not latitude/longitude.  Fortunately, most modern sources of
+such shapefiles provide a file alongside them with a ".prj" extension
+that contains the Well Known Text (WKT) representation of that
+coordinate system, and this file has enough information in it for some
+of the [GDAL/OGR](https://gdal.org) tools to transform them into
+something Xastir can use.
+
+Install the gdal applications (as described above), which should give
+you an "ogr2ogr" program.  This program can transform vector GIS data
+from any format it understands into any other format, and can change
+its coordinate system in doing so.
+
+The basic command is:
+```
+  ogr2ogr -f "ESRI Shapefile" -t_srs EPSG:4326 OutputDirectory InputShapefile.shp
+```
+
+This will create a new shapefile in the OutputDirectory containing the
+same records with the same attributes as the input shapefile, but with
+the coordinates transformed into WGS84 latitude and longitude.
+
+<details>
+<summary>But what if there's no .prj file?!?!?</summary>
+
+Unfortunately, sometime shapefiles are not provided with the
+appropriate .prj file needed to determine the coordinate system
+they're written in.  This was often the case in the early 2000s, but
+is less of a problem today as more and more GIS departments understand
+how important it is to provide metadata with their produces.
+
+If you find yourself in this unfortunate predicament, you'll need to
+figure out what coordinate system they're in and tell ogr2ogr what
+that system is.  You must figure out what the correct [EPSG
+code](https://www.geowgs84.com/post/understanding-epsg-codes-the-technical-backbone-of-spatial-reference-systems)
+is for that system.  If you're lucky, the source of your shapefile on
+the web should tell you one or the other of these.  If you're unlucky
+you might have to dig pretty deeply.
+
+But once you know the EPSG code for the coordinate system of your
+input shapefile, you just provide it to ogr2ogr along with the desired
+output file:
+
+```
+  ogr2ogr -f "ESRI Shapefile" -s_srs EPSG:<your number> -t_srs EPSG:4326 OutputDirectory InputShapefile.shp
+```
+
+The argument you give the `-s_srs` flag is the coordinate system of
+the source file, the one you give to `-t_srs` is the desired
+coordinate system of the output.
+
+</details>

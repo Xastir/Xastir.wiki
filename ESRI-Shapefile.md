@@ -79,3 +79,19 @@ Most of these dbfawk files are user-contributed, and many have not
 been updated as the files they apply to become outdated or
 unavailable.  We're working on that.
 
+# Xastir's Shapefile Mapping Assumes Latitude/Longitude Shapefiles!
+
+> [!IMPORTANT]
+> Xastir makes the assumption that every shapefile you give it is in
+> latitude/longitude coordinates in the WGS84 datum.
+
+You may encounter shapefiles that are NOT in this datum or this
+coordinate system.
+
+If you are lucky, these shapefiles come with a file that has a ".prj"
+extention that documents exactly the correct projection and coordinate
+system that the coordinates in the shapefile represent.  If so, you
+can transform the shapefile's coordinates into those that Xastir can
+use.
+
+This is an [[advanced map topic|Advanced-Map-Topics]].
