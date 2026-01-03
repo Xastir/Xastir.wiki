@@ -43,10 +43,11 @@ URL https://tigerweb.geo.census.gov/arcgis/services/TIGERweb/tigerWMS_PhysicalFe
 
 ```
 
-That's it: the first line should be "WMSSERVER" and then there has to
-be a URL.  This particular URL specifies a US Census "Tiger" map, a
-large number of layers (roads, railroads, and so forth), that the map
-produced should be a PNG image file, and using the default styles.
+That's it, two lines: the first line should be "WMSSERVER" and then
+there has to be a URL.  This particular URL specifies a US Census
+"Tiger" map, a large number of layers (roads, railroads, and so
+forth), that the map produced should be a PNG image file, and that
+they should be rendered using the default styles.
 
 <details>
 <summary>You need to work out all the parts of the URL with the help of the web site that provides the data</summary>
@@ -84,7 +85,7 @@ transparent color unless the URL specifies otherwise.  This is useful
 to use for things like weather radar.
 
 Xastir will add a bounding box to the URL it sends to the server,
-getting you an image that fits your Xastir window.
+getting you an image appropriate to where your Xastir window is centered.
 
 <details>
 <summary>You must not use VERSION=1.3.0</summary>
@@ -155,7 +156,30 @@ replace "GetMap" and all the stuff that follows it in the WMS URL with
 an XML file of information about the server and what it provides.
 
 You'll have to scan this XML file for a "\<Layer\>" element and then
-look for a "\<Name\>" element within it.
+look for a "\<Name\>" element within it.  For example, here's an
+excerpt from the National Weather Service's WMS server for weather
+radar:
+
+<details>
+<summary>Capabilities from NWS CREF_QCD server</summary>
+
+```
+...
+    <Layer>
+      <Title/>
+      <Abstract/>
+...
+      <Layer queryable="1" opaque="0">
+        <Name>conus_cref_qcd</Name>
+        <Title>conus_cref_qcd</Title>
+        <Abstract>Quality Controlled 1km x 1km CONUS Radar Composite Reflectivity. This data is provided Multi-Radar-Multi-Sensor (MRMS) algorithm.</Abstract>
+...
+```
+</details>
+
+Here, the layer name we want is `conus_cref_qcd` and that's what we'd
+provide in the URL.  It's the thing in the "Name" block we want, not
+the "Title".
 
 This can sometimes be a challenge to figure out, as a lot of WMS
 servers have gone to simply having layers named as numbers, and you
@@ -169,13 +193,62 @@ for you to work out the correspondence between layer names and the
 information you want.
 
 <details>
+<summary>Capabilities from the Tigerweb Physical Features server</summary>
+
+```
+...
+    <Layer>
+      <Title><![CDATA[Census Physical Features WMS]]></Title>
+      ...
+      <Layer queryable="1">
+        <Title><![CDATA[Other]]></Title>
+        <Abstract><![CDATA[]]></Abstract>
+      ... 
+      <Layer queryable="1">
+        <Name>1</Name>
+        <Title><![CDATA[Military Installations Labels]]></Title>
+        <Abstract><![CDATA[Military Installations labels; January 1, 2025]]></Abstract>
+...
+      <Layer queryable="1">
+        <Name>2</Name>
+        <Title><![CDATA[Military Installations]]></Title>
+        <Abstract><![CDATA[Military Installations; January 1, 2025]]></Abstract>
+```
+
+Here we have names 1, 2, etc. and the title thankfully describes what
+the layer contains.  The numbers are what we'll put into the LAYERS
+part of the URL.  This is how the URL in the USTigermap.geo file was
+constructed.
+</details>
+
+<details>
 <summary>It might be helpful to use VERSION=1.3.0 in GetCapabilities requests</summary>
+
 While Xastir can't deal with the newer format URLs of version 1.3.0 of
 the WMS standard, you might want to use it when you're using the
 GetCapabilities feature in your web browser.  In my case, using 1.1.1
 causes my browser to download the XML data to a file, whereas 1.3.0
 provides it directly to be viewed in my browser.  Your mileage may
 vary.
+</details>
+
+<details>
+<summary>There is a helper script in Xastir's script directory that
+might help</summary>
+
+The "wms.pl" script takes as its command line argument a full URL for a
+"GetCapabilities" request and attempts to parse its returned XML.  If
+the XML conforms to the assumptions this script makes, it'll output
+several suggested .geo file contents for use with that site.
+
+Unfortunately, it has been found that many servers return XML that
+doesn't conform to the assumptions this script makes and so it doesn't
+work with them (the US Census and the NOAA weather radar sites didn't
+work with it).  If it works for you, great, otherwise you've just got
+to puzzle out the correct layer names yourself by reading that XML.
+
+Yes, we plan to fix that script to make it more robust, but we're
+volunteers and there's only so much time available.
 </details>
 
 # For more details
