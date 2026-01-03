@@ -12,6 +12,7 @@ TBD
 <details>
 <summary>You can use Xastir's "Save Track" feature to create a shapefile map of
 an APRS station's track log.</summary>
+
 You can travel along a given route (or
 have an APRS co-conspirator do so) and observe the track on Xastir's
 display.   When the route is complete, right-click on the station's
@@ -95,6 +96,7 @@ tools yourself.
 
 <details>
 <summary>An example creating mileposts for a marathon</summary>
+
 ```
        rm -f posts.shp posts.dbf
        shpcreate posts point
@@ -180,6 +182,7 @@ shapefile, and the following dbfadd adds a mile marker with a
 
 <details>
 <summary> You can do the same thing for line maps</summary>
+
 The previous example creates a point map, but it is possible to create
 line shapefiles or even polygon shapefiles the same way.  You would
 instead use `shpcreate filename arc` to create the line file, and each
