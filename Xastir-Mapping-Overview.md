@@ -368,6 +368,12 @@ Xastir doesn't support that format directly.  Use of external tools to
 produce GeoTIFF files out of GeoPDF can help here.  We should document
 that on another page.
 
+## Create your own maps
+
+With the number of different map formats we support, it is relatively
+simple to [[create your own maps|Create-your-own-maps.md]] for special
+purposes.
+
 ## Notes on how to expand this documentation:
 
 We should not make this page so bogged down with detail that it
