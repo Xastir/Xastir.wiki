@@ -188,4 +188,4 @@ and WGS84 datum.  This file is also going to display well in Xastir.
 
 ## How to display GeoTIFF files that are in some incompatible projection
 
-This, too, is an [[advance map topic|Advanced-Map-Topics]].
+This, too, is an [[advanced map topic|Advanced-Map-Topics]].
