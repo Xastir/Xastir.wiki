@@ -23,7 +23,7 @@ A shapefile named
 its associated DBF and PRJ files will be created in the
 .xastir/tracklogs directory of your home directory.
 
-Move all the files with that base name to your maps directory
+Move all the files with that base name to your [[maps directory|Maps-Directory]]
 (renaming them if needed) and create a [[dbfawk|DBFAWK]] file to go
 with it.
 ```

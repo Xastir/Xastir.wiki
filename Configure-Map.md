@@ -37,7 +37,7 @@ text on black, or drop shadow.
   online sources.
 * Index New Maps on Startup:  Uh, makes Xastir index new maps it finds
   upon startup
-* Index: Add New Maps:  Causes Xastir to scan the maps directory for
+* Index: Add New Maps:  Causes Xastir to scan the [[maps directory|Maps-Directory]] for
   any maps that have been added since the last time an index was
   generated.
 * Index: Reindex all maps:  Causes Xastir to scan all maps in the maps

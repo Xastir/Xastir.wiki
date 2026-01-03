@@ -95,7 +95,8 @@ Xastir allows you to select as many maps as you like in the map
 chooser.  These are all drawn into the map window one after the other.
 Unless you tell Xastir otherwise, the maps are drawn into the window
 in the order they appear in the [[Map Chooser|Map-Chooser]] (which is to say,
-alphabetically by file name including their path under the maps directory).
+alphabetically by file name including their path under the 
+[[maps directory|Maps-Directory]]).
 
 For maps that are just line maps (such as shapefiles), this is usually
 fine, as the points, lines, or polygons are just drawn right onto the
@@ -116,7 +117,7 @@ it finds there.  You can also select the Map->Configure->Add New Maps
 menu to instruct Xastir to read new maps at any time.
 
 Map->Configure->Reindex ALL Maps will cause Xastir to reread all the
-maps it finds in the maps directory, not just the new ones.
+maps it finds in the [[maps directory|Maps-Directory]], not just the new ones.
 
 <details>
 <summary>Where the maps reside</summary>
@@ -162,7 +163,7 @@ issue and edit the configuration files in $HOME/.xastir/config to fix
 the path names.
 </details>
 
-The maps directory may be organized in any way you choose.  Grouping
+The [[maps directory|Maps-Directory]] may be organized in any way you choose.  Grouping
 related files in subdirectories is a very good idea.
 
 # Supported map types:
@@ -232,7 +233,7 @@ bad links.
 When Xastir is installed, it will provide you with several
 easy-to-access files that allow you to use online map sources.  These
 maps we provide for you will be found in the "Online" subdirectory of
-the maps directory:
+the [[maps directory|Maps-Directory]]:
 
 | Map name | Description |
 | -------- | ----------- |
@@ -293,7 +294,7 @@ with no maps suitable for offline use.  However, you can add as many
 as you like.
 
 You can place maps in any format that Xastir knows how to display in
-the maps directory it searches or any subdirectory of that maps
+the [[maps directory|Maps-Directory]] it searches or any subdirectory of that maps
 directory.  This feature allows you to build a library of useful maps
 specific to your needs.
 

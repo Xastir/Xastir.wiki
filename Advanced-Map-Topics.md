@@ -186,7 +186,13 @@ you might have to dig pretty deeply.  Sites like
 to use if all you know is the name of the system.  Consulting with the
 source of the shapefiles is always wisdom.
 
-But once you know the EPSG code for the coordinate system of your
+For off-line use, a list of EPSG codes and the Well Known Text for the
+projections they define can be found at
+https://gdal.org/en/stable/proj_list/Wkt_adam.zip  This is an
+extremely old file from 1999, but the data in it is still valid, and
+it can be useful.
+
+Once you know the EPSG code for the coordinate system of your
 input shapefile, you just provide it to ogr2ogr along with the desired
 output file:
 
@@ -242,4 +248,143 @@ the GeoTIFF file you get in the end is either in UTM or EPSG:4326
 (Geographic) projection.  If not, you have another step to do ---
 warping it as described earlier on this page.
 
+</details>
+
+
+# Some old GeoTIFF files are defective!
+
+There was a time in the early 2000s where it was common for GeoTIFF
+files that had originally had good georeferencing information to be
+processed in a tool that stripped out all the coordinate system
+information.  This was often done in the process of compressing or
+collar-stripping GeoTIFF files before posting them on a web site where
+space was at a premium.  One particular GIS product was notorious for
+doing that.
+
+In our old "README.MAPS" file we used to have the following text,
+which referred to the situation on the ground in the early 2000s.
+Fortunately, GIS standards are much better today and the situation
+described below is rarely encountered anymore unless you dig up old
+files that have been brutalized in this way.
+
+<details>
+<summary>Defective GeoTIFF files need more special processing</summary>
+
+The section above about warping images assumes that the input GeoTIFF
+file has coordinate system metadata in it.  If that is missing, it
+won't work.
+
+It is unfortunately the case that the software in use by many
+GIS departments produces GeoTIFF files that have
+NO information about
+the coordinate system that applies to them --- they'll have just
+enough information to know what the numerical coordinates of each
+pixel are, but no information to tell you whether those coordinates are
+UTM, Lat/Lon, State Plane, or anything else.  For such maps you will
+need to determine the coordinate system by finding external files
+called "metadata" that are associated with the images.  US
+Federal datasources have a standardized file format (".fgd") that
+provides this information, but many state or university GIS departments
+just make some other format up for themselves.  Most sources of
+map data should have such metadata available, but sometimes it is a bit
+of a chore to find it.
+
+You can determine whether a .tif file has coordinate system information
+in it using the "gdalinfo" command from the GDAL suite or "listgeo" from
+the libgeotiff distribution.  If gdalinfo shows something like this:
+
+```
+  Driver: GTiff/GeoTIFF
+  Size is 5364, 7620
+  Coordinate System is `'
+  Origin = (588067.750000,5331248.500000)
+```
+
+you're the lucky owner of a file that has no coordinate system info
+(because the only thing after "Coordinate System is" is a pair of
+quotation marks).   Another dead givaway would be:
+```
+Metadata:
+     TIFFTAG_SOFTWARE=Arc/Info
+```
+which tells you that the image was processed with a piece of software
+that fails to put in all the right tags.
+
+If you get maps whose metadata say are in UTM projection but for which
+gdal indicates missing geoTIFF tags like it does in the example above, 
+xastir won't be able to display them unless you fix them up.
+Fortunately, the GDAL library tool "gdal_translate" can do the
+job.  For example, if you have a source map with metadata that
+says it's in UTM Zone 10, NAD83 datum, to make it suitable for
+Xastir to read you can do something like this:
+
+```
+gdal_translate -a_srs EPSG:26910 original.tif georeferenced.tif
+```
+
+The inclusion of the `-a_srs` option to `gdal_translate`
+forces the new tiff file to have the correct geotiff tags to
+indicate that coordinate system.
+
+The EPSG number to use for images in UTM projection with NAD83
+datum is 26900 plus the UTM zone number.  The EPSG number for UTM in
+NAD27 is 26700 plus the zone number.  The above command
+will allow Xastir to read in the image and reference it
+properly.
+
+If your maps are NOT in UTM, you must also gdalwarp, because xastir
+cannot properly display geotiffs that are in projections other than
+UTM or Geographic Coordinate System (EPSG:4326).
+
+EPSG numbers for odd-ball coordinate systems can be found at
+https://gdal.org/en/stable/proj_list/Wkt_adam.zip  (this is a very old
+file, but the numbers in it haven't changed).  A useful EPSG lookup
+site is https://epsg.io 
+
+Maps that require gdalwarp include the FAA sectionals mentioned above,
+and some topo maps in obscure state plane coordinates from various state
+GIS departments.
+</details>
+
+# Xastir can only use GeoTIFF files that are 8-bit-per-pixel with one band
+
+Some geotiff files contain multiple bands or multiple bytes per pixel.
+Xastir currently uses only BYTE format, so you may need to convert the
+geotiff file with gdal_translate.  The number of bands, bytes per
+pixel and other information about geotiff files can be obtained using
+gdalinfo.  Obviously, you need GDAL for this.
+
+<details>
+<summary>One-band, 16- or 32-bit-per-pixel</summary>
+
+The command
+
+```
+gdal_translate -ot BYTE original.tif new.tif
+```
+can convert 16 and 32 bit per pixel geotiffs to ones that can be used
+by xastir
+</details>
+
+<details>
+<summary>Multiple band, 8-bit-per-pixel</summary>
+
+The command
+```
+gdal_translate -ot BYTE -b 1 old.tif new.tif
+```
+
+can extract a single band as a grey scale layer from a multi-band
+geotiff file, but this is probably not what you really want.
+
+The command
+```
+rgb2pct.py old.tif new.tif
+```
+can create a single band palette based geotiff from a three band rgb
+tif by dithering the colors down to a small palette.  This last
+tool requires gdal built with Python support.  See the gdal
+documentation for these tools for further information.  Your system
+might include these python tools with other gdal tools, or might
+provide a separate package for the python interface.
 </details>

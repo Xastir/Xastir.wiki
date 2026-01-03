@@ -6,9 +6,7 @@ This dialog lets you select which maps will be drawn into your map
 window.
 
 * Expand Dirs:  When unselected, you will only see the names of
-  directories under the [maps directory](## "Remember this is either
-  /usr/local/share/xastir/maps or /usr/share/xastir/maps, depending on
-  how Xastir was installed").  Selected, you'll see all the files in
+  directories under the [[maps directory|Maps-Directory]].  Selected, you'll see all the files in
   that directory.
 * Some of the buttons on the bottom can be used to select all maps of a given
   type, and are probably not of general interest.  Vector maps are
