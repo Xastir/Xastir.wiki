@@ -72,7 +72,7 @@ From here it's just as if you'd saved an APRS track.
    a shapefile.  If your install is the typical one, this script is in
    /usr/local/share/xastir/scripts/object2shp.pl:
    ```
-    /usr/local/share/xastir/scripts/object2shp.pl ~/.xastir/object.log m
+    /usr/local/share/xastir/scripts/object2shp.pl ~/.xastir/object.log myshape
    ```
    This requires the four shapelib utilities "dbfcreate", "shpcreate",
    "shpadd", and "dbfadd" that should come with shapelib.
