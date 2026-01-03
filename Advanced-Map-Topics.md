@@ -132,6 +132,17 @@ can't deal with neatlines that aren't straight lines.
 Generally speaking, maps that have been warped this way are not easy
 to make into seamlessly stitched mosaics in Xastir.
 
+<details>
+<summary>Using "gdal raster reproject" instead</summary>
+
+More recent versions of gdal have a "gdal" top-level application with
+"raster" and "vector" options that can do the same thing that older,
+single-function gdal programs used to do (and still exist to do).
+
+The equivalent of the gdalwarp program is `gdal raster reproject`.
+Its [documentation](https://gdal.org/en/stable/programs/gdal_raster_reproject.html#gdal-raster-reproject) can tell you how to use it.
+</details>
+
 # Seamless stitching of warped maps
 
 Maps with curved neatlines (i.e. those that have been warped from some
