@@ -2,6 +2,7 @@
 
 # Welcome to Xastir
 
+* [[Why Choose Xastir?|Why-Choose-Xastir]]
 * [[Major Features of Xastir|Major-Features]]
 * [[Installing Xastir|Installing-Xastir]]
    * [[System Specific Install Notes|System-Specific-Install-Notes]]
