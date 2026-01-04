@@ -1,4 +1,5 @@
-![](Images/icon.svg)  Welcome to Xastir
+<img src="Images/icon.png" width="64" height="64">
+Welcome to Xastir
 * [[Major Features of Xastir|Major-Features]]
 * [[Installing Xastir|Installing-Xastir]]
    * [[System Specific Install Notes|System-Specific-Install-Notes]]
