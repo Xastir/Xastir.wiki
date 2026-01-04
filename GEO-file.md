@@ -122,3 +122,13 @@ using [gdal](https://gdal.org) tools and other real GIS products, but is an
 [[advanced map topic|Advanced-Map-Topics]].
 
 </details>
+
+# Other uses of .geo files
+
+The use of .geo files described so far is the original method of using
+them, to define a crude georeferencing method for static image files.
+
+.geo are also used for [[Web Map Service|WMS]] and [[OpenStreetMap]]
+online mapping, but the format of the geo file is very different.  Use
+of the .geo file for those purposes is described on the own pages for
+those map types.
