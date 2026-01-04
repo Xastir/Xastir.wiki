@@ -138,7 +138,22 @@ these packages for which both are available.
 | Berkeley DB version 5 or 18.1 | Enables caching of some online map imagery|
 | cJSON  | Enables on-line address lookup with Nominatim (also requires  curl)|
 | GPSMan and gpsmanshp | Permits downloading of GPS tracks from handheld units|
-| libwebp | digital image manipulation (eg maps)|
+
+<details>
+<summary>That list only includes packages we actually use directly</summary>
+
+The list above are the libraries Xastir uses itself.  Some of these
+libraries have their own dependencies, and we have not included those
+here.  Most package management systems automatically pull in all the
+dependencies of that package when you install them, and that is the
+case for all of the systems for which we've got system-specific
+install instructions so far.
+
+Should some system have a package management system that doesn't pull
+in all the packages automatically we need to document that in a
+[[system-specific install note|System-Specific-Install-Notes]] rather
+than in this main list.
+</details>
 
 <details>
 <summary>Alternatives to consider</summary>
