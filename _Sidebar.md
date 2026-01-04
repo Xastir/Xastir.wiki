@@ -34,4 +34,5 @@
         * [[Scanned Maps|GEO-File]]
       * Online maps
         * [[Web Map Service|WMS]]
+        * [[OpenStreetMap]]
     * [[Advanced Map Topics|Advanced-Map-Topics]]
