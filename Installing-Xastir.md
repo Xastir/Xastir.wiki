@@ -138,6 +138,7 @@ these packages for which both are available.
 | Berkeley DB version 5 or 18.1 | Enables caching of some online map imagery|
 | cJSON  | Enables on-line address lookup with Nominatim (also requires  curl)|
 | GPSMan and gpsmanshp | Permits downloading of GPS tracks from handheld units|
+| libwebp | digital image manipulation (eg maps)|
 
 <details>
 <summary>Alternatives to consider</summary>
