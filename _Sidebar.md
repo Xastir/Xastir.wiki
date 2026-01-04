@@ -1,6 +1,6 @@
 <img src="Images/icon.png" width="64" height="64"/>
 
-Welcome to Xastir
+# Welcome to Xastir
 
 * [[Major Features of Xastir|Major-Features]]
 * [[Installing Xastir|Installing-Xastir]]
