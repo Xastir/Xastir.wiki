@@ -66,11 +66,12 @@ the map by adding additional lines to the .geo file
    in your home directory so that they can be reused when needed
    without having to download them all the time.
  * `OSM_OPTIMIZE_KEY`: takes an X KeySym value for a key that can be
-   pressed to change Xastir's zoom level to be exactly an
+   pressed to change Xastir's zoom level to correspond exactly to an
    OpenStreetMap zoom level.  If Xastir's zoom level is between two
    OpenStreetMap zoom levels, the tiles are stretched to fit.
-   Pressing this key will make sure that the tiles are used without
-   stretching.   For reference, the "F4" key is X KeySym value 65473,
+   Pressing this key after adjusting Xastir's center or zoom level
+   will make sure that the tiles are used without stretching.   For
+   reference, the "F4" key is X KeySym value 65473,
    and this value is used in all of our provided OSM .geo files.
 
 ## There is a template for an OSM geo file in the Xastir source directory
