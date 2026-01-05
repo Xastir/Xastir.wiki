@@ -31,6 +31,7 @@
       * Offline maps
         * [[GNIS]]
         * [[ESRI Shapefile]]
+           * [[DBFAWK]]
         * [[GeoTIFF]]
         * [[Scanned Maps|GEO-File]]
       * Online maps
