@@ -37,3 +37,5 @@
         * [[Web Map Service|WMS]]
         * [[OpenStreetMap]]
     * [[Advanced Map Topics|Advanced-Map-Topics]]
+* [[Contributing to the project|Contributing]]
+    * [[Coding Standard|Coding-Standard]]

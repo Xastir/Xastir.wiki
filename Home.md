@@ -14,6 +14,7 @@ The most important documents for a new user that we currently have available her
 * [[Installing Xastir|Installing-Xastir]]
 * [[Operating Xastir|Operating]]
 * [[Xastir Mapping Overview|Xastir-Mapping-Overview]]
+* [[Contributing]] your effort to the project
 
 Other pages may be visited using the sidebar on the right.
 
