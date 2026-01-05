@@ -8,23 +8,33 @@ However, there are lots of good open source tools for converting maps
 from one format to another, and these can be used to get maps you can
 use in Xastir for offline operation.
 
-*THIS FILE IS CURRENTLY JUST A PLACE HOLDER FOR WHEN WE REALLY
-DOCUMENT STUFF!*
+The most fully-featured library for GIS data manipulation is the
+Geospatial Data Abstraction Layer (GDAL) library and the tools it
+provides.
+
+Find it at [its web site](https://gdal.org).
+
+Most Linux systems have gdal available in package management.  You may
+need to install both a library and a binary package to get the whole
+thing, and on some systems need a separate package to get the tools
+that are written in python.  We have tried to enumerate those in our
+[[System Specific Install Notes]] page.
 
 # Vector map conversion with ogr2ogr
 
-Document ogr2ogr here.  Discuss SRS issues.
+ogr2ogr and "gdal vector" are tools provided with gdal that manipulate
+vector data.  You can use these tools to convert vector data in a
+format Xastir can't read into shapefiles that Xastir can use.  See the
+documentation https://gdal.org/en/stable/programs/index.html
 
 # Raster map conversion wigh gdal
 
-The modern tool is "gdal convert", there used to be a different tool
-in older gdals that we referenced in the old documentation.
+There are several tools provided with gdal that allow manipulation of
+raster (image) map data.   See
+https://gdal.org/en/stable/programs/index.html for all the details.
 
-Discuss coordinate system issues: Xastir's GeoTIFF format support is
-tightly optimized for USGS GeoTIFF format, though it is fairly general
-and not limited to that use.  But we MUST have them either in UTM or
-EPSG:4326 geographic coordinates.  Other coordinate systems can be
-read but will be improperly rendered.
+Of particular interest may be "gdal raster convert" and "gdal raster
+reproject".
 
 # Using GIS programs with Xastir
 
@@ -32,8 +42,6 @@ You can use a GIS program (QGIS, ESRI ArcGIS, GRASS GIS, etc.) to
 create, edit, or convert geographic information into a form Xastir can
 consume.  You have to learn how to use those programs yourself, as the
 learning curves are often steep.
-
-Good luck with that.
 
 # map conversion tools provided with Xastir
 

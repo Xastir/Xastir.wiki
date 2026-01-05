@@ -5,7 +5,12 @@ There are ways.
 
 ## Download a GPS track
 
-TBD
+TBD.  We used to recommend GPSMan, but none of our current users use
+this anymore.  If you can get your GPS data pulled off into a GPX
+file, there are many ways to convert this into a shapefile.   See
+[[Map Converters]], as this is just the sort of job that `ogr2ogr`
+lives for.  We also have a [[Helper Script]] called "gpx2shape" that
+might do the trick for you.
 
 ## Have someone travel a route and save their APRS track log
 
@@ -13,13 +18,13 @@ TBD
 <summary>You can use Xastir's "Save Track" feature to create a shapefile map of
 an APRS station's track log.</summary>
 
-You can travel along a given route (or
-have an APRS co-conspirator do so) and observe the track on Xastir's
-display.   When the route is complete, right-click on the station's
+You can travel along a given route (or have an APRS co-conspirator do
+so) transmitting APRS packets and observe the track on Xastir's
+display.  When the route is complete, right-click on the station's
 icon, select "Station Info", and click the "Store Track" button.
 
 A shapefile named
-`WeekDay_Mon_Day_Hour_Min_Sec_Zone_Year_CALLSN-SSID_APRS_Trail_Red.shp` and
+`WeekDay_Month_Day_Hour_Min_Sec_TZone_Year_CALLSN-SSID_APRS_Trail_Red.shp` and
 its associated DBF and PRJ files will be created in the
 .xastir/tracklogs directory of your home directory.
 
@@ -59,7 +64,7 @@ From here it's just as if you'd saved an APRS track.
 > you may find your object moving back to a prior position.  It is
 > best if you do this work with transmit disabled for objects, which
 > can be done by selecting the "Disable Transmit: Objects/Items" in
-> the Interface menu
+> the Interface menu.
 </details>
 
 ## Use Xastir and one of its scripts to create point maps from objects

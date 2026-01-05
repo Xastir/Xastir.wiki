@@ -450,3 +450,38 @@ documentation for these tools for further information.  Your system
 might include these python tools with other gdal tools, or might
 provide a separate package for the python interface.
 </details>
+
+# Chopping up a big shapefile into smaller "tiles"
+
+While Xastir does use a fairly efficient method of reading shapefiles
+so that it doesn't try to read parts of the file that are clearly
+outside the current map frame, a very large shapefile (say, covering
+the entire world) may render relatively slowly when one is zoomed in
+at, say, city level.
+
+It might be desirable to chop that shapefile up into smaller files,
+each covering a smaller geographic area.
+
+This is best done with GDAL tools, and the user is referred to the
+[gdal vector clip](https://gdal.org/en/stable/programs/gdal_vector_clip.html#gdal-vector-clip)
+documentation.  This tool can split a shapefile up by geographic area,
+but it can also be used to split a shapefile up according to the
+attributes of records.  It is very powerful.
+
+# Using a GIS to explore map data
+
+We recommend [QGIS](https://qgis.org/) as an open-source, fully
+featured GIS system.
+
+# Converting maps from unsupported formats into formats Xastir can read
+
+See [[Map Converters|Map-Converters]].
+
+#  For further reading about mapping
+
+These links need expanding.  At the moment, the one link that's here
+is the only one that still exists that was recommended by our old
+README.MAPS document.
+
+ *  [Geodesy for the Layman](http://www.ngs.noaa.gov/PUBS_LIB/Geodesy4Layman/toc.htm) It's old, but it still exists.
+

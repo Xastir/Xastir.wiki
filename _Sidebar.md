@@ -26,6 +26,8 @@
         * [[Interface Control|Interface-Control]]
      * [[Help|Help-Menu]]
    * [[Interface Setup|Interface-Setup]]
+   * Miscellaneous operating topics
+     * [[Using APRS Objects|APRS-Object]]
 * [[Xastir Mapping Overview|Xastir-Mapping-Overview]]
    * Supported Map Types
       * Offline maps
@@ -34,9 +36,12 @@
            * [[DBFAWK]]
         * [[GeoTIFF]]
         * [[Scanned Maps|GEO-File]]
+        * [[Mapping Links]]
       * Online maps
         * [[Web Map Service|WMS]]
         * [[OpenStreetMap]]
+      * [[Create your own maps]]
     * [[Advanced Map Topics|Advanced-Map-Topics]]
+        * [[Map Converters]]
 * [[Contributing to the project|Contributing]]
     * [[Coding Standard|Coding-Standard]]

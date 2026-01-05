@@ -296,11 +296,8 @@ now, let's say that one can find useful shapefiles through local
 government agencies, university geography departments, and many other
 sources.
 
-GeoTIFF raster maps are often a good offline resource, but the
-agencies that produced them are rapidly moving to GeoPDF instead, and
-Xastir doesn't support that format directly.  Use of external tools to
-produce GeoTIFF files out of GeoPDF can help here.  We should document
-that on another page.
+We will try to collect links to good map sources on our [[Mapping Links]]
+page.
 
 ## Create your own maps
 
