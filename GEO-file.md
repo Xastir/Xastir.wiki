@@ -45,6 +45,28 @@ IMAGESIZE width height
 where (x0,y0) and (x1,y1) are in pixel coordinates and (lon0,lat0) and
 (lon1,lat1) are in decimal degrees.  Width and height are in pixels.
 
+## Additional .geo file lines
+
+While the four lines above are absolutely necessary to register a map
+image to Xastir's screen, you can add a few other optional lines.
+
+  * REFRESH: The number following the REFRESH on this line is how
+    often Xastir should reaccess the file for display, in seconds.
+    Useful if the image is dynamic and needs to be reread.
+  * TRANSPARENT:  A 24-bit hexidecimal number following this keyword
+    is used to tell Xastir to skip any pixel whose color matches,
+    making the map transparent in its place.  Multiple lines can be
+    given to tell Xastir to ignore more than one color.  0xFFFFFF
+    is a pure white that is often a good color to have here.
+  * CROP: followed by four integers, tells Xastir to crop the image to
+    the box whose upper left corner's coordinates are the first two
+    integers and whose lower right corner is the second pair.
+  * GAMMA, CONTRAST, NEGATE, EQUALIZE, NORMALIZE, LEVEL, MODULATE:
+    These options are used to pass GraphicsMagick manipulations down
+    to the library.
+
+## Example
+
 <details>
 <summary>An example of a user-created map</summary>
 
