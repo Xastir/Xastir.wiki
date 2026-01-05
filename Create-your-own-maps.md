@@ -9,7 +9,7 @@ TBD.  We used to recommend GPSMan, but none of our current users use
 this anymore.  If you can get your GPS data pulled off into a GPX
 file, there are many ways to convert this into a shapefile.   See
 [[Map Converters]], as this is just the sort of job that `ogr2ogr`
-lives for.  We also have a [[Helper Script]] called "gpx2shape" that
+lives for.  We also have a [[Helper Script|Helper-Scripts]] called "gpx2shape" that
 might do the trick for you.
 
 ## Have someone travel a route and save their APRS track log
