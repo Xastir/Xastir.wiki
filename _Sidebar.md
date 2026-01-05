@@ -8,7 +8,9 @@
    * [[System Specific Install Notes|System-Specific-Install-Notes]]
 * [[Operating Xastir|Operating]]
    * [[Quick start|Operating-Quickstart]]
-   * Menus
+   * <details>
+     <summary>Menus</summary>
+
      * [[File|File-Menu]]
         * [[Configure|Configure-Xastir]]
      * [[View|View-Menu]]
@@ -25,6 +27,7 @@
      * [[Interface|Interface-Menu]]
         * [[Interface Control|Interface-Control]]
      * [[Help|Help-Menu]]
+     </details>
    * [[Interface Setup|Interface-Setup]]
    * Miscellaneous operating topics
      * [[Using APRS Objects|APRS-Object]]
