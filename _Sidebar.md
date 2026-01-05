@@ -33,16 +33,22 @@
      * [[Using APRS Objects|APRS-Object]]
 * [[Xastir Mapping Overview|Xastir-Mapping-Overview]]
    * Supported Map Types
-      * Offline maps
+      * <details>
+        <summary>Offline maps</summary>
+
         * [[GNIS]]
         * [[ESRI Shapefile]]
            * [[DBFAWK]]
         * [[GeoTIFF]]
         * [[Scanned Maps|GEO-File]]
         * [[Mapping Links]]
-      * Online maps
+        </details>
+      * <details>
+        <summary>Online maps</summary>
+
         * [[Web Map Service|WMS]]
         * [[OpenStreetMap]]
+        </details>
       * [[Create your own maps]]
     * [[Advanced Map Topics|Advanced-Map-Topics]]
         * [[Map Converters]]
