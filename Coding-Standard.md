@@ -112,7 +112,8 @@ must rebuild 'configure' by rerunning the "bootstrap.sh" script.
 
 To bump the version number, change AC_INIT in configure.ac and then
 run bootstrap.
-== Language Files ==
+
+## Language Files
 
 If adding lines to one of the config/language* files, please add the
 same line to the other language files in English.  Translators will
