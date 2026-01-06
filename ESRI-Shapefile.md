@@ -2,7 +2,8 @@
 
 By far, the most useful vector map (point, line, polygon) format in
 Xastir is the [ESRI Shapefile](https://en.wikipedia.org/wiki/Shapefile)
-format.
+format.  "ESRI" is the name of the company that created the format for
+their products.
 
 Shapefiles are a format originally intended for use in ESRI GIS
 products, but have become adopted as a simple format by many creators
@@ -95,3 +96,12 @@ can transform the shapefile's coordinates into those that Xastir can
 use.
 
 This is an [[advanced map topic|Advanced-Map-Topics]].
+
+# Many agencies that produced shapefiles are moving to other more modern formats
+
+While the ESRI Shapefile is still in widespread use, many producers of
+GIS data are moving to other, more flexible formats such as
+[GeoPackage](https://mapscaping.com/shapefiles-vs-geopackage/).
+Xastir cannot read these files, but [GDAL](https://gdal.org) provides
+a means of creating shapefiles from these formats.  See [[Map
+Converters]].

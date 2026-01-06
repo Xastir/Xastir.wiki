@@ -22,7 +22,7 @@ that are written in python.  We have tried to enumerate those in our
 
 # Vector map conversion with ogr2ogr
 
-ogr2ogr and "gdal vector" are tools provided with gdal that manipulate
+ogr2ogr and `gdal vector` are tools provided with gdal that manipulate
 vector data.  You can use these tools to convert vector data in a
 format Xastir can't read into shapefiles that Xastir can use.  See the
 documentation https://gdal.org/en/stable/programs/index.html
@@ -33,8 +33,8 @@ There are several tools provided with gdal that allow manipulation of
 raster (image) map data.   See
 https://gdal.org/en/stable/programs/index.html for all the details.
 
-Of particular interest may be "gdal raster convert" and "gdal raster
-reproject".
+Of particular interest may be `gdal raster convert` and `gdal raster
+reproject`.
 
 # Using GIS programs with Xastir
 
