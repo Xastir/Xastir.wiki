@@ -21,10 +21,10 @@ no way directly compatible with awk itself.
 DBFAWK was written for Xastir by Alan Crosswell, N2YGK, and has been
 part of the Xastir code base since 2003.
 
-DBFAWK has never been thoroughly documented since then except in
-comments in some of the ".dbfawk" files that come with Xastir for
-rendering commonly available shapefiles.  This document is an attempt
-to rectify that.
+DBFAWK was only documented a bit in the README.MAPS file, which then
+referred users to read some of the ".dbfawk" files that come with
+Xastir for rendering commonly available shapefiles.  This document is
+an attempt to consolidate that information in one place.
 
 # Pre-rolled DBFAWK files
 
@@ -147,3 +147,53 @@ many ".dbfawk" files in "config" directory of the Xastir source code.
 The complete list of variables you can set from a dbfawk file are
 given in [[the tutorial|HowTo:-DBFAWK]].
 
+# There is a tool provided for testing out dbfawk files
+
+The `testdbfawk` program is installed when you install Xastir.  It is
+useful for checking how shapefiles will be processed.
+
+
+testdbfawk takes the following command line syntax:
+```
+  testdbfawk --help
+    Prints command line usage
+  testdbfawk -D directory -d file.dbf
+    Scans directory for dbfawk files with signatures matching file.dbf,
+    runs the dbfawk program that matches if it's found.
+  testdbfawk -f file.dbfawk -d file.dbf
+    runs the dbfawk file "file.dbfawk" over the dbf file "file.dbf"y
+```
+
+`testdbfawk` is rigid about how it expects its command line arguments.
+The `-d file.dbf` specifying the shapefile to test must be last, the
+argument that specifies how to find the dbfawk file (`-D` or `-f`)
+must be first.
+
+`testdbfawk` sends all of its output to the standard error stream, so
+if you try to redirect it through a pipe to a paging program, you have
+to redirect the error stream, too.  For the bash shell, that's done
+via the `2>&1` shell option, as in:
+
+```
+testdbfawk [arguments] 2>&1 | less
+```
+
+# DBFAWK hints and kinks
+
+From our old README.MAPS file, from N2YGK himself:
+
+You have to think like an awk programmer and realize that the order
+that rules are listed matters, that it's important to use "next"
+as soon as it makes sense so other rules aren't looked at
+unnecessarily and, to use "skip" when you want to fix bad dbf
+data.  For example, my county's Tiger/Line maps have several
+coding errors where a segment of a main highway is incorrectly
+labeled as a local street.  This rule overrides one of those
+incorrect records:
+
+```
+# This Furnace Dock Rd segment is really Rt 9!
+/^TLID=139773160$/ {name="Briarcliff-Peekskill Pky"; display_level=8192; label_level=512; color=4; lanes=4; skip;}
+```
+
+TLID is the Tiger/Line ID which is the unique identifier for this segment.
