@@ -6,6 +6,15 @@ general purpose capability that can be used to access any WMS server
 you have a need for, so long as it supports the GetMap and VERSION=
 keywords, and must support the older version URLS (1.1.1 or 1.0.0).
 
+# Requirements for using Web Map Services
+
+You must have [curl](https://curl.se/) and
+[GraphicsMagick](https://graphicsmagick.sourceforge.io/) installed for
+this process to work.  The former is used to handle to the web
+interaction, the latter to display the images that are returned.
+These packages are in the package management systems of most operating
+systems.  See [[Installing Xastir]].
+
 ## Ready-to-use online maps
 
 Xastir installs several files that allow access to WMS servers that we

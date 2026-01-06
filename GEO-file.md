@@ -10,6 +10,15 @@ latitude/longitude coordinates in the real world.  This is done by
 crafting a ".geo" file that contains the necessary georeferencing
 information and the name of the image file to display.
 
+# Requirements for using image files as maps with .geo
+
+Processing of image files in Xastir is done through the
+[GraphicsMagick](https://graphicsmagick.sourceforge.io/) package,
+which must be installed at the time Xastir is built for this to work.
+GraphicsMagick is present in the package management systems of most
+operating systems, and will pull in many other packages as
+dependencies.  See [[Installing Xastir]].
+
 ## Format of a .geo file
 
 A .geo file contains four important pieces of information:

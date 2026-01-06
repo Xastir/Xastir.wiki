@@ -11,6 +11,15 @@ relative to other features in the world.
 
 Xastir supports reading a limited set of such images.
 
+# Requirements for using GeoTIFF files
+
+The GeoTIFF feature requires that you have the
+[libgeotiff](https://github.com/OSGeo/libgeotiff) library installed.
+This library has its own prerequisites, including the TIFF library and
+the PROJ projection library.   See [[Installing Xastir]].  Most
+operating systems have this package in their package management
+systems, and installing that package should pull in all its prerequisites.
+
 # Using GeoTIFF maps
 
 If your GeoTIFF file is one of the types Xastir can read, just put it

@@ -1,5 +1,16 @@
 # Using OpenStreetMap online servers
 
+# Requirements for using OpenStreetMap servers
+
+You must have [curl](https://curl.se/) and
+[GraphicsMagick](https://graphicsmagick.sourceforge.io/) installed for
+this process to work.  The former is used to handle to the web
+interaction, the latter to display the images that are returned.
+These packages are in the package management systems of most operating
+systems.  See [[Installing Xastir]].
+
+# Ready to use OpenStreetMap servers
+
 Xastir comes with three files that allow immediate access to online
 [OpenStreetMap](https://www.openstreetmap.org) ("OSM") and compatible
 tile servers.  These are: 

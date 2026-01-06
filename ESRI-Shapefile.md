@@ -36,7 +36,8 @@ to copy all of the files that have the same base name.
 ## Requirements for using shapefiles
 
 You must have the shapelib library and pcre2 installed in order to use
-ESRI Shapefile maps.  See [[Installing Xastir|Installing-Xastir]].
+ESRI Shapefile maps.  These packages are in most operating system's
+package management systems.   See [[Installing Xastir|Installing-Xastir]].
 
 ## How Xastir uses Shapefiles
 

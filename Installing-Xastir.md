@@ -126,18 +126,32 @@ these packages for which both are available.
 
 | Package | What it does for you |
 | ------- | -------------------- |
-| gv and ghostscript | Enables map printing|
-| libXpm | Enables creation of map snapshots for display and printing |
-| GraphicsMagick |Enables access to many formats of map images|
-| curl  |Enables access to the web to download maps or other data|
-| shapelib |Enables display of vector maps in [[ESRI Shapefile]] format (requires pcre2 as well)|
-| pcre2 | Enables control of how shapefile maps are displayed|
-| libgeotiff | Enables display of raster maps in Geotiff format|
+| [gv](https://www.gnu.org/software/gv/) and [ghostscript](https://ghostscript.com/) | Enables map printing|
+| [libXpm](https://www.freedesktop.org/Software/xlibs) | Enables creation of map snapshots for display and printing |
+| [GraphicsMagick](https://graphicsmagick.sourceforge.io/) |Enables access to many formats of map images|
+| [curl](https://curl.se/)  |Enables access to the web to download maps or other data|
+| [shapelib](https://shapelib.maptools.org/) |Enables display of vector maps in [[ESRI Shapefile]] format (requires pcre2 as well)|
+| [pcre2](https://www.pcre.org/) | Enables control of how shapefile maps are displayed|
+| [libgeotiff](https://github.com/OSGeo/libgeotiff) | Enables display of raster maps in Geotiff format|
 | ax25-apps, ax25-doc, ax25-tools, libax25 | Enables Linux kernel mode AX.25 for sharing/access of KISS TNC devices|
-| festival |Enables text-to-speech options|
-| Berkeley DB version 5 or 18.1 | Enables caching of some online map imagery|
-| cJSON  | Enables on-line address lookup with Nominatim (also requires  curl)|
-| GPSMan and gpsmanshp | Permits downloading of GPS tracks from handheld units|
+| [festival](https://www.cstr.ed.ac.uk/projects/festival/) |Enables text-to-speech options|
+| [Berkeley DB](https://www.oracle.com/database/berkeley-db/) version 5 or 18.1 | Enables caching of some online map imagery|
+| [cJSON](https://github.com/DaveGamble/cJSON)  | Enables on-line address lookup with Nominatim (also requires  curl)|
+| [GPSMan](https://gpsman.sourceforge.net/) and [gpsmanshp](https://gpsmanshp.sourceforge.net/) | Permits downloading of GPS tracks from handheld units|
+
+<details>
+<summary>Links in the list above are to the project pages for those libraries</summary>
+The links above are to the main project pages for each library we
+list.  These are useful to read about the project and what it does, or
+to obtain source code for building the libraries yourself.
+
+It is now extremely rare for you to have to build any of these
+libraries yourself, as most operating systems just have them prebuilt
+in their package management system (albeit often with slight
+variations in the names of the package that can make them a chore to
+locate --- we have tried to help where we can with our
+[[System Specific Install Notes]] collection).
+</details>
 
 <details>
 <summary>That list only includes packages we actually use directly</summary>

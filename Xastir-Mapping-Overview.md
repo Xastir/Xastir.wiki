@@ -154,8 +154,8 @@ formats.
 | [[image files]] | Any form of image file supported by GraphicsMagick | GraphicsMagick and a .geo file to provide georeferencing |
 | [[GeoTIFF]] files | TIFF files with extra georeferencing information tags | libgeotiff |
 | [[ESRI Shapefile]] | Point, line, and polygon GIS data | shapelib, pcre2, and a dbfawk file to direct how Xastir should draw them |
-| Online [[WMS]] servers | Access to standard Web Map Service servers | cURL, GraphicsMagick, optionally Berkeley DB for caching of files |
-| Online [[OpenStreetMap]] servers | Open source maps in tiled images | cURL, GraphicsMagick |
+| Online [[WMS]] servers | Access to standard Web Map Service servers | curl, GraphicsMagick, optionally Berkeley DB for caching of files |
+| Online [[OpenStreetMap]] servers | Open source maps in tiled images | curl, GraphicsMagick |
 | APRSDos/WinAPRS maps | Vintage maps from the early days of APRS| built in |
 | [[GNIS]] data | USGS Geographic Names Information System files | Built in |
 
@@ -204,7 +204,7 @@ the [[maps directory|Maps-Directory]]:
 <details>
 <summary>More on online maps</summary>
 
-Online maps are downloaded using the "cURL" library (libcurl) by
+Online maps are downloaded using the "curl" library (libcurl) by
 posting an http request to some map server.  The images themselves are
 processed using GraphicsMagick calls.  Thus, use of online maps
 requires that you have both of these libraries linked into Xastir.
