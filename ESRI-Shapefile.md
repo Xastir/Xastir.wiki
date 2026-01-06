@@ -13,6 +13,26 @@ Shapefiles can contain point, line, or polygon features.  Xastir
 supports most of the possible types of shapefiles, with the exception
 of "Multipoint" files.
 
+<details>
+<summary>"shapefiles" are actually _at least_ three separate files</summary>
+
+While we call them "shapefiles", a shapefile is actually a collection
+of multiple files:  `.shp`, `.shx`, and `.dbf`.  The first contains
+the actual coordinate pairs needed for each shape in the data layer,
+the second is an index file, and the third holds the attributes for
+each shape in the collection.  These three files are essential to the
+function of the shapefile and must all be present.
+
+There are often extra files included that are not part of the
+shapefile standard but may also be very important (such as a `.prj`
+file containing information about the coordinate system, and usually
+some form of metadata file documenting the source of the data and
+other important data about the data).
+
+When copying shapefiles from one location to another, it is important
+to copy all of the files that have the same base name.
+</details>
+
 ## Requirements for using shapefiles
 
 You must have the shapelib library and pcre2 installed in order to use
