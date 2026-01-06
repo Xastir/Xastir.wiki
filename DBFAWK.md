@@ -116,10 +116,9 @@ variable=value;
 
 # These lines are almost never used, but the actions in END_RECORD
 # would be executed after all processing of a record is complete
-# END actions would be executed once per DBF file after the entire
-# file is processed.  No current DBFAWK files in Xastir ever use these.
-# END_RECORD {action; ...}
+# END actions would be executed after all processing of a single field
 # END {action;}
+# END_RECORD {action; ...}
 ```
 
 ## dbfawk rules
