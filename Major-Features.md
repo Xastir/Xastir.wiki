@@ -67,7 +67,7 @@ can be shared beyond the APRS system.
 
 Xastir's developers include several who are or were active search and
 rescue volunteers, and Xastir has a robust feature set specifically
-intended for Search and Rescue use.  These are be documented
+intended for Search and Rescue use.  These are shown
 at [[Search and Rescue|SAR]].
 
 ## We support multiple languages
