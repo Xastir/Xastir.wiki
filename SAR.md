@@ -496,3 +496,6 @@ Xastir's capability, but have not been done yet.
 
 * [[Major Features]] Summary page of the major features within Xastir.
 * A talk on [deploying Xastir to support SAR](http://www.aa3sd.net/talks/aprs_plug/aprs_for_gpsar_plug.html)
+* A [libreoffice presentation](https://pages.swcp.com/~russo/APRS2012.odp)
+  on using APRS in search and rescue, from a 2012 SAR conference in
+  New Mexico.  You must have Libreoffice Impress to view it.
