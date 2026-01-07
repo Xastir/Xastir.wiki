@@ -1,31 +1,10 @@
 # Major Features of Xastir
 
+## We support many map formats
 
-## We support multiple languages
-
-See `xastir -h` for the list.  Some of these language translations are
-incomplete and we welcome contributions.  Use the pull request
-mechanism.
-
-## We support a number of different weather stations
-
-Xastir has direct support for several brands of serial weather
-stations, and can connect to daemons that provide support for others.
-
-* Peet Brothers Ultimeter 2000 (logging mode)
-* Peet Brothers Ultimeter 2000 (Packet mode)
-* Peet Brothers U-II
-* Radio Shack WX-200/Huger WM-918/Oregon Scientific WM-918
-* Qualimetrics Q-Net
-* Networked Radio Shack/Huger/Oregon Scientific weather stations using  [wx200d daemon](http://wx200d.sourceforge.net). WX-200/WM-918/WMR-918/WMR-968.
-* Networked Dallas/AAG/Texas Weather Instruments One-Wire weather stations using One-Wire Weather (OWW) daemon or other WX program with a port that supplies Arne Henriksen format weather strings.
-* Davis weather stations, including Vantage Pro, via mysql and the
-  [Meteo daemon](http://meteo.othello.ch/), through a small daemon in
-  the [[Davis]] directory of Xastir's source code.
-* LaCrosse weather stations, via mysql and the [Open2300 package](http://www.lavrsen.dk/twiki/bin/view/Open2300) using a
-  small daemon in the [[LaCrosse]] directory of Xastir's source code.
-* [WeeWx](https://weewx.com/)'s wxnow.txt format via a daemon using
-  the [[wxnowsrv.pl]] script included with Xastir
+Xastir supports many formats for online and offline use.  Read all
+about it in
+[[Mapping Overview|Xastir-Mapping-Overview]].
 
 ## We support many different types of TNC hardware and software
 
@@ -54,17 +33,48 @@ and those alerts are fed into the APRS Internet Service somehow, and your
 country's agency produces [[shapefiles|ESRI-Shapefile]] data that
 corresponds to the alert areas, then Xastir can highlight regions
 under alert with colors and stippling that indicate the severity and
-type of alert.
+type of alert and provide a dialog box to show the details of the alert.
 
 The United States National Weather Service provides such shapefiles,
 and alerts for the United States are fed into the APRS-IS, so this
 feature definitely works in the U.S.   Other countries used to do more
 of this but at the moment we don't have scripts to obtain that data.
 
-## We support many map formats
+## We support a number of different weather stations
 
-Documentation for all of this is still in the works on this wiki, but
-youc an start reading about it in the [[Mapping Overview|Xastir-Mapping-Overview]].
+Xastir has direct support for several brands of serial weather
+stations, and can connect to daemons that provide support for others.
+You can also register your station with the [Citizens Weather Observer
+Program](https://www.weather.gov/cle/CWOP) so that your weather data
+can be shared beyond the APRS system.
+
+* Peet Brothers Ultimeter 2000 (logging mode)
+* Peet Brothers Ultimeter 2000 (Packet mode)
+* Peet Brothers U-II
+* Radio Shack WX-200/Huger WM-918/Oregon Scientific WM-918
+* Qualimetrics Q-Net
+* Networked Radio Shack/Huger/Oregon Scientific weather stations using  [wx200d daemon](http://wx200d.sourceforge.net). WX-200/WM-918/WMR-918/WMR-968.
+* Networked Dallas/AAG/Texas Weather Instruments One-Wire weather stations using One-Wire Weather (OWW) daemon or other WX program with a port that supplies Arne Henriksen format weather strings.
+* Davis weather stations, including Vantage Pro, via mysql and the
+  [Meteo daemon](http://meteo.othello.ch/), through a small daemon in
+  the [[Davis]] directory of Xastir's source code.
+* LaCrosse weather stations, via mysql and the [Open2300 package](http://www.lavrsen.dk/twiki/bin/view/Open2300) using a
+  small daemon in the [[LaCrosse]] directory of Xastir's source code.
+* [WeeWx](https://weewx.com/)'s wxnow.txt format via a daemon using
+  the [[wxnowsrv.pl]] script included with Xastir
+
+## We have a number of features designed specifically for use in Search and Rescue
+
+Xastir's developers include several who are or were active search and
+rescue volunteers, and Xastir has a robust feature set specifically
+intended for Search and Rescue use.  These are be documented
+at[[Search and Rescue|SAR]].
+
+## We support multiple languages
+
+See `xastir -h` for the list.  Some of these language translations are
+incomplete and we welcome contributions.  Use the pull request
+mechanism.
 
 ## We can deal with many different coordinate system formats
 
@@ -79,7 +89,4 @@ youc an start reading about it in the [[Mapping Overview|Xastir-Mapping-Overview
 * UMS, Universal Map System (output only via "coord-convert.pl"
   script)
 
-## We have a number of features designed specifically for use in Search and Rescue
-
-They are/will be documented at[[Search and Rescue|SAR]].
 
