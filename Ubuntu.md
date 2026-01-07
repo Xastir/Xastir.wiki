@@ -1,8 +1,26 @@
-# Installing Xastir on Ubuntu
+# Installing Xastir on Ubuntu, Raspberry Pi OS and other Debian Variants
 
 These are the system-specific installation instructions for Ubuntu
-24.04 LTS.  They are probably valid for other releases of Ubuntu, and
-are very likely close for other Debian variants (including Raspbian).
+24.04 LTS.  The Xastir team tests on this platform through Github
+Actions every time any change is made to the code, and these are the
+precise packages the action installs each time.
+
+We have confirmed that the install instructions here are also correct
+for the latest Rasbperry Pi OS based on Debian 13 ("Trixie").
+
+> [!IMPORTANT]
+> It has been reported that Xastir performs very poorly on Raspberry
+> Pi when Wayland is enabled.  It has been found to be very slow
+> starting up and in all user interactions.  This has been confirmed
+> by developers on a Raspberry Pi 3b running Trixie.
+>
+> For the purposes of using Xastir on the Raspberry Pi, you are much better
+> off running the X desktop environment instead of Wayland, which can be
+> configured using `raspi-config` in the Advanced options.  Xastir is
+> much more responsive in that case.
+
+They are probably valid for other releases of Ubuntu, and
+are very likely close for other Debian variants.
 
 As we get more user input on the accuracy of that statement, we'll
 update.
@@ -10,7 +28,10 @@ update.
 ## There is an Xastir package in the package manager
 
 But at least for the Ubuntu LTS version 24.04 it's very old, version 2.2.0.
+Raspberry Pi OS (Debian 13 "Trixie") also has version 2.2.0.
+
 You are better off building from source.
+
 
 ## Getting dependent libraries
 
@@ -58,3 +79,4 @@ come in handy if you want to roll your own maps.
 
 You don't need these packages unless you're doing a lot of work
 rolling your own maps.
+
