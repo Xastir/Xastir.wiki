@@ -84,7 +84,7 @@ Note that '=' and ';' characters cannot be in the TAC callsign.
 
 ## Via internet maps w/local map river, lake, and contour overlays
 
-![Sat_with_contours](Images/SAR/Sat_with_contours.jpg)
+![Sat_with_contours](Images/SAR/Sat_with_contours.png)
 
 **Requires:** GraphicsMagick plus libcurl or wget, Shapelib
 
@@ -235,7 +235,7 @@ Object".  You can then create the various types of APRS Area
 objects.  The sizing of these can be tricky as they're specified in
 lat/long increments.
 
-![Area_objects](Area_objects.jpg)
+![Area_objects](Images/SAR/Area_objects.jpg)
 
 **Requires:** Nothing:  Built-in to Xastir.
 
@@ -477,13 +477,16 @@ more visible.
 
 # FEATURES ON THE TODO LIST
 
+These are things that the developers wanted to implement to expand
+Xastir's capability, but have not been done yet.
+
 * Station Datum/Format Conversion Dialog
 * CAD Drawing Objects (partially implemented)
-* Persistent Display Across Restarts (present as an experimental feature, compile with --with-postgis or --with-mysql for [[Persistence]])
+* Persistent Display Across Restarts (present as an experimental feature, compile with --with-postgis or --with-mysql)
 * Add SAR/Public Service Mode, including easy way of selecting SAR symbols.
 * Create route/track/area, download TO GPS
 * Triangulation Vectors
-* POD, Shifting POA, Perhaps SORAL Integration
+* POD, Shifting POA, Perhaps [SORAL](https://github.com/ctwardy/soral) Integration
 * Message Printing
 * Message Logging
 * Private Group of Stations
