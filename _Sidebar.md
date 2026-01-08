@@ -53,10 +53,7 @@
        * [[Message|Message-Menu]]
        * [[Interface|Interface-Menu]]
           * [[Interface Control|Interface-Control]]
-          * [[Interface Type Dialog|Interface-Type-Dialog]]
-          * [[Internet Server|Internet-Server]]
-          * [[Networked WX|Networked-WX]]
-          * [[Serial WX|Serial-WX]]
+            * [[Interface Type Dialog|Interface-Type-Dialog]]
        * [[Help|Help-Menu]]
      </details>
 
@@ -72,6 +69,17 @@
    * [[Serial TNC|Serial-TNC]]
    * [[Serial TNC AUX|Serial-TNC-AUX]]
    * [[Serial TNC HSP|Serial-TNC-HSP]]
+   </details>
+
+### [[APRS-IS Internet Server interface|Internet-Server]]
+
+### Weather interfaces
+
+   <details>
+   <summary>Weather station interface types</summary>
+
+   * [[Networked WX|Networked-WX]]
+   * [[Serial WX|Serial-WX]]
    </details>
 
 ### Mobile or portable stations
@@ -102,12 +110,12 @@
         * [[OpenStreetMap|OpenStreetMap]]
         </details>
 
-   * [[Maps Directory|Maps-Directory]]
-   * [[Advanced Map Topics|Advanced-Map-Topics]]
-      * [[Map Converters|Map-Converters]]
-   * [[Create your own maps|Create-your-own-maps]]
-
-   * [[Draw CAD Objects|Draw-CAD-Objects]]
+* [[Maps Directory|Maps-Directory]]
+* [[Finding data for offline maps|Mapping-Links]]
+* [[Create your own maps|Create-your-own-maps]]
+* [[Advanced Map Topics|Advanced-Map-Topics]]
+   * [[Map Converters|Map-Converters]]
+* [[Draw CAD Objects|Draw-CAD-Objects]]
 
 
 
