@@ -16,10 +16,10 @@ about it in
 * [[Support for HSP adapters is built-in|Serial-TNC-HSP]]. An HSP adapter lets you connect TNC and GPS to the same serial port.
 and Paccomm dual-port PicoPacket.
 * [[Serial KISS TNCs|Serial-KISS-TNC]]. Also useable with some
-  [[Soundcard]] programs that provide software TNC through your
+  [[Soundcard TNC]] programs that provide software TNC through your
   computer's audio ports.
 * [[The AGWPE packet engine and clones|AGWPE]] via its
-  socket interface. This allows you to use the [[Soundcard]] interface on
+  socket interface. This allows you to use the [[Soundcard TNC]] interface on
   Windows, or allows you to connect Linux boxes to Windows-connected
   TNC's, or with Linux software that emulates the AGWPE protocol (such
   as direwolf).

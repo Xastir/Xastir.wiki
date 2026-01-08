@@ -36,7 +36,7 @@ sort of TNC now being sold.
   this alone.
 
 > [!NOTE]
-> Some soundcard TNC software can provide an interface that
+> Some [[soundcard|Soundcard-TNC]] TNC software can provide an interface that
 > masquerades as a serial port and provides KISS data.  You can use
 > this interface type for those.
 >
