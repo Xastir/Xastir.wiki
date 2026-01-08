@@ -71,7 +71,11 @@ the first one and retransmitted again.
 As an example, look back at the figure above.  While it's not drawn in
 that figure, if DIGIA happens to hear DIGIC's retransmission, it won't
 retransmit it a second time because it's already seen that same
-packet.
+packet.  Similarly, if DIGC just happened to hear the initial
+transmission directly (not through any other digi) and transmitted it
+as a first hop, and then DIGIA and DIGIB heard DIGIC's retransmission,
+neither DIGIA nor DIGIB would retransmit it a second time, because
+they've already handled it. 
 
 <details>
 <summary>It wasn't always this way</summary>
