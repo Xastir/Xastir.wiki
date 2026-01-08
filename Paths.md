@@ -132,6 +132,11 @@ excessive numbers of wide hops is considered anti-social.
 A two-hop path is generally considered the considerate path for almost
 all casual APRS use.
 
+However, if your area has an especially dense population of APRS
+stations, even a two-hop path might be excessive and could cause you
+to be visited by a feedline cutting party.  See below,
+concerning the ALOHA circle.
+
 ### If your area has very good WIDEn-N digipeaters
 
 If your area is well covered by wide digipeaters and you really don't
