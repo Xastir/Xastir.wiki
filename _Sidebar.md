@@ -91,7 +91,7 @@
    * [[Serial TNC HSP|Serial-TNC-HSP]]
    </details>
 
-### Mobile Station
+### Mobile or portable stations
    * [[Configure Smart Beaconing|Configure-SB]]
    * [[Networked GPS|Networked-GPS]]
    * [[Serial GPS|Serial-GPS]]
