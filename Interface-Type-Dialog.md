@@ -42,7 +42,7 @@ from here! **
   KISS mode.
 * **Networked Database (Not Implemented Yet)** but for some reason still
   available for selection.  Don't.
-* **Networked AGWPE**:  For connecting to daemons that implement the AGW
+* [[Networked AGWPE|AGWPE]]:  For connecting to daemons that implement the AGW
   Packet Engine protocol.  This is a way of sharing TNCs across a
   network.
 * **Serial Multi-Port KISS TNC**: These are TNCs with more than one radio
