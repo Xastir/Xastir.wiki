@@ -68,6 +68,11 @@ using this "WIDEn-N" method, this avoids having a digipeater transmit
 a packet, have it retransmitted by another digipeater, then heard by
 the first one and retransmitted again.
 
+As an example, look back at the figure above.  While it's not drawn in
+that figure, if DIGIB happens to hear DIGIC's retransmission, it won't
+retransmit it a second time because it's already heard the packet from
+DIGIA and already acted on that.
+
 # Local area "fill-in" digipeaters
 
 In some areas, mobile stations can't easily get their packets to a
