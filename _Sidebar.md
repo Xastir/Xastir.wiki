@@ -12,28 +12,10 @@
 
    * [[System Specific Install Notes|System-Specific-Install-Notes]]
 
-## Configuration
-
-### General
-   * [[Changing the default language|Languages]]
-
-### Setting up Xastir
-   * [[Configure Xastir|Configure-Xastir]]
-
-     <details>
-     <summary>Individual configuration dialogs</summary>
-
-       * [[Configure Station|Configure-Station]]
-       * [[Configure Defaults|Configure-Defaults]]
-       * [[Configure Timing|Configure-Timing]]
-       * [[Configure Coordinate System|Configure-CS]]
-       * [[Configure Audio Alarms|Configure-Audio]]
-       * [[Configure Speech|Configure-Speech]]
-       * [[Configure Fonts|Configure-Fonts]]
-       * [[Configure Map|Configure-Map]]
-       * [[Interface Setup|Interface-Setup]]
-      </details>
-   * Menus
+## Starting up for the first time
+  * [[Operating Quick Start|Operating-Quickstart]]
+  * [[A Basic Interface Setup|Interface-Setup]]
+  * Menus
 
       <details>
       <summary>Menu System</summary>
@@ -57,6 +39,28 @@
        * [[Help|Help-Menu]]
      </details>
 
+
+## Configuration
+
+### General
+   * [[Changing the default language|Languages]]
+
+### Setting up Xastir
+   * [[File->Configure submenu|Configure-Xastir]]
+
+     <details>
+     <summary>Individual configuration dialogs</summary>
+
+       * [[Configure Station|Configure-Station]]
+       * [[Configure Defaults|Configure-Defaults]]
+       * [[Configure Timing|Configure-Timing]]
+       * [[Configure Coordinate System|Configure-CS]]
+       * [[Configure Audio Alarms|Configure-Audio]]
+       * [[Configure Speech|Configure-Speech]]
+       * [[Configure Fonts|Configure-Fonts]]
+      </details>
+   * [[Map->Configure submenu|Configure-Map]]
+   * [[Interface->Interface Control|Interface-Control]]
 
 ### Radio
 
@@ -121,7 +125,6 @@
 
 ## Operation
 * [[Operating Xastir|Operating]]
-   * [[Quick start|Operating-Quickstart]]
 * [[APRS Objects|APRS-Object]]
 * [[Using APRS Paths|Paths]]
 * [[Search and Rescue|SAR]]
