@@ -12,21 +12,25 @@
 
 
    * [[System Specific Install Notes|System-Specific-Install-Notes]]
-   * Mac
-   * Linux
-      * Deb based distros
-         * [[Ubuntu|Ubuntu]] 
-      * RPM based distros
-      * Other Unixes
-         * [[FreeBSD|FreeBSD]]
-         * [[Android|Android]]
-   * Windows
-
+        <details>  <summary>Install notes</summary>
+        
+         * Mac
+              * [[Mac Homebrew|Mac-Homebrew]]
+         * Linux
+             * Deb based distros
+                  * [[Ubuntu|Ubuntu]] 
+         * RPM based distros
+         * Other Unixes
+             * [[FreeBSD|FreeBSD]]
+             * [[Android|Android]]
+          * Windows
+               *[[Installation on Windows|Windows]]
+     </details>
 ## Configuration
-* General
+### General
    * [[Languages|Languages]]
-   * [[Using APRS Paths|Paths]]
-* Software
+
+### Software
    * [[Configure Xastir|Configure-Xastir]]
    * [[Configure Station|Configure-Station]]
    * [[Configure Defaults|Configure-Defaults]]
@@ -37,45 +41,74 @@
    * [[Configure Speech|Configure-Speech]]
    * [[Interface Setup|Interface-Setup]]
 
-   * Menu System
-      * [[File|File-Menu]]
-         * [[Configure|Configure-Xastir]]
-      * [[View|View-Menu]]
-      * [[Map|Map-Menu]]
-        * [[Map Chooser|Map-Chooser]]
-           * [[Map Properties|Map-Properties]]
-        * [[Map Display Bookmarks|Map-Display-Bookmarks]]
-        * [[Locate Map Feature|Locate-Map-Feature]]
-        * [[Search Location|Search-Location]]
-        * [[Configure|Configure-Map]]
-        * [[Map Pointer Menu|Map-Pointer-Menu]]
-      * [[Station|Station-Menu]]
-      * [[Message|Message-Menu]]
-      * [[Interface|Interface-Menu]]
-         * [[Interface Control|Interface-Control]]
-      * [[Help|Help-Menu]]
+      <details>
+      <summary>Menu System</summary>
 
-* Radio
+      * [[File|File-Menu]]
+
+          * [[Configure|Configure-Xastir]]
+
+      * [[View|View-Menu]]
+
+      * [[Map|Map-Menu]]
+
+        * [[Map Chooser|Map-Chooser]]
+
+           * [[Map Properties|Map-Properties]]
+
+        * [[Map Display Bookmarks|Map-Display-Bookmarks]]
+
+        * [[Locate Map Feature|Locate-Map-Feature]]
+
+        * [[Search Location|Search-Location]]
+
+        * [[Configure|Configure-Map]]
+
+        * [[Map Pointer Menu|Map-Pointer-Menu]]
+
+      * [[Station|Station-Menu]]
+
+      * [[Message|Message-Menu]]
+
+      * [[Interface|Interface-Menu]]
+
+         * [[Interface Control|Interface-Control]]
+
+         * [[Interface Type Dialog|Interface-Type-Dialog]]
+
+         * [[Internet Server|Internet-Server]]
+
+         * [[Networked WX|Networked-WX]]
+
+         * [[Serial WX|Serial-WX]]
+
+      * [[Help|Help-Menu]]
+      </details>
+
+### Radio
    * [[AX25 Interface|AX25-Interface]]
    * [[HSP|HSP]]
+   * [[Serial KISS TNC|Serial-KISS-TNC]]
+   * [[Serial TNC|Serial-TNC]]
+   * [[Serial TNC AUX|Serial-TNC-AUX]]
+   * [[Serial TNC HSP|Serial-TNC-HSP]]
 
-* Mobile Station
+
+### Mobile Station
    * [[Configure Smart Beaconing|Configure-SB]]
+   * [[Configure Timing|Configure-Timing]]
+   * [[Networked GPS|Networked-GPS]]
+   * [[Serial GPS|Serial-GPS]]
 
-* Maps
-   * [[APRS Object|APRS-Object]]
-   * [[Advanced Map Topics|Advanced-Map-Topics]]
-      * [[Map Converters]]
-   * [[Create your own maps|Create-your-own-maps]]
-
-   * [[Draw CAD Objects|Draw-CAD-Objects]]
-   * Map formats
+### Maps
+   
 * [[Xastir Mapping Overview|Xastir-Mapping-Overview]]
    * Supported Map Types
       * <details>
         <summary>Offline maps</summary>
 
         * [[GNIS|GNIS]]
+            * [[Locate a Map Feature|Locate-Map-Feature]]
         * [[ESRI Shapefile|ESRI-Shapefile]]
            * [[DBFAWK|DBFAWK]]
         * [[GeoTIFF|GeoTIFF]]
@@ -86,18 +119,33 @@
         <summary>Online maps</summary>
 
         * [[Web Map Service|WMS]]
-        * [[OpenStreetMap]]
+        * [[OpenStreetMap|OpenStreetMap]]
         </details>
+   * [[Maps Directory|Maps-Directory]]
+   * [[APRS Object|APRS-Object]]
+   * [[Advanced Map Topics|Advanced-Map-Topics]]
+      * [[Map Converters|Map-Converters]]
+   * [[Create your own maps|Create-your-own-maps]]
 
+   * [[Draw CAD Objects|Draw-CAD-Objects]]
 
 
 
 ## Operation
 * [[Operating Xastir|Operating]]
    * [[Quick start|Operating-Quickstart]]
+* [[Using APRS Paths|Paths]]
+* [[Search and Rescue|SAR]]
 * [[Helper Scripts|Helper-Scripts]]
+* [[Keyboard And Mouse operations|Keyboard-and-Mouse-operations]]
+* [[Search for a Location|Search-Location]]
+* [[Send Message Dialog|Send-Message-Dialog]]
+* [[Server Ports|Server-Ports]]
+* [[Weather Alerts|Weather-Alerts]]
+
 
 ## Linux Notes
+* [[Simple AX25|Simple-AX25]]
 
 ## Future
 
