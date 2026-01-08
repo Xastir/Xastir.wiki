@@ -10,24 +10,7 @@
 
 * [[Installing Xastir|Installing-Xastir]]
 
-
    * [[System Specific Install Notes|System-Specific-Install-Notes]]
-
-    <details>
-    <summary>Systems</summary>
-
-     * Mac
-          * [[Mac Homebrew|Mac-Homebrew]]
-     * Linux
-         * Deb based distros
-              * [[Ubuntu|Ubuntu]]
-     * RPM based distros
-     * Other Unixes
-         * [[FreeBSD|FreeBSD]]
-         * [[Android|Android]]
-     * Windows
-         * [[Installation on Windows|Windows]]
-     </details>
 
 ## Configuration
 
