@@ -111,6 +111,9 @@ WIDE2-2
 ```
 with perfect safety
 
+How this works is illustrated in the sketch below.
+![Digi Paths](Images/Digi-Path.png)
+
 ### If your area uses a lot of fill-in digis
 
 If your local community has a lot of fill-in digipeaters *and you
