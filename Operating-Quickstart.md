@@ -81,7 +81,7 @@ Note that the menus have a dashed line near the top.  If you
 click on that dashed line it acts like a cut-line for the menu and
 detaches that menu from the main menu.  You can then move that menu
 off to another area of your screen.  You might try that with the
-[[File->Configure|Configure-Xastir]] menu at this time.
+[[File->Configure|File-Configure]] menu at this time.
 </details>
 
 * Go to [[File->Configure->Station|Configure-Station]] and set your callsign.  Set up

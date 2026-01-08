@@ -32,7 +32,12 @@ in handy.
 
 ## Setting up interfaces
 
-Yeah, we need to have a page for that.  Put it here: [[Interface Setup|Interface-Setup]]
+Interfaces are added, removed, configured, started, and stopped from
+the [[Interface Control]] dialog.  That page of the wiki links to all
+the sub-dialogs for each interface type.
+
+We have an example of how to set up a simple Xastir station on the
+[[Interface Setup|Interface-Setup]] page.
 
 ## Working in the map window
 
@@ -40,7 +45,20 @@ If you right click in the map window, you will get a
 [[Map Pointer Menu|Map-Pointer-Menu]] that allows you to manipulate
 the map zoom level, query station information, and other operations.
 
-More to come. Eventually.
+You can change what maps are displayed in the [[Map Chooser]],
+manipulate how multiple map layers are drawn in the [[Map Properties]]
+dialog, and can zoom and pan the map using buttons on the screen or
+key presses.  See also [[Keyboard and Mouse operations]].
+
+Xastir supports several different map formats, and external tools can
+produce map formats we can use from map data that is in formats we
+can't use.  Xastir supports both online maps pulled from the internet
+on demand and offline maps stored on your computer so you can work
+when the internet isn't available or when you need specialized map
+layers for your activity.
+
+See [[Xastir Mapping Overview]], [[Mapping Links]],
+[[Advanced Map Topics]], and [[Map Converters]] for many more details.
 
 ## Enabling Weather Alerts
 
@@ -97,6 +115,10 @@ Xastir using `festival --server &`.  Xastir should start up and
 connect to the server.  Use the options in File->Configure->Speech to
 decide which things you'd like Xastir to speak to you about.
 
+You can test out that the festival connection is working from the
+File->Configure->Speech dialog, which has a "Test" button that will
+cause it to say "Greetings from Xastir".
+
 Note that the Proximity Alert option in the File->Configure->Speech
 dialog uses the distances set in the File->Configure->Audio Alarms
 dialog.
@@ -118,13 +140,13 @@ versions of gpsman may not work.
 <summary>Transmit Enable/Disable Options</summary>
 
 Each interface has a separate transmit enable.  The Interface menu
-also has a few global transmit enables.  All of these must be
-enabled for a particular interface to transmit.  Also, for Internet
-servers, you typically need to authenticate with the server using
-your callsign/pass-code before you're allowed to inject packets into
-the Internet stream which may get gated out to RF.  If you just want
-to talk to other Internet users, you don't need a pass-code to
-authenticate to the servers.
+also has a few global transmit enables.  Both the per-interface and
+global transmit options must be enabled for a particular interface to
+transmit.  Also, for Internet servers, you typically need to
+authenticate with the server using your callsign/pass-code before
+you're allowed to inject packets into the Internet stream which may
+get gated out to RF.  If you just want to talk to other Internet
+users, you don't need a pass-code to authenticate to the servers.
 </details>
 
 <details>
@@ -136,7 +158,7 @@ dialog.  The global option sets restrictions on all igating.
 </details>
 
 <details>
-<summary>Where stuff is kept</summary>
+<summary>Where per-user data is kept</summary>
 
 Per-user configurations are kept in each user's ~/.xastir directory, by
 default.  In particular the ~/.xastir/config/xastir.cnf file is where most
@@ -150,5 +172,10 @@ A few executables are installed in /usr/local/bin/.
 Scripts are installed in /usr/local/share/xastir/scripts.
 
 Maps are installed in /usr/local/share/xastir/maps/.  Lots of other
-directories are under /usr/local/share/xastir/.
+directories are also created under /usr/local/share/xastir/ for other
+installation artifacts and data that Xastir needs to operate.
+
+Most Linux pre-packaged versions of Xastir install to /usr/ instead of
+/usr/local, with obvious changes in the paths listed above.
+
 </details>

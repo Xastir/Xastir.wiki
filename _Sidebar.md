@@ -21,7 +21,7 @@
       <summary>Menu System</summary>
 
        * [[File|File-Menu]]
-           * [[Configure|Configure-Xastir]]
+           * [[Configure|File-Configure]]
        * [[View|View-Menu]]
        * [[Map|Map-Menu]]
          * [[Map Chooser|Map-Chooser]]
@@ -46,7 +46,7 @@
    * [[Changing the default language|Languages]]
 
 ### Setting up Xastir
-   * [[File->Configure submenu|Configure-Xastir]]
+   * [[File->Configure submenu|File-Configure]]
 
      <details>
      <summary>Individual configuration dialogs</summary>
