@@ -17,7 +17,7 @@ for its configuration dialog box, linked to from
 
 # A basic setup
 
-In this section we give you and example of how you would go about
+In this section we give you an example of how you would go about
 setting up an Xastir station with one radio interface, an internet
 interface and a GPS interface.
 
