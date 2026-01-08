@@ -57,6 +57,9 @@ retransmitted to "WIDE2-1" by the first wide digipeaters that hear it,
 and by "WIDE2" by any digipeaters that hear the retransmission, and
 there it will stop.
 
+How this works is illustrated in the sketch below.
+![Digi Paths](Images/Digi-Path.png)
+
 ## Duplicate checking
 
 Digipeaters have enough smarts to remember when they've already
@@ -110,9 +113,6 @@ path
 WIDE2-2
 ```
 with perfect safety
-
-How this works is illustrated in the sketch below.
-![Digi Paths](Images/Digi-Path.png)
 
 ### If your area uses a lot of fill-in digis
 
