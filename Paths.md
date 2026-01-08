@@ -69,9 +69,28 @@ a packet, have it retransmitted by another digipeater, then heard by
 the first one and retransmitted again.
 
 As an example, look back at the figure above.  While it's not drawn in
-that figure, if DIGIB happens to hear DIGIC's retransmission, it won't
-retransmit it a second time because it's already heard the packet from
-DIGIA and already acted on that.
+that figure, if DIGIA happens to hear DIGIC's retransmission, it won't
+retransmit it a second time because it's already seen that same
+packet.
+
+<details>
+<summary>It wasn't always this way</summary>
+
+Many years ago, the WIDEn-N technique wasn't in use, and wide digis
+all just used the alias "WIDE" with no adornments, and "fill-in" digis
+(below) used to call themselves "RELAY".  Users used to have
+paths like "RELAY,WIDE,WIDE,WIDE" for a three-hop path.  But there was
+no duplicate checking for those types of paths, and you could listen
+on the APRS channel as every single digipeater in the area would
+ping-pong the same packet back and forth for as many hops as were in
+the path.  And users back then loved to use paths with as many as five
+hops.
+
+If you'd like to see how bad it got, take a look at
+[Bob Bruninga's diatribe from 2005](https://www.aprs.org/newN/relaypaths.txt)
+and rejoice that this is not how we work anymore.
+
+</details>
 
 # Local area "fill-in" digipeaters
 
