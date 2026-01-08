@@ -150,7 +150,8 @@ immediate.
 
 <details>
 <summary>Creating other interfaces</summary>
-* See [[Interface Setup|Interface-Setup]] for guidance on setting up
+
+See [[Interface Setup|Interface-Setup]] for guidance on setting up
 additional interfaces of various types.
 
 <details>

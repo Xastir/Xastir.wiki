@@ -38,7 +38,7 @@ quickstart can be found on [[Simple AX25|Simple-AX25]].
 > page.
 
 > [!NOTE]
-> Some soundcard TNC software can present itself as a KISS TNC and can
+> Some [[Soundcard TNC]] software can present itself as a KISS TNC and can
 > be used for AX.25 networking.
 > [Direwolf](https://github.com/wb2osz/direwolf) is one such program.
 > We have direwolf users, but the set of direwolf users and the set of
