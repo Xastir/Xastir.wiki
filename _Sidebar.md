@@ -38,7 +38,7 @@
    * [[Configure Xastir|Configure-Xastir]]
 
      <details>
-     <summary>Individual configuration steps</summary>
+     <summary>Individual configuration dialogs</summary>
 
        * [[Configure Station|Configure-Station]]
        * [[Configure Defaults|Configure-Defaults]]
