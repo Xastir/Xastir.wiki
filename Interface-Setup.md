@@ -6,10 +6,9 @@ dialog.
 ## Interface types
 
 The various types of interfaces you can add are listed in the
-[[Interface Type Dialog|Interface-Type-Dialog]].  Some basic
-documentation of those types is on that page.
+[[Interface Type Dialog|Interface-Type-Dialog]].  Complete documentation of each interface type's properties is linked to from that page.
 
-# Basic setup
+# A basic setup
 
 Chose one radio interface, an internet interface and a GPS interface for a mobile station
 
