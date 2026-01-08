@@ -14,7 +14,7 @@
    * [[System Specific Install Notes|System-Specific-Install-Notes]]
 
     <details>
-    <summary>Install notes</summary>
+    <summary>Systems</summary>
 
      * Mac
           * [[Mac Homebrew|Mac-Homebrew]]
@@ -35,67 +35,57 @@
 
 ### Software
    * [[Configure Xastir|Configure-Xastir]]
-   * [[Configure Station|Configure-Station]]
-   * [[Configure Defaults|Configure-Defaults]]
-   * [[Configure Coordinate System|Configure-CS]]
-   * [[Configure Audio|Configure-Audio]]
-   * [[Configure Fonts|Configure-Fonts]]
-   * [[Configure Map|Configure-Map]]
-   * [[Configure Speech|Configure-Speech]]
-   * [[Interface Setup|Interface-Setup]]
 
-      <details>
-      <summary>Menu System</summary>
+    <details>
+    <summary>Individual configuration steps</summary>
+
+     * [[Configure Station|Configure-Station]]
+     * [[Configure Defaults|Configure-Defaults]]
+     * [[Configure Coordinate System|Configure-CS]]
+     * [[Configure Audio|Configure-Audio]]
+     * [[Configure Fonts|Configure-Fonts]]
+     * [[Configure Map|Configure-Map]]
+     * [[Configure Speech|Configure-Speech]]
+     * [[Interface Setup|Interface-Setup]]
+     </details>
+
+     <details>
+     <summary>Menu System</summary>
 
       * [[File|File-Menu]]
-
           * [[Configure|Configure-Xastir]]
-
       * [[View|View-Menu]]
-
       * [[Map|Map-Menu]]
-
         * [[Map Chooser|Map-Chooser]]
-
            * [[Map Properties|Map-Properties]]
-
         * [[Map Display Bookmarks|Map-Display-Bookmarks]]
-
         * [[Locate Map Feature|Locate-Map-Feature]]
-
         * [[Search Location|Search-Location]]
-
         * [[Configure|Configure-Map]]
-
         * [[Map Pointer Menu|Map-Pointer-Menu]]
-
       * [[Station|Station-Menu]]
-
       * [[Message|Message-Menu]]
-
       * [[Interface|Interface-Menu]]
-
          * [[Interface Control|Interface-Control]]
-
          * [[Interface Type Dialog|Interface-Type-Dialog]]
-
          * [[Internet Server|Internet-Server]]
-
          * [[Networked WX|Networked-WX]]
-
          * [[Serial WX|Serial-WX]]
-
       * [[Help|Help-Menu]]
-      </details>
+     </details>
 
 ### Radio
+
+   <details>
+   <summary>Radio Interface Types</summary>
+
    * [[AX25 Interface|AX25-Interface]]
    * [[HSP|HSP]]
    * [[Serial KISS TNC|Serial-KISS-TNC]]
    * [[Serial TNC|Serial-TNC]]
    * [[Serial TNC AUX|Serial-TNC-AUX]]
    * [[Serial TNC HSP|Serial-TNC-HSP]]
-
+   </details>
 
 ### Mobile Station
    * [[Configure Smart Beaconing|Configure-SB]]
@@ -104,26 +94,27 @@
    * [[Serial GPS|Serial-GPS]]
 
 ### Maps
-   
+
 * [[Xastir Mapping Overview|Xastir-Mapping-Overview]]
    * Supported Map Types
       * <details>
         <summary>Offline maps</summary>
 
-        * [[GNIS|GNIS]]
-            * [[Locate a Map Feature|Locate-Map-Feature]]
-        * [[ESRI Shapefile|ESRI-Shapefile]]
-           * [[DBFAWK|DBFAWK]]
-        * [[GeoTIFF|GeoTIFF]]
-        * [[Scanned Maps|GEO-File]]
-        * [[Mapping Links]]
-        </details>
+       * [[GNIS|GNIS]]
+           * [[Locate a Map Feature|Locate-Map-Feature]]
+       * [[ESRI Shapefile|ESRI-Shapefile]]
+          * [[DBFAWK|DBFAWK]]
+       * [[GeoTIFF|GeoTIFF]]
+       * [[Scanned Maps|GEO-File]]
+       * [[Mapping Links]]
+       </details>
       * <details>
         <summary>Online maps</summary>
 
         * [[Web Map Service|WMS]]
         * [[OpenStreetMap|OpenStreetMap]]
         </details>
+
    * [[Maps Directory|Maps-Directory]]
    * [[APRS Object|APRS-Object]]
    * [[Advanced Map Topics|Advanced-Map-Topics]]
@@ -148,7 +139,8 @@
 
 
 ## Linux Notes
-* [[Simple AX25|Simple-AX25]]
+
+* [[A simple AX25 set-up|Simple-AX25]]
 
 ## Future
 
