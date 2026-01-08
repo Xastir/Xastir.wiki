@@ -30,49 +30,53 @@
      </details>
 
 ## Configuration
-### General
-   * [[Languages|Languages]]
 
-### Software
+### General
+   * [[Changing the default language|Languages]]
+
+### Setting up Xastir
    * [[Configure Xastir|Configure-Xastir]]
 
-    <details>
-    <summary>Individual configuration steps</summary>
-
-     * [[Configure Station|Configure-Station]]
-     * [[Configure Defaults|Configure-Defaults]]
-     * [[Configure Coordinate System|Configure-CS]]
-     * [[Configure Audio|Configure-Audio]]
-     * [[Configure Fonts|Configure-Fonts]]
-     * [[Configure Map|Configure-Map]]
-     * [[Configure Speech|Configure-Speech]]
-     * [[Interface Setup|Interface-Setup]]
-     </details>
-
      <details>
-     <summary>Menu System</summary>
+     <summary>Individual configuration steps</summary>
 
-      * [[File|File-Menu]]
-          * [[Configure|Configure-Xastir]]
-      * [[View|View-Menu]]
-      * [[Map|Map-Menu]]
-        * [[Map Chooser|Map-Chooser]]
-           * [[Map Properties|Map-Properties]]
-        * [[Map Display Bookmarks|Map-Display-Bookmarks]]
-        * [[Locate Map Feature|Locate-Map-Feature]]
-        * [[Search Location|Search-Location]]
-        * [[Configure|Configure-Map]]
-        * [[Map Pointer Menu|Map-Pointer-Menu]]
-      * [[Station|Station-Menu]]
-      * [[Message|Message-Menu]]
-      * [[Interface|Interface-Menu]]
-         * [[Interface Control|Interface-Control]]
-         * [[Interface Type Dialog|Interface-Type-Dialog]]
-         * [[Internet Server|Internet-Server]]
-         * [[Networked WX|Networked-WX]]
-         * [[Serial WX|Serial-WX]]
-      * [[Help|Help-Menu]]
+       * [[Configure Station|Configure-Station]]
+       * [[Configure Defaults|Configure-Defaults]]
+       * [[Configure Timing|Configure-Timing]]
+       * [[Configure Coordinate System|Configure-CS]]
+       * [[Configure Audio Alarms|Configure-Audio]]
+       * [[Configure Speech|Configure-Speech]]
+       * [[Configure Fonts|Configure-Fonts]]
+       * [[Configure Map|Configure-Map]]
+       * [[Interface Setup|Interface-Setup]]
+      </details>
+   * Menus
+
+      <details>
+      <summary>Menu System</summary>
+
+       * [[File|File-Menu]]
+           * [[Configure|Configure-Xastir]]
+       * [[View|View-Menu]]
+       * [[Map|Map-Menu]]
+         * [[Map Chooser|Map-Chooser]]
+            * [[Map Properties|Map-Properties]]
+         * [[Map Display Bookmarks|Map-Display-Bookmarks]]
+         * [[Locate Map Feature|Locate-Map-Feature]]
+         * [[Search Location|Search-Location]]
+         * [[Configure|Configure-Map]]
+         * [[Map Pointer Menu|Map-Pointer-Menu]]
+       * [[Station|Station-Menu]]
+       * [[Message|Message-Menu]]
+       * [[Interface|Interface-Menu]]
+          * [[Interface Control|Interface-Control]]
+          * [[Interface Type Dialog|Interface-Type-Dialog]]
+          * [[Internet Server|Internet-Server]]
+          * [[Networked WX|Networked-WX]]
+          * [[Serial WX|Serial-WX]]
+       * [[Help|Help-Menu]]
      </details>
+
 
 ### Radio
 
@@ -89,7 +93,6 @@
 
 ### Mobile Station
    * [[Configure Smart Beaconing|Configure-SB]]
-   * [[Configure Timing|Configure-Timing]]
    * [[Networked GPS|Networked-GPS]]
    * [[Serial GPS|Serial-GPS]]
 
@@ -97,17 +100,18 @@
 
 * [[Xastir Mapping Overview|Xastir-Mapping-Overview]]
    * Supported Map Types
+
       * <details>
         <summary>Offline maps</summary>
-
-       * [[GNIS|GNIS]]
-           * [[Locate a Map Feature|Locate-Map-Feature]]
-       * [[ESRI Shapefile|ESRI-Shapefile]]
-          * [[DBFAWK|DBFAWK]]
-       * [[GeoTIFF|GeoTIFF]]
-       * [[Scanned Maps|GEO-File]]
-       * [[Mapping Links]]
-       </details>
+ 
+        * [[GNIS|GNIS]]
+            * [[Locate a Map Feature|Locate-Map-Feature]]
+        * [[ESRI Shapefile|ESRI-Shapefile]]
+           * [[DBFAWK|DBFAWK]]
+        * [[GeoTIFF|GeoTIFF]]
+        * [[Scanned Maps|GEO-File]]
+        * [[Mapping Links]]
+        </details>
       * <details>
         <summary>Online maps</summary>
 
@@ -116,7 +120,6 @@
         </details>
 
    * [[Maps Directory|Maps-Directory]]
-   * [[APRS Object|APRS-Object]]
    * [[Advanced Map Topics|Advanced-Map-Topics]]
       * [[Map Converters|Map-Converters]]
    * [[Create your own maps|Create-your-own-maps]]
@@ -128,6 +131,7 @@
 ## Operation
 * [[Operating Xastir|Operating]]
    * [[Quick start|Operating-Quickstart]]
+* [[APRS Objects|APRS-Object]]
 * [[Using APRS Paths|Paths]]
 * [[Search and Rescue|SAR]]
 * [[Helper Scripts|Helper-Scripts]]
