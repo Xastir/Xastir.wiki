@@ -12,13 +12,15 @@
 
 
    * [[System Specific Install Notes|System-Specific-Install-Notes]]
-        <details>  <summary>Install notes</summary>
-        
+
+        <details>
+        <summary>Install notes</summary>
+
          * Mac
               * [[Mac Homebrew|Mac-Homebrew]]
          * Linux
              * Deb based distros
-                  * [[Ubuntu|Ubuntu]] 
+                  * [[Ubuntu|Ubuntu]]
          * RPM based distros
          * Other Unixes
              * [[FreeBSD|FreeBSD]]
@@ -26,6 +28,7 @@
           * Windows
                *[[Installation on Windows|Windows]]
      </details>
+
 ## Configuration
 ### General
    * [[Languages|Languages]]
