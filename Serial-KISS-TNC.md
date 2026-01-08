@@ -41,5 +41,5 @@ sort of TNC now being sold.
 > this interface type for those.
 >
 > Direwolf, however, recommends not
-> doing that for various reasons, and recommends using its AGWPE
+> doing that for various reasons, and recommends using its [[AGWPE]]
 > interface instead.

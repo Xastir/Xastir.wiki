@@ -12,12 +12,12 @@ about it in
 
 * [[AX.25 kernel networking on Linux|AX25-Interface]]
 * [[Serial-port TNCs|Serial-TNC]] such as Kantronics KAM & kpc3, Kenwood TH-D7A/TM-D700A, AEA, TAPR, MFJ, Paccomm, etc.
+* Pico-Mode for [[TNCs with GPS port built-in|Serial-TNC-AUX]] such as Kantronics KPC-3+
 * [[Support for HSP adapters is built-in|Serial-TNC-HSP]]. An HSP adapter lets you connect TNC and GPS to the same serial port.
-* Pico-Mode for TNC's with GPS port built-in such as Kantronics KPC-3+
 and Paccomm dual-port PicoPacket.
 * [[Serial KISS TNCs|Serial-KISS-TNC]]. Also Soundmodem in KISS mode on
 Linux/Solaris and [direwolf](https://github.com/wb2osz/direwolf).
-* [[The AGWPE packet engine and clones|AGWPE-Interface]] via its
+* [[The AGWPE packet engine and clones|AGWPE]] via its
   socket interface. This allows you to use the soundcard interface on
   Windows, or allows you to connect Linux boxes to Windows-connected
   TNC's, or with Linux software that emulates the AGWPE protocol (such

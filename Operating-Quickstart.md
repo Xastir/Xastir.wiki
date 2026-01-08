@@ -158,7 +158,9 @@ additional interfaces of various types.
 * Creating/starting interfaces for other types of devices is
 similar.  If you're wanting to create AX.25 kernel networking ports
 you'll have to refer to the HAM HOWTO documents and perhaps the
-linux-hams mailing list for help.  For AGWPE connections refer to
+linux-hams mailing list for help, though we provide a brief example
+for a simple set up in [[Simple-AX25]] and documentation of our
+[[AX25 Interface]] on our wiki page.  For [[AGWPE]] connections refer to
 that AGWPE docs and mailing list.
 
 It's recommended that if you run a local TNC, you run it in KISS
@@ -168,10 +170,6 @@ AX.25 Kernel Networking ports.
 Some of the more esoteric types of interfaces may require some
 questions on the Xastir list.  Don't be afraid to ask them as we've
 all been there before.
-
-**This is probably not helpful to have here.  The "HAM HOWTO"
-documents aren't part of our documentation, and we provide no useful
-links to AGWPE.  We can do better **
 
 </details>
 </details>
