@@ -13,3 +13,10 @@ The ALOHA statistics box describes how the [ALOHA circle
 radius](https://www.aprs.org/aloha.html) was calculated (if you have
 an RF interface defined and have received enough packets for it to be
 calculated).
+
+![ALOHA stats](Images/ALOHA_stats.png)
+
+If calculated, the ALOHA range is plotted as a yellow circle around
+your station in your map window.
+
+![ALOHA circle](Images/ALOHA_circle.png)
