@@ -25,5 +25,6 @@ Other pages may be visited using the sidebar on the right.
 We will be expanding this wiki as quickly as we can, but it's definitely a work in progress.
 
 [[Using this wiki offline|Offline-Docs]]
+
 [[Contributing to the wiki|Wiki-Contrib]]
 
