@@ -58,7 +58,7 @@ displays in versions of Xastir that are built without any extra map
 support libraries.  It is used in Xastir with the gracious permission
 of its creator.
 
-<img width="1913" height="781" alt="worldhi" src="https://github.com/user-attachments/assets/d7088eb1-d502-4780-b44d-c7099e4d0656" />
+![worldhi](Images/worldhi.png)
 
 </details>
 
@@ -72,7 +72,7 @@ public domain shapefiles.  This will provide you with country
 boundaries, rivers, lakes, and coastlines.  It is still a fairly
 low-resolution representation of the world, but it is modern.
 
-<img width="1913" height="781" alt="ne_world" src="https://github.com/user-attachments/assets/f1233373-c1da-4b62-a324-326a7ed62803" />
+~[ne_world](Images/ne_world.png)
 
 </details>
 
@@ -82,12 +82,12 @@ The basic map you get on first running Xastir is probably not the one
 you'll be using day-to-day.  You can select which map you want to use
 through the [[Map Chooser|Map-Chooser]], found under the Map menu:
 
-<img width="396" height="145" alt="map_chooser" src="https://github.com/user-attachments/assets/9e2a321c-ff21-433b-a15e-23d3669ac073" />
+![map chooser](Images/map_chooser.png)
 
 The map chooser lists all the maps it has found in the directory that
 Xastir searches for them.
 
-<img width="508" height="307" alt="map_chooser2" src="https://github.com/user-attachments/assets/11dc83fb-44b5-416c-8abc-c38e7395bc6f" />
+![map chooser](Images/map_chooser2.png)
 
 ### Choosing multiple maps
 
