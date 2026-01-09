@@ -34,6 +34,8 @@ git clone https://github.com/Xastir/Xastir.wiki.git
 and you now have a git clone of the repository as it existed when you
 did the clone command.
 
+## Do your edits locally, committing as you go
+
 It is best if you now do your edits on a branch:
 ```
 git checkout -b mybranch
@@ -54,6 +56,8 @@ git add .
 git commit   # add a helpful commit message
 ```
 
+## Create a patch to feed back to the developers
+
 But your changes are still all just local.  You now need to create a
 patch file:
 
@@ -63,6 +67,8 @@ git format-patch master
 This will create a patch file for each commit you've done since your
 branch was created.  They'll be named stuff like
 "0001-First-line-of-your-commit-message.patch".
+
+## Attach your patches to a Github issue
 
 Go onto github, open an Issue in Xastir's "Issues" section, and attach
 your patch (all the files it created) to that issue with an
