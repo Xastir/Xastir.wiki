@@ -3,7 +3,7 @@
 # Welcome to Xastir
 
 * [[Home]]
-* [[About Xastir|About-Xastir]]
+* [[About Xastir]]
 * [[Why Choose Xastir?|Why-Choose-Xastir]]
 * [[Major Features of Xastir|Major-Features]]
 * [[APRS|APRS]]
