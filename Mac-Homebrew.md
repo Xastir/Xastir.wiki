@@ -25,3 +25,20 @@ to make it work.
 
 The remaining steps of building Xastir are exactly as provided in
 [[Installing Xastir|Installing-Xastir]].
+
+
+# How were these instructions tested?
+
+The Xastir team has an automated testing setup on Github that checks
+the Xastir build on several different systems.  Mac OS is one of
+them.  This process launches a vanilla Mac OS virtual machine with Homebrew,
+executes the `brew install` commands above, then configures and builds
+Xastir from source.
+
+This process is run every time any change is made to the Xastir code.
+
+## We also check it by hand
+
+One of the Xastir developers uses Mac as his primary development
+platform, and these instructions were created by that developer to
+document how he did it.

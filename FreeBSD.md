@@ -58,3 +58,19 @@ manipulation|Advanced-Map-Topics]] you might want a few extra packages
      package into multiple bits.  gdal source code comes with a number of
      python tools, and those are NOT installed by the "gdal" package.
      This package installs those.
+
+# How were these instructions tested?
+
+The Xastir team has an automated testing setup on Github that checks
+the Xastir build on several different systems.  FreeBSD is one of
+them.  This process launches a vanilla FreeBSD virtual machine,
+executes the `pkg install` command above, then configures and builds
+Xastir from source.
+
+This process is run every time any change is made to the Xastir code.
+
+## We also check it regularly by hand
+
+One of the Xastir developers does all of his work on a FreeBSD machine
+and the installed packages required are those he had to install on his
+own machine.

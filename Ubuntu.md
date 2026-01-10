@@ -80,3 +80,26 @@ come in handy if you want to roll your own maps.
 You don't need these packages unless you're doing a lot of work
 rolling your own maps.
 
+# How were these instructions tested?
+
+The Xastir team has an automated testing setup on Github that checks
+the Xastir build on several different systems.  Ubuntu 24.04 is one of
+them.  This process launches a vanilla Ubuntu 24.04 virtual machine,
+executes the `apt get` command above, then configures and builds
+Xastir from source.
+
+This process is run every time any change is made to the Xastir code.
+
+## We also checked it by hand
+
+The `apt get` command was verified to be correct on Ubuntu 24.04 and
+Raspberry Pi OS "Trixie" (the latest as of January 2026) on fresh
+installs of Ubuntu 24.04 in a virtual machine and on a fresh install
+of Raspberry Pi OS on a Raspberry Pi 3b.
+
+## Some of the packages we list may already be installed
+
+We provided this set of apt get instructions to make sure everything
+we need is installed.  We have found that some of them are already
+installed by default on this system, so including them in the
+instructions just means apt will skip over them.
