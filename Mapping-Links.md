@@ -36,3 +36,41 @@ woods --- please provide it.
   of this data requires conversion except for historical data.
   There's a lot of data here, but access requires an account, and
   downloading it might cost money.
+
+* Worldwide offline shapefile coverage can be had from the
+  [Geofabrik](https://download.geofabrik.de) site.  These are
+  shapefile conversions of OpenStreetMap data, and are generally
+  updated *daily* according to the site.
+
+  We have [[dbfawks|DBFAWK]] for the roads, waterways, water and natural area
+  features, and buildings layers from this site.  Other shapefiles
+  included in the zip files won't render nicely.  We may expand our
+  collection of rendering hints for the other files as time allows.
+
+  <details>
+  <summary>You might have a few clicks before you find what you need</summary>
+  If you look at this site and it has an "X" where you would expect a shapefile
+  download link to be, it means that the area pertaining to that
+  region is so big that the shapefiles are broken up into smaller
+  zones.  Click on the name of the region instead, and drill down into
+  subregions until you find an actual link to a shapefile (".shp.zip")
+  download.
+  </details>
+
+  <details>
+  <summary>These dbfawks are optimized using data from the US</summary>
+  With our dbfawk rendering hints, the geofabrik files look quite good
+  when applied to shapefile layers in the United States.  We have
+  found, though, that for some countries the shapefiles render with
+  unfortunate problems in the labeling, or are so huge they take a
+  long time to render, even when zoomed in close.
+
+  Furthermore, Xastir is not yet been coded to draw map labels
+  properly when the shapefile has UTF-8 encoded fields, as they do in
+  many countries (and even in some places in the US).
+
+  At the moment there's no work-around for the labeling issues, but
+  the slow rendering may be addressed by chopping up the shapefiles into
+  smaller areas using OGR tools.  See [[Advance Map Topics]] for links
+  to programs that can help you do that.
+  </details>
