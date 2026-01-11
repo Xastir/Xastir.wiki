@@ -71,6 +71,6 @@ woods --- please provide it.
 
   At the moment there's no work-around for the labeling issues, but
   the slow rendering may be addressed by chopping up the shapefiles into
-  smaller areas using OGR tools.  See [[Advance Map Topics]] for links
+  smaller areas using OGR tools.  See [[Advanced Map Topics]] for links
   to programs that can help you do that.
   </details>
