@@ -251,6 +251,19 @@ vary.
 </details>
 
 <details>
+<summary>QGIS can be your friend</summary>
+If you're really having a hard time working out layer names to use,
+the [QGIS](https://qgis.org/) open-source GIS can really help.  You
+can tell QGIS the base url of the server you want to use, such as 
+[the one for the US Tiger Physical Features WMS server](https://tigerweb.geo.census.gov/arcgis/services/TIGERweb/tigerWMS_PhysicalFeatures/MapServer/WMSServer)
+and when you "connnect" to that server it'll give you a complete list
+of available layers, complete with their names.
+
+QGIS has a learning curve and it's pretty steep, but for something
+like this they have a [basic tutorial on using WMS](https://www.qgistutorials.com/en/docs/3/working_with_wms.html) that can get you off the ground.
+</details>
+
+<details>
 <summary>There is a helper script in Xastir's script directory that
 might help</summary>
 
