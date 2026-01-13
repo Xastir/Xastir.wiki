@@ -61,10 +61,15 @@ Note that '=' and ';' characters cannot be in the TAC callsign.
 
 > [!NOTE]
 > The "terraserver" site referred to here is no longer operational,
-> and we have not yet found good online [[WMS]] sources for aerial
-> imagery -- most current sites seem to be available only with paid
+> and we have not yet found good online [[WMS]] sources for world-wide
+> aerial imagery -- most current sites seem to be available only with paid
 > subscriptions, and most of the free ones that existed in the 2020s
 > have shut down as of 2024.  We're hunting.
+>
+> In the meantime, the Online/nationalmap.gov/WMS_USGS_ImageryTopo.geo
+> or Online/nationalmap.gov/WMS_USGS_ImageryOnly.geo online maps may
+> serve well in the United States.  This WMS server does not have detailed
+> imagery outside of the US.
 
 ![Terraserver](Images/SAR/Terraserver.jpg)
 
