@@ -178,7 +178,12 @@ tools yourself.
 
 The shpcreate command creates an empty shapefile of type "point".  The
 dbfcreate command creates an empty DBF file with a signature that
-happens to match the "tgrlpt.dbfawk" file in the config directory.
+happens to match the "tgrlpt.dbfawk" file in the config directory,
+which was augmented to treat any CFCC value that is four characters
+starting with "X" as an APRS symbol expressed as symbol table, symbol,
+and overlay.  These dbfadd lines all have 'X\\m ' for that field, and so
+create symbols from the secondary ("\\") symbol table, symbol "m", and
+no overlay (the signpost symbol). 
 
 Each shpadd run adds a single longitude/latitude point to the
 shapefile, and the following dbfadd adds a mile marker with a
@@ -194,4 +199,42 @@ instead use `shpcreate filename arc` to create the line file, and each
 shpadd command would have the complete list of longitude/latitude
 pairs for the line.
 </details>
+
+## Convert an old "Overlay" ".pos" file to a shapefile
+
+This one's just for nostalgia:  Bob Bruninga had added a feature to
+his APRSDOS program to "overlay" point data on the map using a format
+he called [MAP-OVERLAY](http://aprs.net/vm/DOS/OVERLAYS.HTM) files
+which were just text files in a rigid format with the file extension
+".pos" or ".wes".
+
+.pos files consist of lines of text.  The format is a name of up to
+nine characters, an exclamation point, and then a lat/lon pair with
+symbol embedded just like an APRS posit, followed by a comment.  For
+example, Bob's old "RSHACKS.WES" file (documenting Radio Shack
+locations) has lines like:
+```
+RS!3252.00N\11144.00Wh#01-3457
+RS!3318.00N\11150.00Wh#01-3466
+RS!3120.00N\10933.00Wh#01-3463
+```
+Each of these lines is defining a point with the name "RS", with
+symbol "\h" (secondary symbol table, "h", no overlay, which translates
+to the "ham store" or "store" symbol).
+
+Xastir ships with a script called pos2shp.pl that can
+convert those files to shapefile. It is nothing more than a scripted use of
+[shpcreate/dbfcreate/shpadd/dbfadd](#use-shapelib-tools-manually) as
+described above.
+
+Since you have to make the file in a rigid format and embed the APRS
+symbol, you might as well just use the
+[manual process described above](#use-shapelib-tools-manually) and
+save yourself a conversion step.  But if you already have a .pos file,
+you can convert it with:
+```
+/usr/local/share/xastir/scripts/pos2shp.pl file.pos myshape
+```
+to create a file called "myshape.shp" and its friends from an old
+APRSDOS overlay file called "file.pos".
 
