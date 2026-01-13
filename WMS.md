@@ -89,11 +89,17 @@ take out the BBOX and height/width specifiers.
 </details>
 
 In addition to the WMSSERVER and URL keywords, may add the additional
-keyword "TRANSPARENT=" with a hexadecimal color value following it, to
+keyword "TRANSPARENT" with a hexadecimal color value following it, to
 indicate to Xastir which color in the image should be considered
 transparent.  Most maps provided by WMS use "0xFFFFFF" as the
 transparent color unless the URL specifies otherwise.  This is useful
-to use for things like weather radar.
+to use for things like weather radar.  The weather radar geo files we
+provide all have
+```
+TRANSPARENT 0xFFFFFF
+```
+so that only the pixels that represent radar returns are drawn, and
+everything else is ignored.
 
 Xastir will add a bounding box to the URL it sends to the server,
 getting you an image appropriate to where your Xastir window is centered.
