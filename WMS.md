@@ -252,6 +252,7 @@ vary.
 
 <details>
 <summary>QGIS can be your friend</summary>
+
 If you're really having a hard time working out layer names to use,
 the [QGIS](https://qgis.org/) open-source GIS can really help.  You
 can tell QGIS the base url of the server you want to use, such as 
