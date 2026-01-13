@@ -259,6 +259,9 @@ can tell QGIS the base url of the server you want to use, such as
 and when you "connnect" to that server it'll give you a complete list
 of available layers, complete with their names.
 
+You can even select the layers and see what the resulting map would
+look like with the selected layers.
+
 QGIS has a learning curve and it's pretty steep, but for something
 like this they have a [basic tutorial on using WMS](https://www.qgistutorials.com/en/docs/3/working_with_wms.html) that can get you off the ground.
 </details>
