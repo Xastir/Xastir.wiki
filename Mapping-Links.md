@@ -36,6 +36,11 @@ woods --- please provide it.
   of this data requires conversion except for historical data.
   There's a lot of data here, but access requires an account, and
   downloading it might cost money.
+  * Current FAA aviation charts in [[GeoTIFF]] format can be downloaded
+  from
+  [the FAA digital VFR charts site](https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/vfr/).
+  These maps must be warped into EPSG:4326 geographic coordinates
+  before you can use them in Xastir.  See [[Advanced Map Topics]].
 
 * International sources
   * Worldwide offline shapefile coverage can be had from the
@@ -76,8 +81,3 @@ woods --- please provide it.
     to programs that can help you do that.
     </details>
 
-* Current FAA aviation charts in [[GeoTIFF]] format can be downloaded
-  from
-  [the FAA digital VFR charts site](https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/vfr/).
-  These maps must be warped into EPSG:4326 geographic coordinates
-  before you can use them in Xastir.  See [[Advanced Map Topics]].
