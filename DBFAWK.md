@@ -124,7 +124,47 @@ variable=value;
 ## dbfawk rules
 
 Each field from "dbffields" is tested against all the rules in the
-file.  If the value of the field matches the regular expression in
+file.
+
+### Regular expressions
+
+The thing between the "/" characters in the rules is a regular
+expression to match.  The strings Xastir will be passing in are of the
+form "dbffield=value" for each field in your "dbffields" for each
+record in the file.
+
+A common pattern you might see in a dbfawk file is this:
+```
+/^fclass=roadway$/
+```
+which will match when the record has a field named "fclass" whose
+value is "roadway".
+
+Another common pattern you might see is
+```
+/^name=(.+)$/
+```
+This will match any record that has a "name" field with a value of one or more
+characters.
+
+The "^" and "$" in these regular expressions signify "beginning of
+string" and "end of string", meaning we're being explicit about an
+exact match in the first example.  They are not required.  For
+example:
+```
+/^fclass=road/
+```
+would match any record whose "fclass" field *starts* with road.
+
+Any regular expression recognized by PCRE is usable between the
+slashes.  Consult the documentation for
+[perl regular expressions](https://perldoc.perl.org/perlre) for details.  The
+[[dbfawk tutorial|HowTo:-DBFAWK]] provides some examples, as do the
+many ".dbfawk" files in "config" directory of the Xastir source code.
+
+### Actions
+
+If the value of the field matches the regular expression in
 between the "/", the actions between the braces are executed.  Most
 actions are of the form "variable=value;".  Two special actions exist:
 
@@ -136,11 +176,29 @@ actions are of the form "variable=value;".  Two special actions exist:
      it in rules that should be the last ones that determine this
      record's rendering variables.
 
-Any regular expression recognized by PCRE is usable between the
-slashes.  Consult the documentation for 
-[perl regular expressions](https://perldoc.perl.org/perlre) for details.  The
-[[dbfawk tutorial|HowTo:-DBFAWK]] provides some examples, as do the
-many ".dbfawk" files in "config" directory of the Xastir source code.
+### positional substitutions and matches
+
+If the regular expression contains any subexpressions in
+parentheses, each part of the matching string that corresponds to
+those subexpressions can be extracted in the actions using positional
+variables "$1", "$2", etc.
+
+For example:
+```
+/^FEATURE=(.+)$/ {name="$1"; next}
+```
+means that the entire contents of the "FEATURE" field of the record
+should be matched by "(.+)" ("any string of one or more characters"),
+and that matching part of the string should be used as name.
+
+Or for a more elaborate case:
+```
+/^FEATURE=Interstate Highway (.+)$/ {name="I-$1"; next}
+```
+would match any record that had a name that starts with "Interstate
+Highway" and is followed by a space and some extra characters.
+To construct the name we'll display, we'll take only that last bit and
+call the road by "I-" followed by that bit.
 
 ## dbfawk variables
 
