@@ -1,12 +1,14 @@
 # Direction finding objects
 
 > [!NOTE]
-> A careful read of the spec suggests that the original intended way
-> for DF reports to be sent is through a regular station posit with a
-> data extension (see APRS101 spec).  While it does recognize such
-> reports as they come in, Xastir does not implement transmitting such
-> packets.  Instead, Xastir allows you to create *OBJECTS* that have
-> that data extension.
+> The APRS spec documents a way DF reports to be sent is through a
+> regular station posit with a data extension specifying the DF
+> information and APRSDOS supported just such a thing, including a way
+> of attaching automatic DF devices that reported information in the "Agrelo"
+> format.   While it does recognize such reports as they come in,
+> Xastir does not implement transmitting such
+> packets as primary station posits.  Xastir only allows you to create
+> *OBJECTS* that have that data extension.
 
 The APRS spec describes various types of reports used for radio
 direction finding ("DF" or "RDF" activities).  These are "omni" DF
@@ -17,9 +19,12 @@ They can be used to carry on transmitter hunting activities.
 # DF reports do not seem to be well supported in APRS clients and  parsers
 
 A quick survey of various open-source APRS parsers suggests that many
-authors have not bothered to implement DF reports.
+authors have not bothered to implement decoding DF reports.  aprs.fi,
+for example, only displays the symbol for the object, and leaves the
+data extension as part of the comment.
 
-They remain useful in Xastir, however.
+They remain useful in Xastir, however, which will plot them no matter
+where they come from.
 
 # Beam heading DF reports
 
