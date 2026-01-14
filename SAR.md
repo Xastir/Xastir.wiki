@@ -173,7 +173,7 @@ in, drastically reducing map loading time.  Set up the min/max zoom
 levels for each selected map in the [[Map->Map Chooser->Properties|Map-Properties]]
 dialog:
 
-![Map_properties](Images/Map_properties.jpg)
+![Map_properties](Images/Map_Properties.png)
 
 **Requires:** Nothing:  Built-in to Xastir.
 
