@@ -23,7 +23,7 @@ They remain useful in Xastir, however.
 
 # Beam heading DF reports
 
-![Beam DF reports](Images/Beam_DF_Objects.png)
+![Beam DF reports](Images/Beam_DF_objects.png)
 
 These reports are for transmitter hunting activities that use
 directional antennas to find the bearing from the station in which the
