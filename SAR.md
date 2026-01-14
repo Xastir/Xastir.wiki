@@ -170,10 +170,10 @@ various maps in comparison to other maps.  All of these techniques
 allow you to customize the map stackup to your liking.  Using these
 features you can avoid loading detailed maps until you are zoomed
 in, drastically reducing map loading time.  Set up the min/max zoom
-levels for each selected map in the Map->Map Chooser->Properties
+levels for each selected map in the [[Map->Map Chooser->Properties|Map-Properties]]
 dialog:
 
-![Map_properties](Images/SAR/Map_properties.jpg)
+![Map_properties](Images/Map_properties.jpg)
 
 **Requires:** Nothing:  Built-in to Xastir.
 
