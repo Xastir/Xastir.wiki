@@ -62,7 +62,10 @@ extend in both directions to either side of the line.
 
 Area objects aren't well supported in APRS clients.  The web site
 aprs.fi doesn't display them at all (except for the actual location
-you put in, which it just displays with a default marker).
+you put in, which it just displays with a default marker). YAAC
+appears to support them fine and draws rectangles down and to the left
+according to the spec, but does not appear to draw a one-degree
+rectangle when the value is 100/100ths of a degree, either.
 
 Coupled with the fact that these objects are hard to get sized right
 and that Xastir doesn't really display them at the correct size that
