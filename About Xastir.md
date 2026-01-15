@@ -12,15 +12,15 @@ documentation, your help may be needed! We have a lot of ideas but very
 little time, so if you think you can add something to the effort let us
 know!
 
-APRS™ is a Trademark of Bob Bruninga.  A historical copy of Bob's original
-APRS web site is at [www.aprs.org](https://www.aprs.org). A great deal of
-information on APRS™ can be found in the APRSdos documentation written by
-Bob Bruninga. An additional source of more up-to-date information is
-the APRS™ specification, available from The APRS Foundation, Inc.,
-https://how.aprs.works .
+The most up-to-date information is available from The APRS Foundation, Inc.,
+https://how.aprs.works .  This is the place you should start if you
+want to learn about APRS from a modern perspective.
+
+APRS™ is originally a Trademark of Bob Bruninga.  A historical copy of
+Bob's original APRS web site is at
+[www.aprs.org](https://www.aprs.org). A great deal of information on
+APRS™ can be found there, if you look hard enough.
 
 Xastir has been the effort of a large number of volunteer
 contributors.  The AUTHORS file in the Xastir source code directory
 lists many of those contributors.
-
-
