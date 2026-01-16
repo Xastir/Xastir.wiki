@@ -6,11 +6,47 @@ We have a [[Quick Start|Operating-Quickstart]] page that describes how
 to get Xastir running for the first time, with a basic map and just an
 internet connection.
 
-## Menus
+## Menus and the tool bar
 
 The top bar of the Xastir window contains a set of menus, some check
 boxes that change what operations are available with the mouse, and
 some buttons for zooming and panning the map.
+
+![Map Window Toolbar](Images/MapWindowToolbar.png)
+
+Individual menus are documented in their own links, below:
+
+* [[File|File-Menu]]
+* [[View|View-Menu]]
+* [[Map|Map-Menu]]
+* [[Station|Station-Menu]]
+* [[Message|Message-Menu]]
+* [[Interface|Interface-Menu]]
+* [[Help|Help-Menu]]
+
+The zoom and pan buttons are self-explanatory.
+
+The default mouse operations are that the left mouse button can be
+used to drag a box in the window and cause Xastir to zoom in to that
+box, and the right button calls up a context menu.  The check boxes in
+the toolbar change this mode of interaction.
+
+* TrackMe: Selecting this button will cause Xastir to draw a set of
+colored circles around your station and recenter your map display on
+your own station if you move off the map, which can come in handy
+during mobile use. You can still pan and zoom the map when in this
+mode, but the map will promptly recenter when your station moves.
+* Measure: Changes the meaning of a left-button drag to measure the
+box you've dragged --- it will pop up a dialog showing the distance
+between the top left and bottom right corners of the box you dragged,
+the X and Y extents of that box, the total area of the box, and the
+bearing from the top left corner to the bottom right.
+* Move:  Changes the interaction mode so that a left drag starting
+near an object or item will move that object or item to a new point.
+* Draw: enters [[Draw CAD Objects|Draw-CAD-Objects]] drawing mode.
+
+The cursor will change style when you switch modes so you can tell
+what mode you're in.  See [[Keyboard And Mouse operations]].
 
 <details>
 <summary>About Menu Tear-offs</summary>
@@ -21,14 +57,6 @@ can then move that menu window off to another area of your screen.  If
 you're spending a lot of time using one particular menu, this can come
 in handy.
 </details>
-
-* [[File|File-Menu]]
-* [[View|View-Menu]]
-* [[Map|Map-Menu]]
-* [[Station|Station-Menu]]
-* [[Message|Message-Menu]]
-* [[Interface|Interface-Menu]]
-* [[Help|Help-Menu]]
 
 ## Setting up interfaces
 
