@@ -74,7 +74,7 @@ at [[Search and Rescue|SAR]].
 ## We support multiple languages
 
 See `xastir -h` for the list.  Some of these language translations are
-incomplete and we welcome contributions.  Use the pull request
+incomplete or outdated and we welcome contributions.  Use the pull request
 mechanism.
 
 ## We can deal with many different coordinate system formats
