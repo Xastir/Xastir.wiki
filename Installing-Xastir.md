@@ -385,10 +385,10 @@ RECOMMENDED OPTIONS:
   internet map retrieval .................... : no
   Nominatim Geocoding ....................... : no
 
-FOR THE ADVENTUROUS:
+FOR ADDITIONAL FEATURES:
   AX25 (Linux Kernel I/O Drivers) ........... : no
-  libproj (USGS Topos & Aerial Photos) ...... : no
-  GeoTiff (USGS Topos & Aerial Photos) ...... : no
+  libproj (used by libgeotiff) .............. : no
+  GeoTiff (Georeferenced TIFF files) ........ : no
   Festival (Text-to-speech) ................. : no
   GPSMan/gpsmanshp (GPS downloads) .......... : no
 
@@ -537,10 +537,10 @@ RECOMMENDED OPTIONS:
   internet map retrieval .................... : yes (libcurl)
   Nominatim Geocoding ....................... : yes
 
-FOR THE ADVENTUROUS:
+FOR ADDITIONAL FEATURES:
   AX25 (Linux Kernel I/O Drivers) ........... : yes
-  libproj (USGS Topos & Aerial Photos) ...... : yes
-  GeoTiff (USGS Topos & Aerial Photos) ...... : yes
+  libproj (used by libgeotiff) .............. : yes
+  GeoTiff (Georeferenced TIFF files) ........ : yes
   Festival (Text-to-speech) ................. : yes
   GPSMan/gpsmanshp (GPS downloads) .......... : yes
 
