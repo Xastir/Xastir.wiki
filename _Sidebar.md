@@ -149,4 +149,4 @@
 
 * [[Contributing to the project|Contributing]]
     * [[Coding Standard|Coding-Standard]]
-* [[APRS-Spec.md]]
+* [[APRS-Spec]]
