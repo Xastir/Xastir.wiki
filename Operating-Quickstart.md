@@ -48,9 +48,14 @@ we won't cover how to do that here.
 >
 >    xastir -geometry 1280x960 &
 >
+> If you already started up without the -geometry flag, you can always
+> just resize the main window through your window manager, then resize the
+> setup dialog after that.
+>
 > After the initial startup, Xastir remembers what window size you
 > used last and starts up again at the same size so you only need to
 > do this once.
+>
 
 <details>
 <summary>Users of 4K and higher resolution monitors might need to scale Xastir</summary>
