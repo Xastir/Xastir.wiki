@@ -10,7 +10,7 @@ However, even when it's running fine, it has become hard to maintain
 and much of the information there is out of date.
 
 To address both issues we're trying to get useful information up on this
-Github wiki to document Xastir goign forward.
+Github wiki to document Xastir going forward.
 
 The most important documents for a new user that we currently have available here are:
 
