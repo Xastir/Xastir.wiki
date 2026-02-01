@@ -15,6 +15,7 @@
    * [[System Specific Install Notes|System-Specific-Install-Notes]]
 
 ## Starting up for the first time
+  * [[Note concerning monitor size/high resolution|Large_Screens]]
   * [[Operating Quick Start|Operating-Quickstart]]
   * [[A Basic Interface Setup|Interface-Setup]]
   * Menus
