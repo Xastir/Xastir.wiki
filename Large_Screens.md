@@ -49,4 +49,6 @@ Note that this script is only present in versions of xpra after
 version 4.1, the current version is 6.4.3.  Some distros still have
 version 3.1 in their package management systems.  For those distros,
 it is better to install the package from the xpra distribution
-channel.  See https://github.com/Xpra-org/xpra/wiki/Download.
+channel.  See https://github.com/Xpra-org/xpra/wiki/Download and
+https://github.com/Xpra-org/xpra/wiki/Distribution-Packages (for all
+the reasons you shouldn't use your distro's packaged version).

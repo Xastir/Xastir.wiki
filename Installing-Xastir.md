@@ -17,7 +17,7 @@ install xastir`
 </details>
 
 <details>
-<summary>Why you might not want to take the easy way out</summary>
+<summary>Why you shouldn't take the easy way out</summary>
 
 These packages are usually only available for release versions of
 Xastir, and lag behind the source code here on Github by a lot.
