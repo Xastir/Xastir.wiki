@@ -72,7 +72,7 @@ public domain shapefiles.  This will provide you with country
 boundaries, rivers, lakes, and coastlines.  It is still a fairly
 low-resolution representation of the world, but it is modern.
 
-~[ne_world](Images/ne_world.png)
+![ne_world](Images/ne_world.png)
 
 </details>
 
