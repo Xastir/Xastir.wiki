@@ -20,6 +20,11 @@ After the initial startup, Xastir remembers what window size you
 used last and starts up again at the same size so you only need to
 do this once.
 
+>[!NOTE]
+> This issue is being worked on and will likely be addressed in Xastir
+> 2.2.4.  Code is being tested that will default to 70% of whatever
+> screen size your monitor has instead of the hard-coded small window.
+
 ## Users of 4K and higher resolution monitors might need to scale Xastir
 
 Xastir is not optimized for high-density, high-DPI monitors, and was
