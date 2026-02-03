@@ -1,7 +1,7 @@
 # Using Xastir on screens that are not tiny
 
 >[!NOTE]
-> This section describe behavior of Xastir prior to version 2.2.4,
+> This section describes behavior of Xastir prior to version 2.2.4,
 > which will be released in March 2026.
 >
 > The development code in git that will be released as version 2.2.4
