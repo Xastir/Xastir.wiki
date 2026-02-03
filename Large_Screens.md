@@ -51,8 +51,8 @@ Another option is to use a package called "xpra" that includes a
 script called `run_scaled`.  Without getting into the details of how
 xpra actually works, this script allows you to run Xastir
 so it displays at double size, but leaves all the other applications
-at normal size.  Install "xpra" from your system's package manager,
-and run Xastir as:
+at normal size.  Install "xpra" from
+https://github.com/Xpra-org/xpra/wiki/Download and run Xastir as:
 
 ```
    run_scaled --scale=2 xastir -geometry 1920x1080
@@ -62,8 +62,10 @@ high-resolution display.
 
 Note that this script is only present in versions of xpra after
 version 4.1, the current version is 6.4.3.  Almost all distros have
-outdated versions in their package management systems.  It is better
-to install the package from the xpra distribution channel.  See
+outdated versions in their package management systems, some years out
+of date and some with serious security flaws.  It is better to install
+the package from the xpra distribution channel and not from your
+system's package manager.  See
 https://github.com/Xpra-org/xpra/wiki/Download and
 https://github.com/Xpra-org/xpra/wiki/Distribution-Packages (for all
 the reasons you shouldn't use your distro's packaged version).
