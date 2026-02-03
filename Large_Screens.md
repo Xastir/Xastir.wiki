@@ -1,5 +1,13 @@
 # Using Xastir on screens that are not tiny
 
+>[!NOTE]
+> This section describe behavior of Xastir prior to version 2.2.4,
+> which will be released in March 2026.
+>
+> The development code in git that will be released as version 2.2.4
+> now starts up for the first time with a window that is
+> 70% of your monitor's size rather than a fixed, tiny window size.
+
 Xastir has some code designed to help users with very small screens
 (think Raspberry Pis with small flat screen displays) to
 use the code.  It will start up with a very small window (590x420
@@ -19,11 +27,6 @@ that is more reasonable for your monitor.  For example,
 After the initial startup, Xastir remembers what window size you
 used last and starts up again at the same size so you only need to
 do this once.
-
->[!NOTE]
-> This issue is being worked on and will likely be addressed in Xastir
-> 2.2.4.  Code is being tested that will default to 70% of whatever
-> screen size your monitor has instead of the hard-coded small window.
 
 ## Users of 4K and higher resolution monitors might need to scale Xastir
 
