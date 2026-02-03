@@ -41,7 +41,7 @@ we won't cover how to do that here.
 > extremely high-definition monitors in mind.  If you have a large monitor,
 > multiple monitors configured as one large desktop, or a 4K
 > high-definition monitor, please see
-> [[this note concerning monitor size and high definition displays|Large_Screens.md]]
+> [[this note concerning monitor size and high definition displays|Large_Screens]]
 > for guidance before starting Xastir for the first time.
 
 The first time you start Xastir it will show a default map of the
