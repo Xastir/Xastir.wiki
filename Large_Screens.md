@@ -7,6 +7,13 @@
 > The development code in git that will be released as version 2.2.4
 > now starts up for the first time with a window that is
 > 70% of your monitor's size rather than a fixed, tiny window size.
+>
+> If you have multiple monitors configured to behave as one large X
+> desktop, even this default behavior might be undesirable as the
+> initial window will then be enormous and span your monitors.  In
+> such a case, you can either just manually resize the window after
+> startup or use a -geometry option to pick something that fits in one
+> monitor.
 
 Xastir has some code designed to help users with very small screens
 (think Raspberry Pis with small flat screen displays) to
