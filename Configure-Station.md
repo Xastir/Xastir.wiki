@@ -11,9 +11,16 @@ All of this information gets transmitted with your station packets.
   a hyphen (e.g. "KX4XX-14")
 * Latitude and longitude are specified with degrees and decimal
   minutes.  Xastir lets you enter up to three digits past the decimal
-  point for the minutes.  The "Calc" button will allow you to enter UTM zone,
-  easting, and northing and compute the latitude and longitude in the
-  appropriate format for you.
+  point for the minutes.
+* If you have the coordinates in some format other than degrees and
+  decimal minutes (such as decimal degrees, degrees-minutes-seconds,
+  UTM, MGRS) you   must convert to degrees and decimal minutes using
+  the  [[coordinate calculator|Coordinate-Calculator]] accessed by clicking
+  the "Calc" button next to the latitude/longitude field.  Enter your
+  coordinates there and click the "Calculate" button; whatever you
+  entered will be converted to all the formats Xastir knows about.
+  When you click "OK" in the calculator box, the correct format will
+  be populated in the latitude/longitude fields.
 * Station symbol:  This is the icon that will be used to represent
   your station on APRS displays, and the characters in the dialog box
   are those that are transmitted in your station packet to communicate

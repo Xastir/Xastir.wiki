@@ -22,6 +22,12 @@ latitude and longitude, and symbol.  Some object types allow you to
 add a speed and course and/or altitude.  All objects allow you to
 attach a comment.
 
+Latitude and longitude must be in integer degrees and decimal minutes.
+You can use the "Calc" button next to the latitude
+and longitude fields to access the [[Coordinate Calculator]] if you
+need to enter the position in some format other than degrees and
+decimal minutes, just as you can do in the [[Configure Station]] dialog.
+
 If you select the option from the right-click context menu, the
 latitude and longitude will be filled in with the coordinates of the
 mouse location.  You can edit these if you wish, they are pre-filled
