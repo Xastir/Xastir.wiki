@@ -21,3 +21,8 @@ the dependent libraries.
 * [[Ubuntu, Raspberry Pi OS, and other Debian variants|Ubuntu]]
 * [[FreeBSD]]
 * [[Macs with Homebrew|Mac-Homebrew]]
+
+
+There may be useful information at
+http://xastir.org/index.php/Installation_Notes if that site isn't
+down, but be warned that some of the notes there are very outdated.

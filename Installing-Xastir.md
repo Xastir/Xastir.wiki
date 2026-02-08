@@ -106,9 +106,9 @@ libraries needed to _run_ a program and the headers needed for _compiling_
 a program that uses them  are in separate packages, and that's why we
 list "and its development headers" above.  You should look at the
 system-specific build instructions at
-http://xastir.org/index.php/Installation_Notes for more detailed
+[[System Specific Install Notes]] for more detailed
 instructions on how exactly one goes about actually installing these
-packages if you are unfamiliar. 
+packages if you are unfamiliar.
 
 </details>
 
