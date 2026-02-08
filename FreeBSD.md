@@ -2,8 +2,30 @@
 
 ## There is an Xastir port in the Xastir ports system
 
-But it's version 2.2.0 from 2023, and is lacking a port maintainer.
-You are much better off just building from source.
+The port in the ports system is currently at 2.2.2, which is the last
+release we made.  The port maintainer is aware that we are ready to
+release a new one soon, and will get the port updated promptly after
+we do.
+
+To install it, simply do the following:
+```
+sudo pkg install xastir
+```
+or
+```
+cd /usr/ports/comms/xastir
+make install clean
+```
+
+The port will install all required dependent libraries for a full
+build of Xastir (with GPSMan optionally included).
+
+# Installing from source
+
+Even though FreeBSD has a reasonably maintained Xastir port, it is
+always going to be a release version.  To stay on top of Xastir
+development and always get the latest code, even before a release, you
+are still better off building it yourself from source.
 
 ## Installing dependent libraries
 
