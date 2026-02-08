@@ -9,7 +9,8 @@ While George has stated that it is not OK to reverse-engineer and
 emulate his protocol, there are several packages that do exactly that
 for systems other than Windows.  These include
 [Direwolf](https://github.com/wb2osz/direwolf) and
-[ldsped](https://www.on7lds.net/42/node/2).
+[ldsped](https://www.on7lds.net/42/node/2) (alternatively, ldsped
+source code can be found [here on github](https://github.com/ampledata/ldsped) ).
 
 Each of these programs creates a server that listens on a TCP/IP port
 for client connections, then serves packet radio data to each client
