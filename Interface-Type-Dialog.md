@@ -5,9 +5,6 @@
 When you click "Add" in the [[Interface Control Dialog|Interface-Control]],
 you will have to choose what sort of interface you're adding.
 
-** Each of these needs its own setup documentation page, linked to
-from here! **
-
 * [[Serial TNC|Serial-TNC]]: a standard Terminal Node Controller in normal converse
   mode attached via a serial port. (Do not use this if your TNC is a
   KISS-mode TNC, we have a different interface type for those!)
