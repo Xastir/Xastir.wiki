@@ -9,7 +9,7 @@ we do.
 
 To install it, simply do the following:
 ```
-sudo pkg install xastir
+sudo pkg install comms/xastir
 ```
 or
 ```
