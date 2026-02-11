@@ -26,7 +26,10 @@ OR:
 <summary>Use the ports collection to install from source</summary>
 
 Alternatively, you can use the ports system if you keep your ports
-tree up to date (see https://docs.freebsd.org/en/books/handbook/ports/#ports-using):
+tree up to date (see
+https://docs.freebsd.org/en/books/handbook/ports/#ports-using).  As
+root (`su` or `sudo -i`):
+
 ```
 cd /usr/ports/comms/xastir
 make install clean
