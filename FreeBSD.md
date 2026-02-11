@@ -34,9 +34,16 @@ port-installed version with:
 pkg delete comms/xastir
 ```
 
-and then install directly from source.  Your initial install of the
-port will have installed all the dependent libraries already, so you
-can skip those steps.
+This will remove all the files installed by the port, but if you have
+added maps and other information to /usr/local/share/xastir, none of
+those files will be deleted --- the delete operation only deletes
+files it knows it installed and only removes directories that are
+empty when it finishes.  Thus this is safe to do even if you have
+added to the maps directory.
+
+After removing the port-installed code you can then just install
+directly from source.  Your initial install of the port will have
+installed all the dependent libraries already, so you can skip those steps.
 </details>
 
 # Installing from source
