@@ -20,6 +20,25 @@ make install clean
 The port will install all required dependent libraries for a full
 build of Xastir (with GPSMan optionally included).
 
+<details>
+<summary>Should you decide to build from source after already installing the port</summary>
+
+Unlike Linux, FreeBSD installs all of its ports/packages into
+/usr/local just as you would if you had built it yourself.  Thus,
+installing the FreeBSD port does NOT cause problems if you later
+decide to switch to a source build --- all of the paths in your config
+files will already be correct.  You can simply remove the
+port-installed version with:
+
+```
+pkg delete comms/xastir
+```
+
+and then install directly from source.  Your initial install of the
+port will have installed all the dependent libraries already, so you
+can skip those steps.
+</details>
+
 # Installing from source
 
 Even though FreeBSD has a reasonably maintained Xastir port, it is
@@ -71,8 +90,8 @@ one package.
 
 The list above will get you an Xastir that is fully functional with
 all the optional features that actually work on FreeBSD.  However, if
-you are doing a lot of [[advanced mapping
-manipulation|Advanced-Map-Topics]] you might want a few extra packages
+you are doing a lot of [[advanced mapping manipulation|Advanced-Map-Topics]]
+you might want a few extra packages
 
    * gdal:  This installs the [GDAL](https://gdal.org) package that
      includes a number of useful tools for manipulating map data.

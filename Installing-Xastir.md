@@ -23,23 +23,28 @@ These packages are usually only available for release versions of
 Xastir, and lag behind the source code here on Github by a lot.
 
 Depending on how active the package maintainers are, Xastir packages
-in package management systems might not even be for a recent release.
-On the other hand these days package maintainers have been a lot better at
-keeping on top of our releases and even contribute to the project in
-the form of pull requests.
+in package management systems might not even be for a recent release,
+especially if the distro is a "Long Term Support" release; these LTS
+releases tend to be extremely conservative about package updates and
+often do not update package versions from upstream at all during the
+period that the OS release is supported unless it's a critical
+security fix.
 
-Xastir "power users" have traditionally chosen to compile Xastir
-themselves and eschew packaged binaries, because the development
-version (the one available here on Github) often provides timely bug
-fixes and new features in between formal releases.  The team rarely
-releases more than once a year, and sometimes as infrequently as every
-two years (depending on how much work we've been doing on it).
+On the other hand these days package maintainers have been a lot
+better at keeping on top of our releases and even contribute to the
+project in the form of pull requests.  Even so, Xastir "power users"
+have traditionally chosen to compile Xastir themselves and eschew
+packaged binaries, because the development version (the one available
+here on Github) often provides timely bug fixes and new features in
+between formal releases.  The team rarely releases more than once a
+year, and sometimes as infrequently as every two years (depending on
+how much work we've been doing on it).
 
 A good report, updated often, of which version is currently in package
 management for a variety of systems can be found at
 https://repology.org/project/xastir/versions .
 
-Furthermore, Linux packages invariably install Xastir using the "/usr"
+Finally, Linux packages invariably install Xastir using the "/usr"
 prefix, whereas the default prefix when you build it yourself is
 "/usr/local".  This has impact on where configuration files and maps
 get placed, and how Xastir's defaults get set.  If you later decide to
