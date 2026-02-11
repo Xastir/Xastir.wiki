@@ -20,6 +20,8 @@ which will install all of the dependent libraries and headers Xastir
 needs from binary packages, then install Xastir from a binary package.
 </details>
 
+OR:
+
 <details>
 <summary>Use the ports collection to install from source</summary>
 
