@@ -35,6 +35,10 @@ fixes and new features in between formal releases.  The team rarely
 releases more than once a year, and sometimes as infrequently as every
 two years (depending on how much work we've been doing on it).
 
+A good report, updated often, of which version is currently in package
+management for a variety of systems can be found at
+https://repology.org/project/xastir/versions .
+
 Furthermore, Linux packages invariably install Xastir using the "/usr"
 prefix, whereas the default prefix when you build it yourself is
 "/usr/local".  This has impact on where configuration files and maps
