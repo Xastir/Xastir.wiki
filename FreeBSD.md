@@ -8,17 +8,38 @@ release a new one soon, and will get the port updated promptly after
 we do.
 
 To install it, simply do the following:
+
+<details>
+<summary> Install a binary package </summary>
+
 ```
 sudo pkg install comms/xastir
 ```
-or
+
+which will install all of the dependent libraries and headers Xastir
+needs from binary packages, then install Xastir from a binary package.
+</details>
+
+<details>
+<summary>Use the ports collection to install from source</summary>
+
+Alternatively, you can use the ports system if you keep your ports
+tree up to date (see https://docs.freebsd.org/en/books/handbook/ports/#ports-using):
 ```
 cd /usr/ports/comms/xastir
 make install clean
 ```
 
+This will cause all libraries and headers needed by Xastir to be
+installed first (from source code), then will download the source code
+for an Xastir release and build it (just as you would have).
+Note that you'll get the latest release that the ports maintainer has
+set up for the port, not the latest code from github.
+
 The port will install all required dependent libraries for a full
-build of Xastir (with GPSMan optionally included).
+build of Xastir (with GPSMan available as a non-default option you can
+select at the time you install the port).
+</details>
 
 <details>
 <summary>Should you decide to build from source after already installing the port</summary>
