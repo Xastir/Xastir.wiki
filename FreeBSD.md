@@ -126,12 +126,16 @@ all the optional features that actually work on FreeBSD.  However, if
 you are doing a lot of [[advanced mapping manipulation|Advanced-Map-Topics]]
 you might want a few extra packages
 
-   * gdal:  This installs the [GDAL](https://gdal.org) package that
+   * graphics/gdal:  This installs the [GDAL](https://gdal.org) package that
      includes a number of useful tools for manipulating map data.
-   * py-gdal: This is an exception of FreeBSD breaking up a single
+   * graphics/py-gdal: This is an exception of FreeBSD breaking up a single
      package into multiple bits.  gdal source code comes with a number of
      python tools, and those are NOT installed by the "gdal" package.
      This package installs those.
+   * graphics/qgis: For really advanced map manipulation, this tool
+     provides a full-featured graphical GIS (especially when coupled
+     with the databases/grass8 package).  Be prepared for a steep
+     learning curve if you actually need this package.
 
 # How were these instructions tested?
 
