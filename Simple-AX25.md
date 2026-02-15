@@ -40,19 +40,16 @@ is just enough to use for APRS and nothing else.
 # The format of this file is:
 #
 # name callsign speed paclen window description
-#
-#1      OH2BNS-1        1200    255     2       144.675 MHz (1200  bps)
-#2      OH2BNS-9        38400   255     7       TNOS/Linux  (38400 bps)
 aprs    XX4XXX-1         4800    255     7       144.39 APRS (1200 bps)
 ```
 
 In the last line, replace "XX4XXX-1" with your own callsign, and give
 it an SSID that's different from the one you want to use for Xastir.
 The first field is just the name you want to call the interface.
-Since I use it only for APRS, I called the interface "aprs".
-
-All of the comments in the axports file above were in there when the
-ax25 packages were installed.
+Since I use it only for APRS, I called the interface "aprs".  The baud
+rate in the third field is the baud rate of the serial port to which
+the TNC is connected, not the on-air baud rate of the TNC (which is
+usually 1200 on VHF).
 
 * Start AX.25 networking
 
