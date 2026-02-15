@@ -23,7 +23,7 @@ and Paccomm dual-port PicoPacket.
   Windows, or allows you to connect Linux boxes to Windows-connected
   TNC's, or with Linux software that emulates the AGWPE protocol (such
   as direwolf).
-* [[TCP/IP TNCs||TCP-IP-TNC]] using the Linux socat program (which can create a
+* [[TCP/IP TNCs|TCP-IP-TNC]] using the Linux socat program (which can create a
   virtual serial port serving the TCP/IP data).
 
 ## Weather Alerts
