@@ -19,7 +19,7 @@ This would run socat, create the PTY, connect the PTY to the port, and
 then run in the background.
 
 Xastir would then be set up with a normal
-[[serial kiss TNC||Serial-KISS-TNC]] interface using the "/tmp/tnc"
+[[serial kiss TNC|Serial-KISS-TNC]] interface using the "/tmp/tnc"
 device as its "serial port."
 
 ## Putting it all together in a script
