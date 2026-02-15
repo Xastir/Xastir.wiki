@@ -43,3 +43,12 @@ sort of TNC now being sold.
 > Direwolf, however, recommends not
 > doing that for various reasons, and recommends using its [[AGWPE]]
 > interface instead.
+
+## Using TCP/IP KISS TNCs
+
+Xastir has no native support for KISS TNCs that work only over a
+TCP/IP port.  However, there is a workaround to make such a device
+appear to Xastir as a serial port and to use that port with a serial kiss
+TNC interface described here.
+
+See [[TCP IP TNC]] for details.
