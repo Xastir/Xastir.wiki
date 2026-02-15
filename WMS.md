@@ -56,7 +56,12 @@ That's it, two lines: the first line should be "WMSSERVER" and then
 there has to be a URL.  This particular URL specifies a US Census
 "Tiger" map, a large number of layers (roads, railroads, and so
 forth), that the map produced should be a PNG image file, and that
-they should be rendered using the default styles.
+they should be rendered using the default styles.  Notably, it
+specifies "SRS=EPSG:4326" which directs the server to warp the image
+into WGS84 geographic coordinates before delivering it to us --- this
+is essential for getting Xastir to render it properly and place it
+correctly in the world.  Specifying anything else here will create a
+map image you can't use in Xastir.
 
 <details>
 <summary>You need to work out all the parts of the URL with the help
