@@ -16,7 +16,7 @@ draw mode.
 
 ## Start drawing a polygon
 
-Using the middle mouse button, click on each vertice until you
+Using the middle mouse button, click on each vertex until you
 are almost done describing a polygon (don't close it yet).  If
 you don't have a middle mouse button, clicking on BOTH mouse
 buttons at once will do it if you have "emulate third mouse
