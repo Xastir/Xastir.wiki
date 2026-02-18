@@ -1,5 +1,9 @@
 # A Quick-Start guide to using Xastir
 
+This is an abbreviated quick-start guide to getting Xastir up and
+running without digging too deeply.  More in-depth documentation on
+operating Xastir can be found at the [[Operating]] wiki page.
+
 * [Starting Xastir](#starting-xastir)
 * [Configuring Xastir](#configuring-xastir)
 * [Various ways to manipulate Xastir](#various-ways-to-manipulate-xastir)
