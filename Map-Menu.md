@@ -7,7 +7,7 @@
 * [[Locate Map Feature|Locate-Map-Feature]]: Depends on [[GNIS]] data files from the USGS.
 * [[Search Location|Search-Location]]: Use the online Nominatim server to look up
   addresses or other places of interest
-* Coordinate Calculator: A tool for converting between coordinates in various
+* [[Coordinate Calculator]]: A tool for converting between coordinates in various
   systems.
 * Center and zoom: pops up a dialog that lets you center the map on a
   particular set of coordinates and define how far out to zoom.
