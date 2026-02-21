@@ -7,7 +7,7 @@ specific system.
 Many users state that the hardest part of getting Xastir installed is
 finding all the packages we depend on.  We list *generically* what
 packages those are in our main install document, but every system's
-package management software calls the actually packages something
+package management software calls the actual packages something
 different.
 
 We'll try to capture that here.  The main problem is that the
