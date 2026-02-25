@@ -25,25 +25,6 @@ size relative to the point selected for the object's symbol itself.
 These parameters are in a set of units that are not intuitive:
 *hundredths of a fifteenth of a degree* (1/1500) of latitude or longitude.
 
->[!NOTE]
->According to the spec, the point you choose for the object is supposed
->to be the upper left corner of the area (or in the case of circles,
->the bounding box of the circle) and the offsets are supposed to apply
->down and to the right, but because it was claimed back in 2002 that
->APRSDOS (the original APRS program) did not in fact do that, neither
->does Xastir.
->
->Instead, Xastir draws the object up and to the left of the specified
->point, or circles with the specified point at the center.  Thus, area
->objects you create and transmit will appear in different orientations
->when viewed with other APRS clients that actually display area
->objects (many do not) and do so according to the spec.
->
->Nobody noticed and reported this incompatibility for 24 years
->until we started drafting this documentation on Github, checking spec
->compliance, and testing Xastir against other clients.  It is our
->intent to correct it in a future release.
-
 In the image above, all of the objects were chosen to have offsets of
 "9" for both offsets.
 
@@ -74,6 +55,26 @@ If you enter "9" APRS requires that the packet be transmitted with a
 because the integer part of the square root of 15 is 3.
 
 I said it wasn't intuitive.
+
+## Xastir does not display area objects as specified in the APRS spec
+
+According to the spec, the point you choose for the object is supposed
+to be the upper left corner of the area (or in the case of circles,
+the bounding box of the circle) and the offsets are supposed to apply
+down and to the right, but because it was claimed back in 2002 that
+APRSDOS (the original APRS program) did not in fact do that, neither
+does Xastir.
+
+Instead, Xastir draws the object up and to the left of the specified
+point, or circles with the specified point at the center.  Thus, area
+objects you create and transmit will appear in different orientations
+when viewed with other APRS clients that actually display area
+objects (many do not) and do so according to the spec.
+
+Nobody noticed or reported this incompatibility for 24 years
+until we started drafting this documentation on Github, checking spec
+compliance, and testing Xastir against other clients.  It is our
+intent to correct it in a future release.
 
 ## The "Line right" and "Line left" objects can have a "corridor"
 
