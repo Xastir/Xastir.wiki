@@ -84,7 +84,7 @@ by the second offset.  These offsets are also 1/1500 of a degree (but
 no matter what you enter, it'll be reduced to the nearest perfect
 square number below that).
 
-These objects can also have a "corridor" specified in miles that will
+These objects can also have a "corridor" specified **in miles** that will
 extend in both directions to either side of the line.
 
 ## Some APRS clients appear not to bother implementing area objects
