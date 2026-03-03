@@ -13,7 +13,7 @@ monitor.
 ## Older versions of Xastir behaved differently
 
 >[!NOTE]
->This section pertains only to versions of Xaster prior to version
+>This section pertains only to versions of Xastir prior to version
 >2.2.4
 
 Prior to release 2.2.4, Xastir's default behavior was different, and
