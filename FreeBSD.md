@@ -2,10 +2,8 @@
 
 ## There is an Xastir port in the Xastir ports system
 
-The port in the ports system is currently at 2.2.2, which is the last
-release we made.  The port maintainer is aware that we are ready to
-release a new one soon, and will get the port updated promptly after
-we do.
+The port in the ports system is currently at 2.2.4, which is the
+current release.
 
 To install it, simply do the following:
 
