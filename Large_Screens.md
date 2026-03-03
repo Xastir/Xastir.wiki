@@ -1,25 +1,27 @@
 # Using Xastir on screens that are not tiny
 
->[!NOTE]
-> This section describes behavior of Xastir prior to version 2.2.4,
-> which will be released in March 2026.
->
-> The development code in git that will be released as version 2.2.4
-> now starts up for the first time with a window that is
-> 70% of your monitor's size rather than a fixed, tiny window size.
->
-> If you have multiple monitors configured to behave as one large X
-> desktop, even this default behavior might be undesirable as the
-> initial window will then be enormous and span your monitors.  In
-> such a case, you can either just manually resize the window after
-> startup or use a -geometry option to pick something that fits in one
-> monitor.
+Xastir Version 2.2.4 now starts up for the first time with a window that is
+70% of your monitor's size rather than a fixed, tiny window size.
 
-Xastir has some code designed to help users with very small screens
-(think Raspberry Pis with small flat screen displays) to
-use the code.  It will start up with a very small window (590x420
-pixels) by default, and the station configuration dialog will be
-even smaller and have scroll bars so you can get to all its fields.
+If you have multiple monitors configured to behave as one large X
+desktop, even this default behavior might be undesirable as the
+initial window will then be enormous and span your monitors.  In
+such a case, you can either just manually resize the window after
+startup or use a -geometry option to pick something that fits in one
+monitor.
+
+## Older versions of Xastir behaved differently
+
+>[!NOTE]
+>This section pertains only to versions of Xaster prior to version
+>2.2.4
+
+Prior to release 2.2.4, Xastir's default behavior was different, and
+was designed to help users with very small screens (think Raspberry
+Pis with small flat screen displays) to use the code.  These older
+versions will start up with a very small window (590x420 pixels) by
+default, and the station configuration dialog will be even smaller and
+have scroll bars so you can get to all its fields.
 
 In fact, all dialog boxes wind up being initialized to something
 smaller than the main window, and wind up having scroll bars.
