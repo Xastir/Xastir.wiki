@@ -6,7 +6,8 @@ Actions every time any change is made to the code, and these are the
 precise packages the action installs each time.
 
 We have confirmed that the install instructions here are also correct
-for the latest Rasbperry Pi OS based on Debian 13 ("Trixie").
+for the latest Rasbperry Pi OS based on Debian 13 ("Trixie"), and have
+been tested and confirmed correct using Pop!_OS 24.04 in a virtual machine.
 
 > [!IMPORTANT]
 > It has been reported that Xastir performs very poorly on Raspberry
