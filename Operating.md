@@ -40,7 +40,7 @@ mode, but the map will promptly recenter when your station moves.
 box you've dragged --- it will pop up a dialog showing the distance
 between the top left and bottom right corners of the box you dragged,
 the X and Y extents of that box, the total area of the box, and the
-bearing from the top left corner to the bottom right.
+bearing from the starting corner to the final corner.
 * Move:  Changes the interaction mode so that a left drag starting
 near an object or item will move that object or item to a new point.
 * Draw: enters [[Draw CAD Objects|Draw-CAD-Objects]] drawing mode.
