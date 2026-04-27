@@ -84,7 +84,7 @@ Use the "pkg install" command to install packages that Xastir needs.
 This command will install everything needed for a full build.
 
 ```
-sudo pkg install -y devel/autoconf devel/automake devel/shapelib graphics/tiff  devel/pcre2 graphics/GraphicsMagick graphics/libgeotiff ftp/curl databases/db18 lang/gcc13 x11-toolkits/open-motif audio/festival devel/libcjson devel/git
+sudo pkg install -y devel/autoconf devel/automake devel/pkgconf devel/shapelib graphics/tiff  devel/pcre2 graphics/GraphicsMagick graphics/libgeotiff ftp/curl databases/db18 lang/gcc13 x11-toolkits/open-motif audio/festival devel/libcjson devel/git graphics/cairo
 ```
 
 ## Configure needs some extra help

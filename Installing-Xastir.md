@@ -147,6 +147,7 @@ these packages for which both are available.
 | [Berkeley DB](https://www.oracle.com/database/berkeley-db/) version 5 or 18.1 | Enables caching of some online map imagery|
 | [cJSON](https://github.com/DaveGamble/cJSON)  | Enables on-line address lookup with Nominatim (also requires  curl)|
 | [GPSMan](https://gpsman.sourceforge.net/) and [gpsmanshp](https://gpsmanshp.sourceforge.net/) | Permits downloading of GPS tracks from handheld units|
+| [cairo](https://www.cairographics.org/) | Permits use of anti-aliased fonts in map border text and station text in the map window |
 
 <details>
 <summary>Links in the list above are to the project pages for those libraries</summary>

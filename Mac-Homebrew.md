@@ -9,7 +9,7 @@ done in our Github Actions automated testing script.
 ## Getting dependent libraries
 * Install [homebrew](https://brew.sh)
 * Install XQuartz:  `brew install xquartz --cask`
-* Install required libraries: `brew install autoconf automake libtool berkeley-db graphicsmagick libgeotiff openmotif pcre proj shapelib cjson git`
+* Install required libraries: `brew install autoconf automake libtool berkeley-db graphicsmagick libgeotiff openmotif pcre proj shapelib cjson git cairo`
 
 ## Configuring Xastir
 
