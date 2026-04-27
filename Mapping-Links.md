@@ -75,8 +75,15 @@ woods --- please provide it.
     properly when the shapefile has UTF-8 encoded fields, as they do in
     many countries (and even in some places in the US).
 
-    At the moment there's no work-around for the labeling issues, but
-    the slow rendering may be addressed by chopping up the shapefiles into
+    > [!NOTE]
+    > While Xastir 2.2.4 cannot render UTF-8 encoded labels in shapefiles
+    > properly, as of 26 April 2026, a workaround to this issue was
+    > found and is present in the master branch.  This workaround
+    > simply reencodes those labels into Latin-1, which works for many
+    > characters present in romance and germanic languages that were
+    > previously rendering very badly.
+
+    The slow rendering may be addressed by chopping up the shapefiles into
     smaller areas using OGR tools.  See [[Advanced Map Topics]] for links
     to programs that can help you do that.
     </details>
