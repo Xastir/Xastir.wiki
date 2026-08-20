@@ -23,7 +23,7 @@ woods --- please provide it.
   * The National Weather Service shapefiles used for [[Weather Alerts]]
   can be downloaded using the `get-NWSdata` script, but can also be
   found along with helpful descriptions at
-  [the NWS GIS data download page](https://www.weather.gov/gis/NWS_Shapefile)
+  [the NWS GIS data download page](https://www.weather.gov/gis/AWIPSShapefiles)
   * Some United States Geological Survey data may be obtained from the
   [National Map Downloader](https://apps.nationalmap.gov/downloader/)
   Some of this data is already in formats Xastir can read
