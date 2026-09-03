@@ -1,4 +1,4 @@
-# Contributing to the Xastir project
+# Contributing to the astir project
 
 Hello possible new developer, and welcome to the Xastir project!
 
@@ -14,8 +14,8 @@ you have to write code.
 
 ### Asking and answering questions
 
-Please subscribe to our mailing list as listed on the official Xastir
-web site, http://xastir.org/.  You may also want to keep an eye on
+At the moment we have no functional mailing lists.  If you want to
+discuss Xastir or see what other people are discussing, please use
 Github Discussions at https://github.com/Xastir/Xastir/discussions .
 
 ### Please don't open a Github Issue for questions about the code

@@ -1,9 +1,5 @@
 # A list of places to find good offline maps
 
-We used to have a big list of these on the xastir.org wiki, but on
-examination almost all of those links lead to pages that no longer
-exist.
-
 This document will be expanded to include new sources of map data as
 we find them.  For now, sorry, it's a little spare.  Note also that
 most of this information is currently only for the United States,

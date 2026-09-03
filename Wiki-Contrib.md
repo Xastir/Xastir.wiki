@@ -1,11 +1,15 @@
 # Why isn't this wiki open to all users for editing?
 
-The one benefit of having had the xastir.org wiki in the past was that
+We used to have a wiki site that was community-editable.
+
+The one benefit of having such a wiki in the past was that
 it could be a community-built documentation site, with users easily
 creating and editing pages.
 
 Unfortunately, it was also a way for bots and spammers to attack the
-site.  In 2014 it got so bad that several times every day the
+site.
+
+In 2014 it got so bad that several times every day the
 administrators were deleting spam pages and bot-made accounts.  Some
 of these spam accounts were also defacing the actual pages on the
 wiki.  As a result, we had to shut down the automated registration

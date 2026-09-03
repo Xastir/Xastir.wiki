@@ -1,11 +1,10 @@
 # How can I get offline documentation?
 
-Traditionally, Xastir's source repository has been full of
-"README.xxxx" files to document it.  These, like the xastir.org wiki,
-have become difficult to maintain and extremely outdated, which is why
-we've decided to create the Github wiki.
+The most up-to-date documentation of Xastir is found on this wiki.
+The Xastir source tree no longer has detailed documentation in README
+files.
 
-But some Xastir users still want to have the option of offline
+Some Xastir users still want to have the option of offline
 documentation so they can consult it when they have no internet access
 (say, while mobile or working a public service activity where there is
 no internet).

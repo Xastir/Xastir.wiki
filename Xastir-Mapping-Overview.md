@@ -1,9 +1,3 @@
-**THIS FILE IS A WORK IN PROGRESS!**  The Xastir wiki at xastir.org is
-currently down and this file is being written from scratch.
-
-It is also unfortunately a bit rambling and needs a great deal of
-editing to flow better.  Sorry.  Help if you like.
-
 # The Xastir map window
 
 APRS is a full-featured packet communication system, but a large

@@ -18,13 +18,6 @@ If you Google "Linux AX.25" you'll find lots of documentation,
 including something called "Linux AX.25 HOWTO".  It's old, but more
 thorough than what I can provide here.
 
-The [primary Xastir wiki](https://xastir.org) has pages on setting up
-AX.25 networking, but they are very old and are documenting use of old
-versions of kissattach that required you to set up an IP address for
-AX.25 devices.  This is no longer true and is in fact undesirable for
-APRS, because if you do it then other programs on your computer might
-try to send TCP/IP data out over your radio.
-
 The instructions here are for a completely bare-bones AX.25 setup that
 is just enough to use for APRS and nothing else.
 </details>
@@ -74,7 +67,7 @@ adapter and use that device name here.
 These kissparams arguments set a transmit delay of 250ms, a slot time
 of 2 seconds (?), a persistence of 32, a transmit tail of 100ms, and
 half-duplex operation.  These parameters were taken right out of other
-guidance I found on the xastir.org web site.
+guidance I found on the the old Xastir wiki site (which no longer exists).
 </details>
 
 * That's it.  Once kissattach is running, we have an AX.25 network

@@ -74,21 +74,9 @@ libraries.
 ## Install all system packages required and any optional packages 
 
 Look [[here|System-Specific-Install-Notes]] for any special notes that
-pertain to your operating system.
-
-<details>
-<summary>On system-specific build instructions</summary>
-
-**The system-specific build instructions at
-http://xastir.org/index.php/Installation_Notes often have the exact
-command you need to install all required and optional packages on that
-system in one fell swoop, so you would do well to look at those notes
-before proceeding with the rest of this section.**
-
-However, that web site is often down and those instructions are
-frequently unavailable.  We're working on getting a concise set of
-system-specific instructions written on the GitHub wiki.
-</details>
+pertain to your operating system.   These install notes document some
+of the ways in which some steps of the general procedure described
+below have to be tweaked for a few specific operating systems.
 
 ### Absolutely mandatory packages ###
 

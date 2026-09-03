@@ -1,11 +1,10 @@
 # Search and Rescue features of Xastir
 
 THIS IS THE UNEDITED CONTENTS OF THE WIKI PAGE FROM XASTIR.ORG,
-converted to Github flavored markdown.
+converted to Github flavored markdown.  The old site no longer
+functions, but this page was found to be useful and so was captured
+and converted during a period when the old site was still available.
 
-Captured it because the xastir.org site just happens to be working
-right now.  I have also captured the images, but since many of them
-are outdated they need updating.
 
 # Search & Rescue Features in the Xastir APRS Client
 
@@ -18,16 +17,16 @@ advanced users are SAR and/or RACES members.
 
 ![Typical_search](Images/SAR/Typical_search.jpg)
 
-The Xastir APRS Client is a <b>FREE!</b>
-software program that will run on
-several different operating systems, including Linux and Windows.
-Amateur Radio operators trained in the use of Xastir run the program
-which is attached to two-way amateur radio and TNC (radio modem).  The
-Xastir software program is backed by active developer and user
-communities. To increase your knowledge base and to keep abreast of
-the latest developments, it is recommended that you join the Xastir
-mailing list (Link is available from the
-[http://www.xastir.org Xastir Home Page]).
+The Xastir APRS Client is a <b>FREE!</b> software program that will
+run on several different operating systems, including Linux and
+Windows.  Amateur Radio operators trained in the use of Xastir run the
+program which is attached to two-way amateur radio and TNC (radio
+modem).  The Xastir software program is backed by active developer and
+user communities. To increase your knowledge base and to keep abreast
+of the latest developments, it is recommended that you watch the
+project's development at [GitHub](https://github.com/Xastir/Xastir)
+and follow discussions in the project's [GitHub discussions
+section](https://github.com/Xastir/Xastir/discussions).
 
 The Xastir program is capable of using various types of maps that
 can be tailored to specific SAR operations.  With APRS trackers in
