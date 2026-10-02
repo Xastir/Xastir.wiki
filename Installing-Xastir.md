@@ -73,7 +73,8 @@ libraries.
 
 ## Install all system packages required and any optional packages 
 
-Look [[here|System-Specific-Install-Notes]] for any special notes that
+Look at the [[System Specific Install Notes page|System-Specific-Install-Notes]]
+for any special notes that
 pertain to your operating system.   These install notes document some
 of the ways in which some steps of the general procedure described
 below have to be tweaked for a few specific operating systems.
