@@ -136,6 +136,7 @@ these packages for which both are available.
 | [Berkeley DB](https://www.oracle.com/database/berkeley-db/) version 5 or 18.1 | Enables caching of some online map imagery|
 | [cJSON](https://github.com/DaveGamble/cJSON)  | Enables on-line address lookup with Nominatim (also requires  curl)|
 | [GPSMan](https://gpsman.sourceforge.net/) and [gpsmanshp](https://gpsmanshp.sourceforge.net/) | Permits downloading of GPS tracks from handheld units|
+|[pkgconf](https://gitea.treehouse.systems/ariadne/pkgconf) | Needed to detect the cairo library, below|
 | [cairo](https://www.cairographics.org/) | Permits use of anti-aliased fonts in map border text and station text in the map window |
 
 <details>
@@ -389,6 +390,7 @@ FOR ADDITIONAL FEATURES:
   libproj (used by libgeotiff) .............. : no
   GeoTiff (Georeferenced TIFF files) ........ : no
   Festival (Text-to-speech) ................. : no
+  Cairo (Antialiased map text) .............. : no
   GPSMan/gpsmanshp (GPS downloads) .......... : no
 
 xastir will be installed in /usr/local/bin.
@@ -541,6 +543,7 @@ FOR ADDITIONAL FEATURES:
   libproj (used by libgeotiff) .............. : yes
   GeoTiff (Georeferenced TIFF files) ........ : yes
   Festival (Text-to-speech) ................. : yes
+  Cairo (Antialiased map text) .............. : yes
   GPSMan/gpsmanshp (GPS downloads) .......... : yes
 
 xastir will be installed in /usr/local/bin.
