@@ -31,6 +31,9 @@ update.
 But at least for the Ubuntu LTS version 24.04 it's very old, version 2.2.0.
 Raspberry Pi OS (Debian 13 "Trixie") also has version 2.2.0.
 
+Some versions of Debian and Ubuntu have started to have the more
+recent 2.2.6, but not all of them.
+
 You are better off building from source.
 
 
